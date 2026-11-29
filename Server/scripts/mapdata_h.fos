@@ -89,6 +89,11 @@
 #define MAP_DATA_TANDI_ESCAPED         (21)
 #define MAP_DATA_TANDI_ESCAPED         (22)
 
+// GIZMO RAID
+#define MAP_DATA_NESTCAVE_OWNER                 (20)
+#define MAP_DATA_GIZMO_RAID_GUARDS              (21)
+#define MAP_DATA_GIZMO_RAID_OWNER               (22)
+
 // railgang quest
 #define MAP_DATA_RAILGANG_OWNER                 (20)
 #define MAP_DATA_RAILGANG_THUGS                 (21)

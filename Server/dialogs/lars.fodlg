@@ -7,14 +7,16 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-6 1010 @
+6 1010 D _var p q_jt_stop_gizmo < 4 #
+7 1020 D _var p q_jt_stop_gizmo = 4 #
+6 1030 D _var p q_jt_stop_gizmo = 5 @
 6 2000 None 0 #
 11 2010 D _param p ST_INTELLECT > 3 #
 12 2020 D _param p ST_INTELLECT > 3 #
 13 2030 D _param p ST_INTELLECT > 3 #
 14 2040 D _param p ST_INTELLECT { 3 #
 15 2050 D _var p q_jt_skulz_gang = 3 #
-9 2060 D _var p q_jt_stop_gizmo = 2 #
+9 2060 D _var p q_jt_stop_gizmo = 3 #
 16 2070 D _var p q_jt_skulz_gang = 2 #
 18 2080 D _var p q_jt_skulz_gang = 3 @
 11 3000 None 0 #
@@ -32,7 +34,7 @@ lang=engl
 24 6010 #
 23 6020 @
 9 7000 None 0 #
-0 7010 @
+0 7010 R _script gizmo_raid@r_TeleportToRaid 0  @
 16 8000 None 0 #
 0 8010 R _var p q_jt_skulz_gang = 4 #
 29 8020 @
@@ -70,7 +72,7 @@ lang=engl
 24 22000 None 0 #
 0 22010 R _var p q_jt_skulz_gang = 4 @
 7 23000 None 0 #
-0 23010 @
+0 23010 R _var p q_jt_stop_gizmo = 5 R _script gizmo_raid@r_CompleterRaid 0  @
 8 24000 None 0 #
 16 24010 #
 17 24020 #
@@ -99,6 +101,8 @@ adversity.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
 {1010}{}{[MANUAL: initial branch condition/greeting -> Lars00]}
+{1020}{}{finished raid}
+{1030}{}{after stop gizmo}
 {2000}{}{Can I help you, stranger?}
 {2010}{}{So, what's there to do around here?}
 {2020}{}{Can you give me the big picture on Junktown?}
@@ -177,7 +181,7 @@ come back, but otherwise, don't waste my time!}
 {22010}{}{[Done.]}
 {23000}{}{Thanks for your assistance. Junktown's a little safer now, because of your help.}
 {23010}{}{[Done.]}
-{24000}{}{Good day, traveler. Do you need something?@@Hello again! What can I do for you?@@What?}
+{24000}{}{Good day, traveler. Do you need something?@@Hello again! What can I do for you?}
 {24010}{}{The Skulz are planning on killing Neal!}
 {24020}{}{I'm looking for a little work.}
 {24030}{}{Just stopping by to say hello.}

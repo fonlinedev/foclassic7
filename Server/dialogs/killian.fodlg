@@ -7,7 +7,10 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-13 1010 @
+25 1010 D _var p q_jt_killian_assassin_state = 0 D _var p q_jt_stop_gizmo = 0 #
+9 1020 D _var p q_jt_killian_assassin_state = 1 D _var p q_jt_stop_gizmo = 0 #
+10 1030 D _var p q_jt_stop_gizmo = 1 #
+61 1040 D _var p q_jt_stop_gizmo = 3 @
 2 2000 None 0 #
 0 2010 @
 3 3000 None 0 #
@@ -42,11 +45,11 @@ lang=engl
 8 14000 None 0 #
 15 14010 @
 9 15000 None 0 #
-19 15010 #
-20 15020 #
-21 15030 #
-21 15040 #
-22 15050 @
+19 15010 D _param p ST_INTELLECT } 5 #
+20 15020 D _param p ST_INTELLECT } 5 #
+21 15030 D _param p ST_INTELLECT } 5 #
+21 15040 D _param p ST_INTELLECT < 5 #
+22 15050 D _param p ST_INTELLECT < 5 @
 19 16000 None 0 #
 22 16010 #
 27 16020 #
@@ -65,24 +68,24 @@ lang=engl
 22 20010 #
 29 20020 @
 29 21000 None 0 #
-0 21010 @
+0 21010 R _var p q_jt_stop_gizmo = 1 R _item p PID_TAPE_RECORDER = 1 @
 21 22000 None 0 #
 29 22010 @
 10 23000 None 0 #
-23 23010 #
+23 23010 D _var p q_jt_stop_gizmo = 1 #
 23 23020 #
-24 23030 #
+24 23030 D _var p q_jt_stop_gizmo = 2 #
 24 23040 @
 23 24000 None 0 #
 0 24010 @
 24 25000 None 0 #
-30 25010 #
+30 25010 D _item p PID_ELECTRONIC_BUG > 0 #
 30 25020 #
-31 25030 @
+31 25030 D _item p PID_TAPE_RECORDER > 0 @
 30 26000 None 0 #
 41 26010 @
 41 27000 None 0 #
-49 27010 @
+53 27010 @
 49 28000 None 0 #
 53 28010 #
 53 28020 #
@@ -94,10 +97,10 @@ lang=engl
 61 29010 #
 61 29020 #
 62 29030 #
-63 29040 #
+63 29040 R _var p q_jt_stop_gizmo = 4 #
 63 29050 @
 61 30000 None 0 #
-0 30010 @
+0 30010 R _var p q_jt_stop_gizmo = 3 @
 62 31000 None 0 #
 65 31010 #
 66 31020 @
@@ -105,12 +108,12 @@ lang=engl
 0 32010 @
 66 33000 None 0 #
 65 33010 #
-67 33020 @
+0 33020 @
 67 34000 None 0 #
 40 34010 #
 63 34020 @
 63 35000 None 0 #
-0 35010 @
+0 35010 R _var p q_jt_stop_gizmo = 4 @
 54 36000 None 0 #
 53 36010 @
 55 37000 None 0 #
@@ -133,8 +136,8 @@ lang=engl
 35 43050 #
 36 43060 #
 37 43070 #
-38 43080 #
-39 43090 @
+38 43080 D _var p q_jt_gizmo_state = 1 #
+39 43090 D _var p q_jt_gizmo_state = 0 @
 32 44000 None 0 #
 0 44010 @
 33 45000 None 0 #
@@ -191,7 +194,7 @@ lang=engl
 39 65000 None 0 #
 0 65010 #
 0 65020 #
-19 65030 @
+19 65030 D _var p q_jt_killian_state = 1 @
 12 66000 None 0 #
 25 66010 @
 13 67000 None 0 #
@@ -202,13 +205,15 @@ lang=engl
 {200}{}{You see Killian.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
-{1010}{}{[MANUAL: initial branch condition/greeting -> get_stuff_from_safe]}
-{2000}{}{You moved against Gizmo without evidence. Y'know, he wasn't on the up-and-up, but
-neither are you. Go see Lars.}
+{1010}{}{greeting}
+{1020}{}{assassin killed}
+{1030}{}{stop gizmo active}
+{1040}{}{lars raid pending}
+{2000}{}{You moved against Gizmo without evidence. Y'know, he wasn't on the up-and-up, but neither are you. Go see Lars.}
 {2010}{}{[Done.]}
 {3000}{}{Well, congratulations. You just earned yourself a night in a cell. Boys . . .}
-{3010}{}{[MANUAL: add player response/transition -> Killianx1]}
-{4000}{}{[MANUAL: add NPC dialogue for diagram node 'Killianx1']}
+{3010}{}{[...]}
+{4000}{}{[You are escort to the jail] }
 {4010}{}{Right . . . I don't think so.}
 {4020}{}{Nu-uhh?}
 {4030}{}{All right, I'll come along quietly.}
@@ -238,41 +243,35 @@ you won't get hurt.}
 {13000}{}{This is not something I take as a joke. Now. Pay up.}
 {13010}{}{[MANUAL: add player response/transition -> Killianx]}
 {14000}{}{All right. Fine. Let's see if a night in the locker will cool you off a bit.}
-{14010}{}{[MANUAL: add player response/transition -> Killianx1]}
-{15000}{}{Listen. Thanks for saving my life. It's a mighty brave thing to do. Looks like we got
-ourselves a situation here. I know Gizmo's behind this, but I need proof. You interested
+{14010}{}{[...]}
+{15000}{}{Listen. Thanks for saving my life. It's a mighty brave thing to do. Looks like we got ourselves a situation here. I know Gizmo's behind this, but I need proof. You interested
 in helpin'?}
 {15010}{}{Me? What do you need me for?}
 {15020}{}{Can't you get someone else? I'm kinda busy . . .}
 {15030}{}{I'm in.}
 {15040}{}{Uh-huh.}
 {15050}{}{Nuh-uh.}
-{16000}{}{Now, if I get proof, the people of Junktown will kick him out. Way I figure it, you need
-to either plant a bug at his place or wear a wire and get him to confess to you. Can you
-handle that?}
+{16000}{}{Now, if I get proof, the people of Junktown will kick him out. Way I figure it, you need to either plant a bug at his place or wear a wire and get him to confess to you. Can you handle that?}
 {16010}{}{Ummm . . . no. Getting involved in other people's problems never works out.}
 {16020}{}{Whoa. Sounds kinda dangerous . . .}
 {16030}{}{What do I get in return?}
-{17000}{}{Well, damn. That's too bad. But, you know, I'm gonna have to lock you up until this
-thing's done. Can't risk Gizmo finding out. Sorry.}
-{17010}{}{[MANUAL: add player response/transition -> Killianx1]}
+{17000}{}{Well, damn. That's too bad. But, you know, I'm gonna have to lock you up until this thing's done. Can't risk Gizmo finding out. Sorry.}
+{17010}{}{[...]}
 {18000}{}{I'm not gonna lie to you, it will be dangerous. But I'll owe you one, and Killian
 Darkwater always pays his debts.}
 {18010}{}{You sure you can't find someone else?}
 {18020}{}{I don't think so. Sounds too dangerous to me.}
 {18030}{}{What do you mean, 'pays his debts.'}
-{19000}{}{It'll work best if it's you. Gizmo doesn't know you, so he might trust you. Or, at least
-he'll have a hard time blaming me. Either way, you're the best person for the job.}
+{19000}{}{It'll work best if it's you. Gizmo doesn't know you, so he might trust you. Or, at least he'll have a hard time blaming me. Either way, you're the best person for the job.}
 {19010}{}{Pass. Getting killed doesn't seem like a fun thing for me.}
 {19020}{}{What do I get out of this?}
 {19030}{}{Fair enough, I'll do it.}
-{20000}{}{I'll tell you what. Anything in the store, even the most expensive, it's yours. No
-charge. If it's a gun, I'll give you all the ammo you can carry. Does that sound fair?}
+{20000}{}{I'll tell you what. Anything in the store, even the most expensive, it's yours. No charge. If it's a gun, I'll give you all the ammo you can carry. Does that sound fair?}
 {20010}{}{Not even close. I'm not risking my neck for that.}
 {20020}{}{Yeah. I'll do it.}
 {21000}{}{All right, I owe you. Here's the bug and the wire tap. You let me know when it's done.
 And good luck.}
-{21010}{}{[MANUAL: add player response/transition -> Killianx4]}
+{21010}{}{Bye.}
 {22000}{}{You have to wear a recorder and tape Gizmo confessing, or plant this wire tap in his
 office. Either way, and we got him.}
 {22010}{}{What do I have to do to help you get rid of Gizmo?}
@@ -283,15 +282,15 @@ office. Either way, and we got him.}
 {23040}{}{Uh-huh.}
 {24000}{}{Well, he's not going to come here and confess! You shouldn't even be seen with me until
 this is done. Now go.}
-{24010}{}{[MANUAL: add player response/transition -> Killianx]}
+{24010}{}{I will be back later...}
 {25000}{}{Which, bug or tape?}
 {25010}{}{The bug.}
 {25020}{}{Nu-uhh?}
 {25030}{}{The confession.}
 {26000}{}{Great! Let me make sure it's working.}
-{26010}{}{[MANUAL: add player response/transition -> soundcheck]}
+{26010}{}{[Test the bug...]}
 {27000}{}{Loud and clear. We're going to get him. In the mean time, we've got some business . . .}
-{27010}{}{[MANUAL: add player response/transition -> Killian_give_stuff]}
+{27010}{}{Lets proceed...}
 {28000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian_give_stuff']}
 {28010}{}{No thanks. Knowing that Gizmo's going to get his due is thanks enough.}
 {28020}{}{Nuh-uh.}
@@ -299,30 +298,27 @@ this is done. Now go.}
 {28040}{}{I'll take a suit of leather armor.}
 {28050}{}{I'll take a doctor's medical kit.}
 {28060}{}{I'll take all the stimpaks you can spare.}
-{29000}{}{Well, thanks again. Oh, listen, I'm gonna take the guards and run Gizmo and his cronies
-out of town. I could use another gun. You up for it? Might be good for a laugh.}
+{29000}{}{Well, thanks again. Oh, listen, I'm gonna take the guards and run Gizmo and his cronies out of town. I could use another gun. You up for it? Might be good for a laugh.}
 {29010}{}{Sure. It'll be worth it just to see him try to walk more than ten feet.}
 {29020}{}{Uh-huh.}
 {29030}{}{Kinda depends on what you're willing to give me.}
 {29040}{}{Again? I don't think so. I've got way too much stuff going on.}
 {29050}{}{Nuh-uh.}
-{30000}{}{Go to Lars at the guard station. He'll fill you in. And listen, this town owes you . . .
-a lot.}
-{30010}{}{[MANUAL: add player response/transition -> Killianx]}
+{30000}{}{Go to Lars at the guard station. He'll fill you in. And listen, this town owes you . . . a lot.}
+{30010}{}{[Done.]}
 {31000}{}{Well, I can pay you the standard rate for mercenary work, 500 caps.}
-{31010}{}{Done.}
+{31010}{}{Deal.}
 {31020}{}{Sorry, not enough.}
 {32000}{}{Good enough. Go see Lars, he'll give you the details.}
-{32010}{}{[MANUAL: add player response/transition -> Killianx]}
-{33000}{}{Listen, that's all I'm offering. Thanks for getting the evidence, but I'm not going to
-beg for your services.}
+{32010}{}{[Done.]}
+{33000}{}{Listen, that's all I'm offering. Thanks for getting the evidence, but I'm not going to beg for your services.}
 {33010}{}{All right, I'll do it for that fee.}
 {33020}{}{Oh, well. See ya around.}
 {34000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian63a']}
 {34010}{}{[MANUAL: add player response/transition -> DownReactLevel]}
 {34020}{}{[MANUAL: add player response/transition -> Killian64]}
 {35000}{}{Good luck in your travels. Now if you'll excuse me, I have a fat ass to move.}
-{35010}{}{[MANUAL: add player response/transition -> Killianx]}
+{35010}{}{[Done.]}
 {36000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian_give_shotgun']}
 {36010}{}{[MANUAL: add player response/transition -> Killian59]}
 {37000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian_give_armor']}
@@ -338,7 +334,7 @@ you and me to take care of the other business.}
 {41010}{}{[MANUAL: add player response/transition -> Killian_give_stuff]}
 {42000}{}{Well, howdy! What can I do for you today?}
 {42010}{}{[MANUAL: add player response/transition -> killian00]}
-{43000}{}{[MANUAL: add NPC dialogue for diagram node 'killian00']}
+{43000}{}{Welcome to Junktown, stranger. What can I help you with?@sex@|Hello, darlin'. ||What can I get ya?|@@What do you want?@@Can I help you?}
 {43010}{}{I'd better go.}
 {43020}{}{Nu-uhh?}
 {43030}{}{Who are you?}
@@ -383,10 +379,8 @@ supper as anything but the main course, if you know what I mean.}
 {50010}{}{I'd better be going now.}
 {50020}{}{Well, thanks for the information. Can I ask you a few more questions?}
 {50030}{}{You just know everything, don't you?}
-{51000}{}{Hell, why not. Ask away, friend.
----
-Yeah, okay. But make it quick, I got work to do.}
-{51010}{}{[MANUAL: add player response/transition -> killian00]}
+{51000}{}{Hell, why not. Ask away, friend.@@Yeah, okay. But make it quick, I got work to do.}
+{51010}{}{[...]}
 {52000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian09a']}
 {52010}{}{[MANUAL: add player response/transition -> Killian04]}
 {52020}{}{[MANUAL: add player response/transition -> DownReactLevel]}
@@ -413,24 +407,21 @@ place. Gizmo's is near there. And if you're hurtin', Doc Morbid's your man.}
 {59010}{}{[MANUAL: add player response/transition -> killian00]}
 {60000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian11a']}
 {60010}{}{[MANUAL: add player response/transition -> killian00]}
-{61000}{}{Well that's a damn fine coincidence! That's what this store's here for! We got about
-everything you can need. Let me show you some things over here . . .}
+{61000}{}{Well that's a damn fine coincidence! That's what this store's here for! We got about everything you can need. Let me show you some things over here . . .}
 {61010}{}{What do I have to do to help you get rid of Gizmo?}
 {62000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian_barter']}
 {62010}{}{Nu-uhh?}
-{63000}{}{You bet. May not be as big as some in the Hub, but people usually find what they're
-looking for. Take a look around . . .}
+{63000}{}{You bet. May not be as big as some in the Hub, but people usually find what they're looking for. Take a look around . . .}
 {63010}{}{[Done.]}
-{64000}{}{You have to wear a recorder and tape Gizmo confessing, or plant this wire tap in his
-office. Either way, and we got him.}
+{64000}{}{You have to wear a recorder and tape Gizmo confessing, or plant this wire tap in his office. Either way, and we got him.}
 {64010}{}{[Done.]}
 {65000}{}{Gizmo owns the casino. Named it after himself. Be very careful around him.}
 {65010}{}{Okay.}
 {65020}{}{Yeah, he's dangerous. I'm here to kill you for him.}
-{65030}{}{I'll say . . . that fat slob just tried to hire me to kill you. Why don't you do
+{65030}{}{I'll say . . . that fat slob just tried to hire me to kill you. Why don't you do 
 something about him?}
 {66000}{}{You again. What do you want now?}
 {66010}{}{[MANUAL: add player response/transition -> killian00]}
-{67000}{}{Welcome to Junktown, stranger. What can I help you with?@@Hello, darlin'. What can I get ya?@@What do you want?@@Can I help you?}
-{67010}{}{[MANUAL: add player response/transition -> killian00]}
+{67000}{}{Welcome to Junktown, stranger. What can I help you with?@sex@|Hello, darlin'. ||What can I get ya?|@@What do you want?@@Can I help you?}
+{67010}{}{[...]}
 

@@ -40,7 +40,8 @@ void map_init(Map& map, bool firstTime)
     spawnLockers(map);
     if(firstTime)
     {
-       cte_SpawnDogMeat(values);
+        uint[] init = { MAP_JunktownNorth };
+        cte_SpawnDogMeat(init);
     }
 }
 
@@ -62,8 +63,6 @@ uint cte_SpawnDogMeat(array<uint>@ values) {
     if (!valid(cr)) {
         Log("Dog meat not found, spawning back");
         spawnDogmeat(map);
-    } else {
-        Log("dog meat found at entire");
     }
     return REAL_MINUTE(1);
 }

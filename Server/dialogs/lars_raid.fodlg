@@ -1,0 +1,32 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _var p q_jt_stop_gizmo < 4 #
+4 1020 D _var p q_jt_stop_gizmo = 4 @
+2 2000 None 0 #
+0 2010 R _script gizmo_raid@r_StartRaid 0  #
+3 2020 @
+3 3000 None 0 @
+4 4000 None 0 #
+0 4010 R _script dialog@r_TeleportToMap 2 70 0 &
+
+[engl]
+{100}{}{Lars}
+{200}{}{You see Lars, the sergeant of the Junktown guards.}
+{210}{}{You see a heavily muscled, scarred man with a mustache.}
+{1000}{}{Predialogue installations}
+{1010}{}{start}
+{1020}{}{raid done}
+{2000}{}{Ready to kick some ass?}
+{2010}{}{Let's go!}
+{2020}{}{I'm not ready yet.}
+{3000}{}{Come back when you are ready.}
+{4000}{}{Lets go back, we are finished here.}
+{4010}{}{[Done.]}
+

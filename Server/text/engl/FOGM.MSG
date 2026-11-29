@@ -120,6 +120,10 @@
 {215}{}{01hub}
 {216}{}{gntlwin1:25, gntlwind:25, brdchir1:10, brdchirp:10, blank:30}
 
+# Map 21, base 220
+{220}{}{Junktown Gizmo Raid}
+{226}{}{}
+
 # Map 23, base 240
 {240}{}{LA Warehouse}
 {245}{}{08vats}
@@ -1673,6 +1677,11 @@
 {112101}{}{Entrance}
 {112102}{}{125}
 {112103}{}{58}
+
+# Gizmo Casino raid, pid 13, base 113000
+{113000}{}{Gizmo Casino raid}
+{113005}{}{}
+{113010}{}{24}
 
 # Navarro, pid 15, base 115000
 {115000}{}{Navarro}
