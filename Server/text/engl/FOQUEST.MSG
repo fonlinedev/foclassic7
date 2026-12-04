@@ -581,14 +581,13 @@ In order to do this, I have to find new electronic parts with that I can repair 
 :: New Quest Available ::}
 
 {7213002}{}{I've obtained Gizmo's confession or gathered evidence of his assassination plot against Killian Darkwater. I should return to Killian and show him what I've discovered so he can act against Gizmo.}
-{7213003}{}{I've returned to Killian Darkwater and presented the evidence against Gizmo. Killian now knows about the assassination plot and can prepare to stop Gizmo's scheme.}
+{7213003}{}{HARD_COMPLETED:Gizmo's confession and evidence have been delivered to Killian Darkwater. His assassination plot has been exposed, giving Killian the opportunity to put an end to Gizmo's schemes in Junktown.
+
+:: Quest Completed ::}
+
 {7213004}{}{I've obtained Gizmo's confession, but I can no longer bring the evidence to Killian Darkwater or use it to expose Gizmo's plans.
 
 :: Quest Failed ::}
-
-{7213005}{}{HARD_COMPLETED:Gizmo's confession and evidence have been delivered to Killian Darkwater. His assassination plot has been exposed, giving Killian the opportunity to put an end to Gizmo's schemes in Junktown.
-
-:: Quest Completed ::}
 
 {7213101}{}{Junktown: Get Gizmo's Confession}
 {7213102}{}{QUEST:Get Gizmo's Confession}

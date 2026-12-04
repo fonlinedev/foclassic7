@@ -10,7 +10,8 @@ lang=engl
 25 1010 D _var p q_jt_killian_assassin_state = 0 D _var p q_jt_stop_gizmo = 0 #
 9 1020 D _var p q_jt_killian_assassin_state = 1 D _var p q_jt_stop_gizmo = 0 #
 10 1030 D _var p q_jt_stop_gizmo = 1 #
-61 1040 D _var p q_jt_stop_gizmo = 3 @
+61 1040 D _var p q_jt_stop_gizmo = 3 #
+25 1050 D _var p q_jt_stop_gizmo = 5 @
 2 2000 None 0 #
 0 2010 @
 3 3000 None 0 #
@@ -72,10 +73,10 @@ lang=engl
 21 22000 None 0 #
 29 22010 @
 10 23000 None 0 #
-23 23010 D _var p q_jt_stop_gizmo = 1 #
-23 23020 #
-24 23030 D _var p q_jt_stop_gizmo = 2 #
-24 23040 @
+23 23010 D _var p q_jt_gizmo_confession = 1 D _param p ST_INTELLECT } 5 #
+23 23020 D _param p ST_INTELLECT < 5 #
+24 23030 D _var p q_jt_gizmo_confession = 2 D _param p ST_INTELLECT } 5 #
+24 23040 D _param p ST_INTELLECT < 5 @
 23 24000 None 0 #
 0 24010 @
 24 25000 None 0 #
@@ -83,21 +84,21 @@ lang=engl
 30 25020 #
 31 25030 D _item p PID_TAPE_RECORDER > 0 @
 30 26000 None 0 #
-41 26010 @
+41 26010 R _item p PID_ELECTRONIC_BUG - 1 @
 41 27000 None 0 #
 53 27010 @
 49 28000 None 0 #
 53 28010 #
 53 28020 #
-54 28030 #
-55 28040 #
-56 28050 #
-57 28060 @
+54 28030 R _item p PID_SHOTGUN_SHELLS + 25 R _item p PID_SHOTGUN + 1 #
+55 28040 R _item p PID_LEATHER_ARMOR + 1 #
+56 28050 R _item p PID_DOCTORS_BAG + 1 #
+57 28060 R _item p PID_STIMPAK + 5 @
 53 29000 None 0 #
 61 29010 #
 61 29020 #
 62 29030 #
-63 29040 R _var p q_jt_stop_gizmo = 4 #
+63 29040 #
 63 29050 @
 61 30000 None 0 #
 0 30010 R _var p q_jt_stop_gizmo = 3 @
@@ -105,7 +106,7 @@ lang=engl
 65 31010 #
 66 31020 @
 65 32000 None 0 #
-0 32010 @
+0 32010 R _var p q_jt_stop_gizmo = 3 @
 66 33000 None 0 #
 65 33010 #
 0 33020 @
@@ -123,9 +124,9 @@ lang=engl
 57 39000 None 0 #
 53 39010 @
 31 40000 None 0 #
-42 40010 @
+42 40010 R _item p PID_TAPE_RECORDER - 1 @
 42 41000 None 0 #
-49 41010 @
+49 41010 R _var p q_jt_gizmo_confession = 4 @
 11 42000 None 0 #
 25 42010 @
 25 43000 None 0 #
@@ -209,6 +210,7 @@ conditions.]}
 {1020}{}{assassin killed}
 {1030}{}{stop gizmo active}
 {1040}{}{lars raid pending}
+{1050}{}{gizmo stop done}
 {2000}{}{You moved against Gizmo without evidence. Y'know, he wasn't on the up-and-up, but neither are you. Go see Lars.}
 {2010}{}{[Done.]}
 {3000}{}{Well, congratulations. You just earned yourself a night in a cell. Boys . . .}
@@ -291,7 +293,7 @@ this is done. Now go.}
 {26010}{}{[Test the bug...]}
 {27000}{}{Loud and clear. We're going to get him. In the mean time, we've got some business . . .}
 {27010}{}{Lets proceed...}
-{28000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian_give_stuff']}
+{28000}{}{[Pick your reward...]}
 {28010}{}{No thanks. Knowing that Gizmo's going to get his due is thanks enough.}
 {28020}{}{Nuh-uh.}
 {28030}{}{I'll take a shotgun and shells.}
@@ -329,9 +331,8 @@ this is done. Now go.}
 {39010}{}{[MANUAL: add player response/transition -> Killian59]}
 {40000}{}{Let's hear it.}
 {40010}{}{What do I have to do to help you get rid of Gizmo?}
-{41000}{}{That's the first time I've been happy to hear his voice. Thanks, friend. Now, time for
-you and me to take care of the other business.}
-{41010}{}{[MANUAL: add player response/transition -> Killian_give_stuff]}
+{41000}{}{That's the first time I've been happy to hear his voice. Thanks, friend. Now, time for you and me to take care of the other business.}
+{41010}{}{Let's see ...}
 {42000}{}{Well, howdy! What can I do for you today?}
 {42010}{}{[MANUAL: add player response/transition -> killian00]}
 {43000}{}{Welcome to Junktown, stranger. What can I help you with?@sex@|Hello, darlin'. ||What can I get ya?|@@What do you want?@@Can I help you?}

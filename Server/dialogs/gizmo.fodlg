@@ -7,7 +7,7 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-3 1010 D _var p q_jt_kill_killian = 0 #
+3 1010 D _var p q_jt_kill_killian = 0 D _var p q_jt_gizmo_confession = 0 #
 4 1020 D _var p q_jt_kill_killian = 1 #
 6 1030 D _var p q_jt_gizmo_confession = 1 @
 2 2000 None 0 #
@@ -144,7 +144,8 @@ lang=engl
 35 39050 #
 38 39060 @
 33 40000 None 0 #
-0 40010 R _var p q_jt_kill_killian = 1 @
+0 40010 D _var p q_jt_gizmo_confession = 0 R _var p q_jt_kill_killian = 1 #
+0 40020 D _var p q_jt_gizmo_confession = 1 R _var p q_jt_gizmo_confession = 2 @
 35 41000 None 0 #
 33 41010 #
 34 41020 #
@@ -312,10 +313,9 @@ over, out.}
 {39040}{}{[Attack]I don't think so. Thanks anyway.}
 {39050}{}{How much you willing to pay?}
 {39060}{}{What a coward. Afraid people won't like you? Too late.}
-{40000}{}{[Gizmo wheezes.] I knew you'd see it my way. As proof, I want the dog tags Killian wears
-around his neck. Ya' get them, ya' get your money. Now, just get. And don't cross me. I
-still got the kneecaps from the last one who tried.}
+{40000}{}{[Gizmo wheezes.] I knew you'd see it my way. As proof, I want the dog tags Killian wears around his neck. Ya' get them, ya' get your money. Now, just get. And don't cross me. I still got the kneecaps from the last one who tried.}
 {40010}{}{[Done.]}
+{40020}{}{[Done.]}
 {41000}{}{Thousand caps. No more, no less.}
 {41010}{}{Sounds good. I'll do it.}
 {41020}{}{[Attack]Not even close. I don't want any part of this deal.}
