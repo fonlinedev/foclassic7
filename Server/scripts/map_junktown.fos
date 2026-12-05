@@ -37,6 +37,12 @@ void map_init(Map& map, bool firstTime)
     }
     CreateTimeEvent(AFTER(REAL_MINUTE(1)), "cte_SpawnDogMeat", values, false);
     CreateTimeEvent(__FullSecond + REAL_HOUR(1), "e_RespawnLoot", values, false);
+
+    // CreateTimeEvent(AFTER(REAL_MINUTE(1)), "cte_SpawnCrazyRaider", values, false);
+    CreateTimeEvent(GetNearFullSecond(0, 0, 0, 14, 0, 0), "cte_SpawnCrazyRaider", false);   
+    CreateTimeEvent(GetNearFullSecond(0, 0, 0, 15, 59, 0), "cte_RemoveSpawnCrazyRaider", false);
+
+    
     spawnLockers(map);
     if(firstTime)
     {
@@ -84,6 +90,70 @@ void spawnDogmeat(Map& map)
     );
     if (!valid(cr))
         Log("Error at dogmeat spawning");
+}
+
+
+void cte_SpawnCrazyRaider(array<uint>@ values) {    
+    Map@ map = GetMapByPid(MAP_Junktownhotel, 0);
+    if(!valid(map))
+    {
+        Log("cte_SpawnDogMeat failed, map " + MAP_Junktownhotel + " not found.");
+        return;
+    }
+    uint16 x = 0;
+    uint16 y = 0;
+    map.GetEntireCoords(16, 0, x, y);
+    
+    Critter@ cr = map.GetCritter(x, y);
+    if (!valid(cr)) {
+        Log("crazy raider not found, spawning back");
+        spawnCrazyRaider(map);
+    }
+}
+
+void cte_RemoveSpawnCrazyRaider(array<uint>@ values) {    
+    uint16 x = 0;
+    uint16 y = 0;
+
+    Map@ map = GetMapByPid(MAP_Junktownhotel, 0);
+    if (!valid(map))
+        return;
+    map.GetEntireCoords(16, 0, x, y);
+    
+    Critter@ cr = map.GetCritter(x, y);
+    if (valid(cr)) {
+        DeleteNpc(cr);        
+    }
+}
+
+void spawnCrazyRaider(Map& map)
+{
+    Critter@ raider = SpawnStaticNpc(map, 16, 89, 1739, 352, 0, 0, 0, 3, "", "");
+    raider.StatBase[ST_REPLICATION_TIME] = REPLICATION_MINUTE(1);
+    
+    if (!valid(raider))
+        Log("Error at dogmeat spawning");
+}
+
+void r_RaiderWalkaway(Critter& player, Critter@ npc)
+{
+    Map@ map = GetMapByPid(MAP_Junktownhotel, 0);
+    if(!valid(map))
+        return;
+    
+    uint16 x = 0;
+    uint16 y = 0;
+    map.GetEntireCoords(17, 0, x, y);   
+
+    if(valid(npc))
+    {
+        AddWalkPlane(npc, AI_PLANE_WALK_PRIORITY, x, y, 5, false, 0);
+    }
+}
+
+void r_KillRaider(Critter& player, Critter@ npc)
+{
+    npc.ToDead(ANIM2_DEAD_BLOODY_SINGLE, null);
 }
 
 // Entrance at gates

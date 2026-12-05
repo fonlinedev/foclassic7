@@ -599,14 +599,14 @@ In order to do this, I have to find new electronic parts with that I can repair 
 {7214001}{}{I've heard that Sinthia needs help. I should find out where she is being held or threatened, learn what has happened, and work out how to get her to safety.
 
 :: New Quest Available ::}
-{7214011}{}{I'm looking into Sinthia's situation. I should follow the leads I've found and help her escape the danger she is in.}
-{7214070}{}{I've helped Sinthia reach safety. I should report back to anyone who asked me to help her.}
-{7214081}{}{I was unable to rescue Sinthia through the current plan.
-
-:: Quest Failed ::}
-{7214099}{}{HARD_COMPLETED:Sinthia has been rescued and is safe.
+{7214002}{}{I'm looking into Sinthia's situation. I should be careful in the negotiation to no put her life in danger.}
+{7214003}{}{HARD_COMPLETED:Sinthia has been rescued and is safe.
 
 :: Quest Completed ::}
+{7214004}{}{I was unable to rescue Sinthia through the current plan.
+
+:: Quest Failed ::}
+
 {7214101}{}{Junktown: Rescue Sinthia}
 {7214102}{}{QUEST:Rescue Sinthia}
 
