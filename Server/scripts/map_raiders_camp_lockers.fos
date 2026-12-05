@@ -1,0 +1,58 @@
+#include "_defines.fos"
+#include "_macros.fos"
+#include "_maps.fos"
+#include "lockers_utils.fos"
+#include "ITEMPID.H"
+
+uint[] LOCKER_PROTECTED_ITEMS = { };
+
+
+// First init the lockers, only run once.
+void spawnLockers(Map@ map)
+{
+    if(!valid(map))
+    {
+        Log("initLockersOnce failed, map not found.");
+        return;
+    }
+
+    array<Item@> lockers;
+    uint count = map.GetItemsByType(ITEM_TYPE_CONTAINER, lockers);
+
+    // Loop through the populated array and log the coordinates of each container
+    for(uint i = 0; i < count; i++)
+    {
+        Item@ locker = lockers[i];
+        if(valid(locker))
+        {
+            // HexX and HexY print the map coordinates. GetProtoId() helps identify the container graphic/type.
+           // Log("Container found -> X: " + locker.HexX + " | Y: " + locker.HexY + " | Item PID: " + locker.GetProtoId());
+        }
+    }
+    
+    LockerLoot@[] locker0;
+    locker0.insertLast(LockerLoot(PID_DYNAMITE, 1));   
+    locker0.insertLast(LockerLoot(PID_SHOTGUN_SHELLS, 5));
+    locker0.insertLast(LockerLoot(PID_SHOTGUN, 1));
+    locker0.insertLast(LockerLoot(PID_LEATHER_ARMOR, 1));
+    locker0.insertLast(LockerLoot(PID_BOTTLE_CAPS, 98));
+    locker0.insertLast(LockerLoot(PID_LOCKPICKS, 1));
+    ResetLockerLoot(lockers[0], LOCKER_PROTECTED_ITEMS, locker0); 
+
+    LockerLoot@[] locker1;
+    locker1.insertLast(LockerLoot(PID_SHOTGUN_SHELLS, 40));
+    locker1.insertLast(LockerLoot(PID_44_FMJ_MAGNUM, 80));     
+    ResetLockerLoot(lockers[1], LOCKER_PROTECTED_ITEMS, locker1); 
+
+    LockerLoot@[] locker2;    
+    ResetLockerLoot(lockers[2], LOCKER_PROTECTED_ITEMS, locker2); 
+    
+    LockerLoot@[] locker3;
+    locker3.insertLast(LockerLoot(PID_MOLOTOV_COCKTAIL, 2));
+    ResetLockerLoot(lockers[3], LOCKER_PROTECTED_ITEMS, locker3);
+}
+
+bool Chance(uint percent)
+{
+    return uint(Random(0, 99)) < percent;
+}

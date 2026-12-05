@@ -51,17 +51,19 @@ void _MobIdle(Critter& cr)
 
 bool _Attacked(Critter& cr, Critter& attacker)
 {
+    if (d_WeaponInHand(attacker, cr)) {
+        Log("player is not playing honestly.");
+        WarnRaiders(cr, attacker);
+        return false;
+    }
     uint currentHP = cr.StatBase[ST_CURRENT_HP];
     if (currentHP < 10) {
         cr.Say(SAY_SHOUT_ON_HEAD, "I'm done you won!");
         EraseAttackPlane(cr, 0, attacker);
         FinishDuel(attacker);
+        attacker.Wait(3000);
     } else {
-        Log("Current HP "+currentHP);
-        if (d_WeaponInHand(attacker, cr)) {
-            Log("player is not playing honestly.");
-            WarnRaiders(cr, attacker);
-        }
+        Log("Current HP "+currentHP);        
     }
     return false;
 }
@@ -85,7 +87,7 @@ uint e_InitiateAttack(array<uint>@ values)
     Critter@ player = GetCritter(values[0]);
     Critter@ guard = GetCritter(values[1]);
     AddAttackPlane(guard, 0, player);
-    return REAL_SECOND(1);
+    return 0;
 }
 
 void _GarlDead(Critter& cr, Critter@ killer)
@@ -100,10 +102,25 @@ void FinishDuel(Critter& player)
     if(valid(rescueVar))
     {
         rescueVar = DUEL_ENDED;
-        player.Say(SAY_NETMSG, "You successfully finished the duel against Garl.");
+        player.Say(SAY_NETMSG, "You successfully finished the duel against Garl. Teleporting out...");
+        
+        uint[] values;
+        values.insertLast(player.Id);
+        CreateTimeEvent(AFTER(REAL_SECOND(3)), "e_TeleportPlayer", values, false);
     } else {
         Log("ERROR update duel variable.");
     }
+}
+
+
+uint e_TeleportPlayer(uint[]@ values)
+{
+    if(values is null || values.length() == 0) return 0;
+    Critter@ player = GetCritter(values[0]);
+    if (!valid(player))
+        return 0;
+    player.TransitToGlobal(true);
+    return 0;
 }
 
 uint GetOwnerId(Map& map)

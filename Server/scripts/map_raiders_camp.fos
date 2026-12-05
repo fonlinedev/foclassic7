@@ -12,6 +12,7 @@
 #include "_vars.fos"
 #include "ITEMPID.H"
 #include "follower_common.fos"
+#include "map_raiders_camp_lockers.fos"
 import bool   IsCompanion(Critter& follower) from "follower";
 import bool LockerOpen(Item& item) from "lockers";
 import bool LockerClose(Item& item) from "lockers";
@@ -51,6 +52,7 @@ void map_init(Map& map, bool firstTime)
     if(firstTime)
     {
         map.SetTurnBasedAvailability(true);
+        spawnLockers(map);
     }
     map.SetEvent(MAP_EVENT_IN_CRITTER, "_CritterIn");
     uint[] values = { map.GetProtoId() };
@@ -137,6 +139,7 @@ void spawnTandi(Map& map)
         LockerClose(cells[i]);
     }
 }
+
 // if Tandi is there but quest is inactive or finished
 void deleteTandi(Map& map)
 {

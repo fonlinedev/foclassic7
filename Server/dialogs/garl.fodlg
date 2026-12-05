@@ -7,100 +7,338 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-2 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
-6 1020 D _var p name_mem_npc_player = 1 @
+2 1010 D _var p q_tandi_rescue = 3 #
+21 1020 D _var p q_tandi_rescue ! 3 @
 2 2000 None 0 #
-5 2010 D _var p q_shady_tandi > 1 D _var p q_shady_tandi < 6 #
-0 2020 @
-3 3000 None 0 #
-4 3010 #
-4 3020 #
-4 3030 #
-0 3040 @
-4 4000 None 0 #
-65507 4010 #
-0 4020 #
-65507 4030 @
-5 5000 None 0 #
-8 5010 D _var p q_shady_tandi = 5 #
-7 5020 #
-7 5030 #
-65507 5040 R _script map_raiders_camp@r_StartRaidersBattle 0  @
-6 6000 None 0 #
-7 6010 D _var p q_tandi_rescue ! 3 #
-14 6020 D _var p q_tandi_rescue = 3 #
-0 6030 @
-7 7000 None 0 #
-8 7010 D _var p q_shady_tandi = 5 #
-8 7020 D _param p SK_BARTER } 100 #
-8 7030 D _param p SK_SPEECH } 100 @
-8 8000 None 0 #
-13 8010 D _var p q_tandi_rescue < 2 R _script map_raiders_camp@r_StartDuel 0  #
-13 8020 D _var p q_tandi_rescue = 2 #
-0 8030 #
-65507 8040 R _script map_raiders_camp@r_StartRaidersBattle 0  @
-9 9000 None 0 #
-10 9010 #
-10 9020 @
-10 10000 None 0 #
-12 10010 #
-11 10020 @
-11 11000 None 0 @
-12 12000 map_raiders_camp@r_StartRaidersBattle 0 @
-13 13000 None 0 #
-0 13010 R _script map_raiders_camp@r_TeleportToArena 0  #
-0 13020 @
-14 14000 None 0 #
-0 14010 &
+0 2010 @
+21 3000 None 0 #
+13 3010 D _param p ST_INTELLECT } 3 #
+30 3020 D _param p ST_INTELLECT } 3 #
+30 3030 D _param p ST_INTELLECT } 3 #
+31 3040 D _param p ST_INTELLECT } 3 #
+32 3050 D _param p ST_INTELLECT < 3 @
+13 4000 None 0 #
+0 4010 R _script map_raiders_camp@r_StartRaidersBattle 0  @
+7 5000 None 0 #
+14 5010 #
+15 5020 @
+30 6000 None 0 #
+32 6010 #
+43 6020 D _param p SK_BARTER } 100 #
+47 6030 #
+45 6040 D _var p q_shady_tandi = 5 @
+32 7000 None 0 #
+0 7010 @
+43 8000 None 0 #
+51 8010 D _item p PID_BOTTLE_CAPS } 1000 #
+12 8020 D _item p PID_BOTTLE_CAPS < 1000 @
+51 9000 None 0 #
+0 9010 R _item p PID_BOTTLE_CAPS - 1000 R _var p q_tandi_rescue = 3 @
+14 10000 None 0 #
+13 10010 @
+15 11000 None 0 #
+25 11010 @
+25 12000 None 0 #
+0 12010 @
+8 13000 None 0 #
+13 13010 @
+9 14000 None 0 #
+16 14010 #
+17 14020 #
+18 14030 #
+19 14040 @
+16 15000 None 0 #
+13 15010 @
+17 16000 None 0 #
+26 16010 @
+26 17000 None 0 #
+13 17010 @
+18 18000 None 0 #
+27 18010 @
+27 19000 None 0 #
+38 19010 @
+38 20000 None 0 #
+13 20010 @
+19 21000 None 0 #
+28 21010 @
+28 22000 None 0 #
+39 22010 #
+40 22020 @
+39 23000 None 0 #
+48 23010 @
+48 24000 None 0 #
+57 24010 #
+41 24020 #
+41 24030 @
+57 25000 None 0 #
+16 25010 #
+61 25020 @
+61 26000 None 0 #
+0 26010 @
+3 27000 None 0 #
+0 27010 @
+49 28000 None 0 #
+0 28010 @
+41 29000 None 0 #
+13 29010 @
+40 30000 None 0 #
+49 30010 @
+10 31000 None 0 #
+20 31010 #
+21 31020 #
+22 31030 @
+20 32000 None 0 #
+13 32010 @
+29 33000 None 0 #
+41 33010 #
+30 33020 @
+42 34000 None 0 #
+32 34010 #
+50 34020 @
+50 35000 None 0 #
+3 35010 @
+44 36000 None 0 #
+13 36010 @
+45 37000 None 0 #
+0 37010 R _script map_raiders_camp@r_StartDuel 0  R _script map_raiders_camp@r_TeleportToArena 0  @
+52 38000 None 0 #
+0 38010 @
+31 39000 None 0 #
+0 39010 @
+22 40000 None 0 #
+33 40010 #
+34 40020 #
+35 40030 @
+33 41000 None 0 #
+0 41010 @
+34 42000 None 0 #
+13 42010 @
+35 43000 None 0 #
+34 43010 #
+46 43020 @
+46 44000 None 0 #
+53 44010 #
+54 44020 @
+53 45000 None 0 #
+58 45010 #
+59 45020 @
+58 46000 None 0 #
+13 46010 @
+59 47000 None 0 #
+0 47010 @
+54 48000 None 0 #
+0 48010 @
+11 49000 None 0 #
+20 49010 #
+23 49020 #
+24 49030 @
+23 50000 None 0 #
+32 50010 #
+33 50020 #
+36 50030 @
+36 51000 None 0 #
+42 51010 #
+43 51020 #
+47 51030 @
+47 52000 None 0 #
+55 52010 #
+56 52020 @
+55 53000 None 0 #
+0 53010 R _script map_raiders_camp@r_StartRaidersBattle 0  @
+56 54000 None 0 #
+45 54010 #
+55 54020 #
+60 54030 @
+60 55000 None 0 #
+0 55010 R _script map_raiders_camp@r_StartRaidersBattle 0  @
+24 56000 None 0 #
+33 56010 #
+33 56020 #
+37 56030 @
+37 57000 None 0 #
+0 57010 @
+12 58000 None 0 #
+0 58010 R _script map_raiders_camp@r_StartRaidersBattle 0  @
+4 59000 None 0 #
+13 59010 @
+5 60000 None 0 #
+0 60010 @
+6 61000 None 0 #
+0 61010 &
 
 [engl]
 {100}{}{Garl}
-{200}{}{Garl, leader of the Raiders}
-{210}{}{You see before you, Garl, leader of the Raiders.}
-{1000}{}{Predialogue installations}
-{1010}{}{Begin}
-{1020}{}{Second time}
-{2000}{}{You think you can come here without challenge?}
-{2010}{}{I've come in peace to negotiate the release of Tandi.}
-{2020}{}{[Leave]}
-{3000}{}{I killed you!}
-{3010}{}{Free the girl}
-{3020}{}{Step down}
-{3030}{}{Give me riches}
-{3040}{}{[Leave]}
-{4000}{}{What do you want?}
-{4010}{}{I want to join.}
-{4020}{}{[Leave]}
-{4030}{}{I'm an explorer.}
-{5000}{}{What makes you think I have her?}
-{5010}{}{I represent a threat you don't even understand.}
-{5020}{}{I will give you something of equal value.}
-{5030}{}{It would be good for your eternal soul.}
-{5040}{}{[Attack] Your blood, spilled on the ground.}
-{6000}{}{What do you want now?}
-{6010}{}{I want the girl.}
-{6020}{}{Let her go, the duel is finished.}
-{6030}{}{Nothing.}
-{7000}{}{Why should we give one of our most prized possessions to you?}
-{7010}{}{You will be allowed to live.}
-{7020}{}{I have something of equal value.}
-{7030}{}{It is only right.}
-{8000}{}{Would you be willing to fight me over her?}
-{8010}{}{Right now, just you and me.}
-{8020}{}{Let's finish duel for the woman.}
-{8030}{}{No.}
-{8040}{}{I'll take you and your whole gang on.}
-{9000}{}{Whatever for?}
-{9010}{}{To kick some serious ass.}
-{9020}{}{I like you guys. I want to bond with you.}
-{10000}{}{I grow tired of these women. Kill them.}
-{10010}{}{No!}
-{10020}{}{Ok.}
-{11000}{}{Ha! I like your style.}
-{12000}{}{You have proved my point. Only the Raiders posses the will to survive! You do not. Kill him.}
-{13000}{}{Let's get started!}
-{13010}{}{I'm ready.}
-{13020}{}{Give me sometime to prepare.}
-{14000}{}{You won, leave with the girl.}
-{14010}{}{Done.}
+{200}{}{You see before you, Garl, leader of the Raiders.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{duel finished}
+{1020}{}{no duel}
+{2000}{}{Ok, you win. Take the girl and get out of here.}
+{2010}{}{[Done.]}
+{3000}{}{What do you want?}
+{3010}{}{[Attack] I want you to die.}
+{3020}{}{I want you to set the girl free.}
+{3030}{}{I've come in peace to negotiate the release of Tandi.}
+{3040}{}{I came to party with you guys!}
+{3050}{}{Hngh!}
+{4000}{}{Ha! You should not threaten your betters.}
+{4010}{}{[Done.]}
+{5000}{}{[MANUAL: add NPC dialogue for diagram node 'garl39a']}
+{5010}{}{[MANUAL: add player response/transition -> garl38a]}
+{5020}{}{[MANUAL: add player response/transition -> garl40]}
+{6000}{}{Hmmm. Well, then. What do you offer for her release?}
+{6010}{}{I represent a threat you don't even understand. Do you really want to risk our wrath.}
+{6020}{}{[$1000] I will give you something of equal value.}
+{6030}{}{It would be good for your eternal soul.}
+{6040}{}{I'll fight you one-on-one for Tandi.}
+{7000}{}{Ha! You should not threaten your betters.}
+{7010}{}{[Done.]}
+{8000}{}{It must be valuable indeed. Show me.}
+{8010}{}{[Show the bottle caps you own...]}
+{8020}{}{[Show the bottle caps you own...]}
+{9000}{}{Ok. Take the girl and get out of here.}
+{9010}{}{[Done.]}
+{10000}{}{You have proved my point. Only the Raiders posses the will to survive! You do not. Kill
+him.
+---
+You have proved my point. Only the Raiders posses the will to survive! You do not. Kill
+her.}
+{10010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{11000}{}{Ha! I like your style. A little sloppy, but it works. Consider yourself a friend of the Raiders. Leave my sight now.}
+{11010}{}{[MANUAL: add player response/transition -> TopReact]}
+{12000}{}{[MANUAL: add NPC dialogue for diagram node 'TopReact']}
+{12010}{}{[Done.]}
+{13000}{}{That's what I like. Initiative. But you should not have killed them without my orders. I don't like too much initiative.}
+{13010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{14000}{}{I killed you!}
+{14010}{}{Waaaug!}
+{14020}{}{I don't get it.}
+{14030}{}{Yes, you did. I've come back to haunt you.}
+{14040}{}{You should not have done that.}
+{15000}{}{You don't rule here. You don't belong here. Death to the walking dead!}
+{15010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{16000}{}{[MANUAL: add NPC dialogue for diagram node 'garl01a']}
+{16010}{}{[MANUAL: add player response/transition -> garl02]}
+{17000}{}{You would if you were my father, but you are not. You look like he did, but act different. No image of him remains to this day. You will just have to be removed.}
+{17010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{18000}{}{[MANUAL: add NPC dialogue for diagram node 'garl01b']}
+{18010}{}{[MANUAL: add player response/transition -> garl03]}
+{19000}{}{I don't believe it! I can't believe it!}
+{19010}{}{Believe this buddy, and you're about to join me in Hell!}
+{20000}{}{[MANUAL: add NPC dialogue for diagram node 'garl03a']}
+{20010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{21000}{}{[MANUAL: add NPC dialogue for diagram node 'garl01c']}
+{21010}{}{[MANUAL: add player response/transition -> garl04]}
+{22000}{}{Don't tell me what I should have done, father. I rule the Khans now, and you are but worm meat.}
+{22010}{}{I still live.}
+{22020}{}{I should have killed you when you were a child.}
+{23000}{}{[MANUAL: add NPC dialogue for diagram node 'garl04a']}
+{23010}{}{[MANUAL: add player response/transition -> garl06]}
+{24000}{}{I can see you standing before me, but I don't believe it. What do you want?}
+{24010}{}{I want the girl set free. Now.}
+{24020}{}{I want you to step down.}
+{24030}{}{I want riches to buy my way into Heaven.}
+{25000}{}{[MANUAL: add NPC dialogue for diagram node 'garl06a']}
+{25010}{}{[MANUAL: add player response/transition -> garl09]}
+{25020}{}{[MANUAL: add player response/transition -> garl08]}
+{26000}{}{So be it. Release the Shady Sands woman and escort this one out of here . . .}
+{26010}{}{[Done.]}
+{27000}{}{[MANUAL: add NPC dialogue for diagram node 'freetandi']}
+{27010}{}{[Done.]}
+{28000}{}{You should have. Now it's too late. I am Garl Death-Hand. I rule the Khans. You should be dead in your grave, and you will be again!}
+{28010}{}{...}
+{29000}{}{Never!}
+{29010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{30000}{}{[MANUAL: add NPC dialogue for diagram node 'garl04b']}
+{30010}{}{[MANUAL: add player response/transition -> garl05]}
+{31000}{}{[MANUAL: add NPC dialogue for diagram node 'first']}
+{31010}{}{[MANUAL: add player response/transition -> garl43]}
+{31020}{}{[MANUAL: add player response/transition -> garl12]}
+{31030}{}{[MANUAL: add player response/transition -> garl32]}
+{32000}{}{How dare you return to my sight? Kill him!
+---
+How dare you return to my sight? Kill her!}
+{32010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{33000}{}{[MANUAL: add NPC dialogue for diagram node 'garl12b']}
+{33010}{}{[MANUAL: add player response/transition -> garl10]}
+{33020}{}{[MANUAL: add player response/transition -> garl15]}
+{34000}{}{[MANUAL: add NPC dialogue for diagram node 'garl15a']}
+{34010}{}{[MANUAL: add player response/transition -> garl17]}
+{34020}{}{[MANUAL: add player response/transition -> garl16]}
+{35000}{}{Hmmm. For some reason, I believe you. You may take the girl, but do not return unless you seek our wrath.}
+{35010}{}{[MANUAL: add player response/transition -> freetandi]}
+{36000}{}{You think a man such as I believes in the afterlife? This world is dying, and I shall take what I want! You will never realize the strength required to make such a decision!}
+{36010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{37000}{}{Fine. We shall settle this with no weapons. Knock me out, and I'll let you take the woman and leave. I knock you out, you leave without her.}
+{37010}{}{Fine.}
+{38000}{}{[MANUAL: add NPC dialogue for diagram node 'honorcbt']}
+{38010}{}{[Done.]}
+{39000}{}{Well go get some more booze and women for our party.}
+{39010}{}{[Done.]}
+{40000}{}{What do you want?}
+{40010}{}{Lorrk.}
+{40020}{}{I'm an explorer.}
+{40030}{}{I want to join.}
+{41000}{}{Then you disturb me. Leave.}
+{41010}{}{[Done.]}
+{42000}{}{We don't like those kind of people. We can't have that here. Kill him.
+---
+We don't like those kind of people. We can't have that here. Kill her.}
+{42010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{43000}{}{You? Want to join us? Whatever for?}
+{43010}{}{I like you guys. I want to bond with you.}
+{43020}{}{To kick some serious ass.}
+{44000}{}{The Raiders only accept the meanest and toughest SOBs around. You have to be bloodthirsty, violent, extreme. I don't think you can handle that. Can you?}
+{44010}{}{Yes.}
+{44020}{}{No.}
+{45000}{}{I grow tired of these women. Kill them.}
+{45010}{}{No!}
+{45020}{}{OK.}
+{46000}{}{You have proved my point. Only the Raiders posses the will to survive! You do not. Kill
+him.
+---
+You have proved my point. Only the Raiders posses the will to survive! You do not. Kill
+her.}
+{46010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{47000}{}{[MANUAL: add NPC dialogue for diagram node 'garl37a']}
+{47010}{}{[Done.]}
+{48000}{}{Then you had better leave. I would not return.}
+{48010}{}{[Done.]}
+{49000}{}{[MANUAL: add NPC dialogue for diagram node 'notfirst']}
+{49010}{}{[MANUAL: add player response/transition -> garl43]}
+{49020}{}{[MANUAL: add player response/transition -> garl22]}
+{49030}{}{[MANUAL: add player response/transition -> garl41]}
+{50000}{}{What do you want now?}
+{50010}{}{Waaaug!}
+{50020}{}{Nothing.}
+{50030}{}{I want the girl.}
+{51000}{}{You are barely tolerated by us. Why should we give one of our most prized possessions to you?}
+{51010}{}{You will be allowed to live.}
+{51020}{}{I have something of equal value.}
+{51030}{}{It is only right.}
+{52000}{}{Right?! I determine what is right around here. You are treading on dangerous ground.}
+{52010}{}{[Careful] I'm sorry.}
+{52020}{}{[Duel] Why should I care? I'm taking the girl.}
+{53000}{}{Yes, indeed you are. I don't tolerate frightened curs that have no backbone. And what we don't tolerate, we destroy. Kill him.}
+{53010}{}{[Better run...]}
+{54000}{}{Would you be willing to fight me over her?}
+{54010}{}{[Duel] Of course. Right now, just you and me.}
+{54020}{}{[Attack] No, I'm a lover, not a fighter.}
+{54030}{}{[Attack] I'll take you and your whole gang on.}
+{55000}{}{This will be interesting, but not very sporting. Very well, let's do it.}
+{55010}{}{OK.}
+{56000}{}{What do you want now?}
+{56010}{}{Nothing.}
+{56020}{}{Grawp.}
+{56030}{}{I want some weapons and armor.}
+{57000}{}{You must fend for yourself.}
+{57010}{}{[Done.]}
+{58000}{}{@sex@|Your bribe is not worth my time. Kill him.||Your bribe is not worth my time. Kill her.|}
+{58010}{}{[This is not end well...]}
+{59000}{}{[MANUAL: add NPC dialogue for diagram node 'honorarea']}
+{59010}{}{[MANUAL: add player response/transition -> garlcbt]}
+{60000}{}{[MANUAL: add NPC dialogue for diagram node 'return_to_map']}
+{60010}{}{[Done.]}
+{61000}{}{[MANUAL: add NPC dialogue for diagram node 'Critter_Action']}
+{61010}{}{[Done.]}
 

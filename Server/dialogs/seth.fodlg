@@ -77,7 +77,7 @@ lang=engl
 21 18020 #
 23 18030 #
 23 18040 #
-24 18050 @
+26 18050 @
 23 19000 None 0 #
 0 19010 R _script quest_shady_nestcave@r_TeleportToCave 0  #
 0 19020 R _script quest_shady_nestcave@r_TeleportToCave 0  #
