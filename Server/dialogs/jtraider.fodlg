@@ -7,7 +7,7 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-3 1010 D _var p name_mem_npc_player = 0 D _var p q_jt_rescue_sinthia = 1 R _var p name_mem_npc_player = 1 #
+3 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
 4 1020 D _var p name_mem_npc_player = 1 D _var p q_jt_rescue_sinthia = 1 #
 6 1030 D _var p q_jt_rescue_sinthia = 2 @
 2 2000 None 0 #
@@ -15,10 +15,10 @@ lang=engl
 8 3000 None 0 #
 0 3010 @
 3 4000 None 0 #
-9 4010 #
-10 4020 #
-11 4030 #
-12 4040 @
+9 4010 D _param p ST_INTELLECT < 3 #
+10 4020 D _param p ST_INTELLECT } 3 #
+11 4030 D _param p ST_INTELLECT } 3 #
+12 4040 D _param p ST_INTELLECT } 5 @
 9 5000 None 0 #
 0 5010 R _script map_junktown@r_KillRaider 0  R _var p q_jt_rescue_sinthia = 5 @
 10 6000 None 0 #
@@ -46,7 +46,7 @@ lang=engl
 13 15000 None 0 #
 0 15010 @
 14 16000 None 0 #
-0 16010 R _script map_junktown@r_KillRaider 0  R _var p q_jt_rescue_sinthia = 5 @
+0 16010 R _script map_junktown@r_KillRaider 0  R _var p q_jt_rescue_sinthia = 4 @
 15 17000 None 0 #
 24 17010 #
 25 17020 @
@@ -61,7 +61,7 @@ lang=engl
 26 21010 #
 27 21020 @
 26 22000 None 0 #
-0 22010 R _script map_junktown@r_KillRaider 0  R _var p q_jt_rescue_sinthia = 5 @
+0 22010 R _script map_junktown@r_KillRaider 0  R _var p q_jt_rescue_sinthia = 4 @
 33 23000 None 0 #
 0 23010 @
 27 24000 None 0 #
@@ -78,7 +78,7 @@ lang=engl
 38 28010 #
 39 28020 @
 38 29000 None 0 #
-0 29010 R _var p q_jt_rescue_sinthia = 4 @
+0 29010 R _script map_junktown@r_RaiderWalkaway 0  R _var p q_jt_rescue_sinthia = 4 @
 39 30000 None 0 #
 0 30010 @
 6 31000 None 0 #
@@ -86,10 +86,11 @@ lang=engl
 18 32000 None 0 #
 29 32010 #
 30 32020 #
-31 32030 #
-32 32040 @
+42 32030 D _param p ST_INTELLECT } 5 D _param p ST_CHARISMA } 5 #
+29 32040 D _param p ST_CHARISMA < 5 D _param p ST_INTELLECT < 5 #
+32 32050 @
 29 33000 None 0 #
-0 33010 R _script map_junktown@r_KillRaider 0  R _var p q_jt_rescue_sinthia = 5 @
+0 33010 R _script map_junktown@r_KillRaider 0  R _var p q_jt_rescue_sinthia = 4 @
 30 34000 None 0 #
 45 34010 D _item p PID_BOTTLE_CAPS } 100 #
 29 34020 #
@@ -98,14 +99,14 @@ lang=engl
 29 35010 #
 45 35020 @
 45 36000 None 0 #
-0 36010 R _item p PID_BOTTLE_CAPS - 100 R _var p q_jt_rescue_sinthia = 4 R _script map_junktown@r_RaiderWalkaway 0  @
+0 36010 R _item p PID_BOTTLE_CAPS - 100 R _script map_junktown@r_RaiderWalkaway 0  R _var p q_jt_rescue_sinthia = 3 @
 41 37000 None 0 #
 8 37010 @
 31 38000 None 0 #
 29 38010 #
 42 38020 @
 42 39000 None 0 #
-45 39010 @
+0 39010 R _var p q_jt_rescue_sinthia = 3 R _script map_junktown@r_RaiderWalkaway 0  @
 32 40000 None 0 #
 43 40010 #
 46 40020 @
@@ -136,7 +137,7 @@ lang=engl
 0 49010 &
 
 [engl]
-{100}{}{Jtraider}
+{100}{}{Crazy Raider}
 {200}{}{You see a raider who seems crazed.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
@@ -160,8 +161,7 @@ conditions.]}
 {7010}{}{[Done.]}
 {8000}{}{@sex@|Oh, big man. Let's see you try. But first . . .||Oh, big woman. Let's see you try. But first . . .|}
 {8010}{}{[Done.]}
-{9000}{}{What world do you live in? Out here in the real world, blood flows, man. Blood flows,
-and it's gonna spill all over this room if you don't get out of here.}
+{9000}{}{What world do you live in? Out here in the real world, blood flows, man. Blood flows, and it's gonna spill all over this room if you don't get out of here.}
 {9010}{}{We can talk this over. What can I do to help?}
 {9020}{}{Ok, ok. I'm backing off. You don't have to worry about me.}
 {10000}{}{Geez, that's funny. Who says I want help?}
@@ -185,7 +185,7 @@ and it's gonna spill all over this room if you don't get out of here.}
 {17010}{}{[MANUAL: add player response/transition -> Raider20]}
 {17020}{}{[MANUAL: add player response/transition -> Raider19]}
 {18000}{}{You might have a point. Prove it to me.}
-{18010}{}{[MANUAL: add player response/transition -> UpReact]}
+{18010}{}{[...]}
 {19000}{}{I won't listen to you. You're just going to trick me with your words. I don't believe you. Go away.}
 {19010}{}{[Done.]}
 {20000}{}{Stay back . . . I don't want to hurt her, but I will.}
@@ -222,7 +222,8 @@ and it's gonna spill all over this room if you don't get out of here.}
 {32010}{}{Sorry, we can't do that.}
 {32020}{}{Sure.}
 {32030}{}{No money, but you can just walk away. No one will do anything. I promise.}
-{32040}{}{Ok, but you have to let the girl go first. Show me some trust, and I'll trust you.}
+{32040}{}{No money, but you can just walk away. No one will do anything. I promise.}
+{32050}{}{Ok, but you have to let the girl go first. Show me some trust, and I'll trust you.}
 {33000}{}{You lied to me!}
 {33010}{}{[Done.]}
 {34000}{}{Ok. I want $100. Then we walk out of here. No one follows me, and I'll let her go when
@@ -241,7 +242,7 @@ we get to the edge of town.}
 {38010}{}{[MANUAL: add player response/transition -> Raider23]}
 {38020}{}{[MANUAL: add player response/transition -> Raider26]}
 {39000}{}{That's ok, I guess.}
-{39010}{}{[MANUAL: add player response/transition -> safe]}
+{39010}{}{Release the woman and leave in peace.}
 {40000}{}{I don't like it. What stops you from just shooting me in the back when I walk out of
 here?}
 {40010}{}{I won't shoot you. Trust me.}
@@ -271,4 +272,5 @@ here?}
 {48010}{}{[Done.]}
 {49000}{}{Yeah, I'm gonna show you.}
 {49010}{}{[Done.]}
+{100000001}{}{What world do you live in? Out here in the real world, blood flows, man. Blood flows,@@Stay back . . . I don't want to hurt her, but I will.@@Just leave me alone. I hate you! You are the devil. I won't listen to you.@@She laughed at me. They all laughed at me. I'll make 'em pay, I swear.}
 

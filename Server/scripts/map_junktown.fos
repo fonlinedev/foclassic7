@@ -38,10 +38,8 @@ void map_init(Map& map, bool firstTime)
     CreateTimeEvent(AFTER(REAL_MINUTE(1)), "cte_SpawnDogMeat", values, false);
     CreateTimeEvent(__FullSecond + REAL_HOUR(1), "e_RespawnLoot", values, false);
 
-    // CreateTimeEvent(AFTER(REAL_MINUTE(1)), "cte_SpawnCrazyRaider", values, false);
-    CreateTimeEvent(GetNearFullSecond(0, 0, 0, 14, 0, 0), "cte_SpawnCrazyRaider", false);   
-    CreateTimeEvent(GetNearFullSecond(0, 0, 0, 15, 59, 0), "cte_RemoveSpawnCrazyRaider", false);
-
+    CreateTimeEvent(GetNearFullSecond(0, 0, 0, 12, 0, 0), "cte_SpawnCrazyRaider", false);
+    CreateTimeEvent(GetNearFullSecond(0, 0, 0, 16, 59, 0), "cte_RemoveSpawnCrazyRaider", false);
     
     spawnLockers(map);
     if(firstTime)
@@ -63,8 +61,7 @@ uint cte_SpawnDogMeat(array<uint>@ values) {
     uint16 x = 0;
     uint16 y = 0;
     map.GetEntireCoords(31, 0, x, y);
-    Log("entire x : y" + x + " : " + y);
-
+    
     Critter@ cr = map.GetCritter(x, y);
     if (!valid(cr)) {
         Log("Dog meat not found, spawning back");
@@ -93,12 +90,12 @@ void spawnDogmeat(Map& map)
 }
 
 
-void cte_SpawnCrazyRaider(array<uint>@ values) {    
+uint cte_SpawnCrazyRaider(array<uint>@ values) {    
     Map@ map = GetMapByPid(MAP_Junktownhotel, 0);
     if(!valid(map))
     {
         Log("cte_SpawnDogMeat failed, map " + MAP_Junktownhotel + " not found.");
-        return;
+        return 0;
     }
     uint16 x = 0;
     uint16 y = 0;
@@ -109,26 +106,67 @@ void cte_SpawnCrazyRaider(array<uint>@ values) {
         Log("crazy raider not found, spawning back");
         spawnCrazyRaider(map);
     }
+    _ReturnTime(12, 0);
 }
 
-void cte_RemoveSpawnCrazyRaider(array<uint>@ values) {    
+uint cte_RemoveSpawnCrazyRaider(array<uint>@ values) {    
     uint16 x = 0;
     uint16 y = 0;
 
     Map@ map = GetMapByPid(MAP_Junktownhotel, 0);
     if (!valid(map))
-        return;
+        return 0;
     map.GetEntireCoords(16, 0, x, y);
     
     Critter@ cr = map.GetCritter(x, y);
     if (valid(cr)) {
         DeleteNpc(cr);        
     }
+    _ReturnTime(16, 59);
 }
+
+void t_CrazyRaider1(Critter& critter, Scenery& trigger, bool entered, uint8 dir)
+{
+    if(!critter.IsPlayer() || !entered)
+        return;
+
+    if(dir == 1 || dir == 2 || dir == 3)
+        return;
+        
+    uint16 year = 0, month = 0, day = 0, dayofweek = 0;
+    uint16 hour = 0, minute = 0, second = 0;
+
+    GetGameTime(__FullSecond, year, month, day, dayofweek, hour, minute, second);
+
+    if (hour >= 12 && hour <= 17) {
+        critter.Wait(1000);
+        critter.SendMessage(MSG_JNK_CRAZY_RAIDER1, 0, MESSAGE_TO_VISIBLE_ME);
+    }
+}
+
+
+void t_CrazyRaider2(Critter& critter, Scenery& trigger, bool entered, uint8 dir)
+{
+    if(!critter.IsPlayer() || !entered)
+        return;
+
+    if(dir == 1 || dir == 2 || dir == 3)
+        return;
+
+    uint16 year = 0, month = 0, day = 0, dayofweek = 0;
+    uint16 hour = 0, minute = 0, second = 0;
+
+    GetGameTime(__FullSecond, year, month, day, dayofweek, hour, minute, second);
+    if (hour >= 12 && hour <= 17) {
+        critter.Wait(1000);
+        critter.SendMessage(MSG_JNK_CRAZY_RAIDER2, 0, MESSAGE_TO_VISIBLE_ME);
+    }
+}
+
 
 void spawnCrazyRaider(Map& map)
 {
-    Critter@ raider = SpawnStaticNpc(map, 16, 89, 1739, 352, 0, 0, 0, 3, "", "");
+    Critter@ raider = SpawnStaticNpc(map, 16, 89, 1739, 352, 0, 0, 0, 3, "junktown_crazy_raider@critter_init", "");
     raider.StatBase[ST_REPLICATION_TIME] = REPLICATION_MINUTE(1);
     
     if (!valid(raider))

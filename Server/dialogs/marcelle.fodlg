@@ -7,8 +7,8 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-7 1010 D _script dialog@d_IsNotBetweenHour 2 14 16 D _var p q_jt_rescue_sinthia = 0 #
-2 1020 D _var p q_jt_rescue_sinthia = 0 D _script dialog@d_IsBetweenHour 2 14 16 #
+7 1010 D _script dialog@d_IsNotBetweenHour 2 12 17 D _var p q_jt_rescue_sinthia = 0 #
+2 1020 D _var p q_jt_rescue_sinthia = 0 D _script dialog@d_IsBetweenHour 2 12 17 #
 3 1030 D _var p q_jt_rescue_sinthia = 1 #
 4 1040 D _var p q_jt_rescue_sinthia = 3 #
 15 1050 D _var p q_jt_rescue_sinthia = 4 @
@@ -54,10 +54,10 @@ lang=engl
 17 17000 None 0 #
 0 17010 @
 7 18000 None 0 #
-18 18010 #
-19 18020 #
-20 18030 #
-21 18040 @
+18 18010 D _param p ST_INTELLECT } 3 #
+19 18020 D _param p ST_INTELLECT } 3 #
+20 18030 D _param p ST_INTELLECT } 3 #
+21 18040 D _param p ST_INTELLECT < 3 @
 18 19000 None 0 #
 0 19010 @
 19 20000 None 0 #
@@ -87,8 +87,8 @@ lang=engl
 0 28010 @
 21 29000 None 0 #
 30 29010 #
-27 29020 #
-28 29030 @
+35 29020 #
+36 29030 @
 30 30000 None 0 #
 0 30010 @
 8 31000 None 0 #

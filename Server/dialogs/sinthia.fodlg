@@ -8,22 +8,21 @@ lang=engl
 &
 1 1000 None 1 #
 5 1010 D _var p q_jt_rescue_sinthia = 0 #
-2 1020 D _var p q_jt_rescue_sinthia = 5 #
-4 1030 D _var p q_jt_rescue_sinthia = 4 @
+2 1020 D _var p q_jt_rescue_sinthia = 4 #
+4 1030 D _var p q_jt_rescue_sinthia = 3 #
+5 1040 D _var p q_jt_rescue_sinthia = 5 @
 2 2000 None 0 #
 8 2010 @
 8 3000 None 0 #
-0 3010 @
+0 3010 R _var p q_jt_rescue_sinthia = 5 R _param p ST_EXPERIENCE + 400 @
 3 4000 None 0 #
 9 4010 #
 10 4020 @
 9 5000 None 0 #
 4 5010 @
 4 6000 None 0 #
-11 6010 #
-12 6020 #
-13 6030 #
-14 6040 @
+13 6010 D _param p ST_INTELLECT } 3 R _var p q_jt_rescue_sinthia = 5 R _param p ST_EXPERIENCE + 1000 #
+14 6020 D _param p ST_INTELLECT < 3 @
 11 7000 None 0 #
 0 7010 @
 12 8000 None 0 #
@@ -32,14 +31,15 @@ lang=engl
 20 9010 #
 21 9020 @
 20 10000 None 0 #
-29 10010 @
+30 10010 #
+36 10020 @
 29 11000 None 0 #
 30 11010 #
 36 11020 @
 30 12000 None 0 #
 0 12010 @
 36 13000 None 0 #
-37 13010 @
+0 13010 @
 37 14000 None 0 #
 0 14010 @
 21 15000 None 0 #
@@ -106,16 +106,11 @@ lang=engl
 {210}{}{You see a pouty, shapely woman.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
-{1010}{}{[MANUAL: initial branch condition/greeting -> Sinthia16]}
+{1010}{}{default}
 {1020}{}{failed, killed raider}
-{1030}{}{completed rescue}
-{2000}{}{You shit! You killed him! Why did you have to kill him? You bastard! I can't believe you
-killed him. All he wanted was someone to talk to. You don't care about human life, do
-you?
----
-You shit! You killed him! Why did you have to kill him? You bitch! I can't believe you
-killed him. All he wanted was someone to talk to. You don't care about human life, do
-you?}
+{1030}{}{completed rescue peacefully}
+{1040}{}{default after rescue}
+{2000}{}{@sex@|You shit! You killed him! Why did you have to kill him? You bastard! I can't believe you killed him. All he wanted was someone to talk to. You don't care about human life, do you?||You shit! You killed him! Why did you have to kill him? You bitch! I can't believe you killed him. All he wanted was someone to talk to. You don't care about human life, do you?|}
 {2010}{}{Oh, baby, I understand. You gotta run home to momma. Well, come back here when you need
  some luvin'!}
 {3000}{}{Just get the hell out of my room!}
@@ -127,10 +122,8 @@ you?}
 {5000}{}{Oh, sorry. I though he was dead. I though you killed him. He's not such a bad guy, after all. Just a little lonely.}
 {5010}{}{No problem.}
 {6000}{}{Thank you for what you did. No one ever took care of me like that before.}
-{6010}{}{[MANUAL: add player response/transition -> BigUpReact]}
-{6020}{}{I can really take care of you later.}
-{6030}{}{You're welcome.}
-{6040}{}{Unh.}
+{6010}{}{You're welcome.}
+{6020}{}{Unh.}
 {7000}{}{[MANUAL: add NPC dialogue for diagram node 'BigUpReact']}
 {7010}{}{[Done.]}
 {8000}{}{Is that all you can think about? Geez. Some people.}
@@ -138,31 +131,22 @@ you?}
 {9000}{}{I mean, my boss didn't even send some of his goons to help. You'd think for all the cash I make for that loser, he would at least live up to his part of the bargain.}
 {9010}{}{Who's your boss?}
 {9020}{}{What bargain?}
-{10000}{}{Gizmo, of course. He runs all the sin in this town. Killian sure as hell wouldn't put up
-with me or my kind. If it wasn't for the fact that I make Giz a whole hell of a lot of
-money, I'd have to do other things to him.}
-{10010}{}{Oh, baby, I understand. You gotta run home to momma. Well, come back here when you need
-some luvin'!}
+{10000}{}{Gizmo, of course. He runs all the sin in this town. Killian sure as hell wouldn't put up with me or my kind. If it wasn't for the fact that I make Giz a whole hell of a lot of money, I'd have to do other things to him.}
+{10010}{}{What else does Gizmo control?}
+{10020}{}{You should just hang it up and move on with your life.}
 {11000}{}{And, honey, those thoughts just don't do my stomach a whole lot of good.}
 {11010}{}{What else does Gizmo control?}
 {11020}{}{You should just hang it up and move on with your life.}
-{12000}{}{Just about every bad thing a person could do in this town. He owns the Casino. He runs
-me and some of the other gals, even some little kids. I hear he is trying to take over
-the bar.
----
-Giz wants to take care of Killian, if you get my meaning.}
+{12000}{}{Just about every bad thing a person could do in this town. He owns the Casino. He runs me and some of the other gals, even some little kids. I hear he is trying to take over the bar.}
 {12010}{}{[Done.]}
-{13000}{}{You're telling me. But what else can I do? It seems like my life has been designed by
-someone else. Oh, well. A girl has to make a living.}
-{13010}{}{Oh, baby, I understand. You gotta run home to momma. Well, come back here when you need
-some luvin'!}
+{13000}{}{You're telling me. But what else can I do? It seems like my life has been designed by someone else. Oh, well. A girl has to make a living.}
+{13010}{}{[Done.]}
 {14000}{}{But sugar, this one's for free.
 ---
 Thanks again, honey. We women gotta stick together.}
 {14010}{}{Oh, baby, I understand. You gotta run home to momma. Well, come back here when you need
-some luvin'!}
-{15000}{}{Why, honey, I take care of men, and they take care of me in return. Gizmo gets 25% and I
-supposedly get his protection. You saw how well that went, huh?"}
+ some luvin'!}
+{15000}{}{Why, honey, I take care of men, and they take care of me in return. Gizmo gets 25% and I supposedly get his protection. You saw how well that went, huh?}
 {15010}{}{What else does Gizmo control?}
 {16000}{}{Thanks again.}
 {16010}{}{[Done.]}

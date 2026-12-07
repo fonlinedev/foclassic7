@@ -1743,9 +1743,9 @@
 **********
     0 == inactive
     1 == active
-    2 == rescue objective reached
-    3 == Sinthia rescued
-    4 == quest completed
+    2 == negotiation started
+    3 == Sinthia rescued, peacefully
+    4 == quest completed, bad outcome
     5 == quest failed
 **********
 

@@ -112,7 +112,7 @@ uint e_OpenSkumpitt(array<uint>@ values)
     AddSkumpittPatrons();
     SetBarState(SP_OPENED, map);
 
-    _ReturnTime(17, 0);
+    _ReturnTime(17, 15);
 }
 
 // Spawn the Skumpitt bar patrons.

@@ -600,12 +600,12 @@ In order to do this, I have to find new electronic parts with that I can repair 
 
 :: New Quest Available ::}
 {7214002}{}{I'm looking into Sinthia's situation. I should be careful in the negotiation to no put her life in danger.}
-{7214003}{}{HARD_COMPLETED:Sinthia has been rescued and is safe.
+{7214003}{}{Sinthia has been rescued and is safe, the raider accepted the terms of the negotiation.}
+{7214004}{}{Sinthia has been rescued and is safe, but the raider has been killed.}
+
+{7214005}{}{HARD_COMPLETED:I was able to rescue Sinthia through the current plan.
 
 :: Quest Completed ::}
-{7214004}{}{I was unable to rescue Sinthia through the current plan.
-
-:: Quest Failed ::}
 
 {7214101}{}{Junktown: Rescue Sinthia}
 {7214102}{}{QUEST:Rescue Sinthia}
