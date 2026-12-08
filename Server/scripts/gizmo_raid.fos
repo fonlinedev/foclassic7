@@ -1,0 +1,416 @@
+//
+// FOnline: 2238
+// Rotators
+//
+// GizmoRaid.fos
+//
+
+#include "_maps.fos"
+#include "_vars.fos"
+#include "_macros.fos"
+#include "mapdata_h.fos"
+#include "npc_common_h.fos"
+#include "npc_planes_h.fos"
+#include "npc_roles_h.fos"
+#include "messages_h.fos"
+#include "utils_h.fos"
+#include "ITEMPID.H"
+
+#define GUARDS_KILLED    (4)
+#define RAID_REWARD_COUNT  250
+#define LARS_DIALOG_ID    (4010)
+#define SUCCESS_MSG_ID    (1)
+
+// npc roles (defines distance mob will attack from))
+#define ROLE_DEFAULT        (0)
+#define ROLE_AGRESSIVE      (1)
+#define ROLE_PASSIVE        (2)
+
+// useful variables
+#define ALERTED             # (cr)           (cr.StatBase[ST_VAR1]) // idle time is shorter if in that mode // note that it uses StatBase for read and write
+
+// idle time in milseconds (normal is slower for performance issues)
+#define IDLE_NORMAL         (5000)
+#define IDLE_ALERTED        (1000)
+
+import void NpcSetLevel(Critter& npc, int level) from "parameters";
+
+void map_init(Map& map, bool firstTime)
+{
+    // certainly
+    
+    uint proto = map.GetProtoId();
+    uint[] values = { proto };
+    map.SetEvent(MAP_EVENT_OUT_CRITTER, "_CritterOut");
+}
+
+void _CritterOut(Map& map, Critter& critter)
+{
+    GameVar@ var = GetLocalVar(LVAR_q_gizmo_raid_locid, critter.Id);
+    if(valid(var) && var.GetValue() != 0)
+    {
+        DeleteLocation(var.GetValue());
+        var = 0;
+    } 
+}
+
+uint StartLocation(Critter& player)
+{
+    Log("Creating Gizmo raid location for player " + player.Id);
+
+    int locId = CreateLocation(LOCATION_GizmoCasinoraid, 1575, 1825, null);
+
+    if(locId == 0)
+    {
+        Log("ERROR: CreateLocation failed.");
+        return 0;
+    }
+
+    Log("Location created: " + locId);
+
+    // Save location ID to player's local variable
+    GameVar@ locidv = GetLocalVar(LVAR_q_gizmo_raid_locid, player.Id);
+
+    if(!valid(locidv))
+    {
+        Log("ERROR: Could not access raid location variable for player " + player.Id);
+        DeleteLocation(locId);
+        return 0;
+    }
+
+    locidv = locId;
+
+    // Retrieve newly created location
+    Location@ location = GetLocation(locId);
+
+    if(!valid(location))
+    {
+        Log("ERROR: Newly created location cannot be retrieved.");
+        locidv = 0;
+        DeleteLocation(locId);
+        return 0;
+    }
+
+    // Retrieve instance map
+    Map@ map = location.GetMapByIndex(0);
+    Log("RAID DEBUG: Location ID = " + location.Id);
+    Log("RAID DEBUG: Runtime Map ID = " + map.Id);
+    Log("RAID DEBUG: Expected map prototype = 21");
+    if(!valid(map))
+    {
+        Log("ERROR: Map index 0 not found on newly created location.");
+        locidv = 0;
+        DeleteLocation(locId);
+        return 0;
+    }
+
+    // Initialize raid instance
+    SetTurnBasedAvailability(location);
+
+    map.SetData(MAP_DATA_GIZMO_RAID_OWNER, player.Id);
+
+    SetQuestGarbager(0, player.Id, locId, LVAR_q_jt_stop_gizmo, 4);
+
+    Log("Gizmo raid location successfully initialized.");
+    Log("Location ID: " + locId);
+    Log("Raid Map ID: " + map.Id);
+    Log("Owner ID: " + player.Id);
+
+    return uint(locId);
+}
+
+void r_TeleportToRaid(Critter& player, Critter@ npc)
+{
+    GameVar@ locidv = GetLocalVar(LVAR_q_gizmo_raid_locid, player.Id);
+    uint locId = (valid(locidv) ? uint(locidv.GetValue()) : 0);
+
+    Log("GIZMO RAID: Player=" + player.Id + " Saved Location ID=" + locId);
+
+    Location@ loc = (locId != 0 ? GetLocation(locId) : null);
+
+    if(!valid(loc))
+    {
+        Log("GIZMO RAID: Saved location invalid. Creating new instance.");
+
+        locId = StartLocation(player);
+
+        if(locId == 0)
+        {
+            Log("GIZMO RAID ERROR: StartLocation failed.");
+            return;
+        }
+
+        @loc = GetLocation(locId);
+    }
+
+    if(!valid(loc))
+    {
+        Log("GIZMO RAID ERROR: Location not found. ID=" + locId);
+        return;
+    }
+
+    Map@ map = loc.GetMapByIndex(0);
+
+    if(!valid(map))
+    {
+        Log("GIZMO RAID ERROR: Map index 0 invalid. Location=" + locId);
+        return;
+    }
+    Log("RETURN DEBUG: Saved Location ID = " + locId);
+    Log("RETURN DEBUG: Runtime Map ID = " + map.Id);
+    Log("GIZMO RAID: Location=" + locId + " Map=" + map.Id);
+
+    if(map.Id == 1)
+    {
+        Log("GIZMO RAID ERROR: Refusing to teleport player to map 1!");
+        return;
+    }
+
+    player.TransitToMap(map.Id, 0);
+}
+
+void r_StartRaid(Critter& player, Critter@ npc)
+{
+    Map@ map = player.GetMap();
+
+    if(!valid(map))
+    {
+        Log("Raid error: Player map not found!");
+        return;
+    }
+
+    // NPC starting entires
+    uint[] startEntires = { 11, 12, 13 };
+
+    // NPC destination entires
+    uint[] destEntires = { 21, 22, 23 };
+
+    // Activate each raid NPC
+    for(uint i = 0; i < startEntires.length(); i++)
+    {
+        Critter@ cr = GetCritterAtEntire(startEntires[i], map);
+
+        if(!valid(cr))
+        {
+            Log("Raid warning: NPC not found at entire " + startEntires[i]);
+            continue;
+        }
+
+        uint16 x = 0;
+        uint16 y = 0;
+
+        map.GetEntireCoords(destEntires[i], 0, x, y);
+
+        // Teleport NPC to its assigned position
+        cr.TransitToHex(x, y, 0);
+
+        // Find Skulz faction members
+        array<Critter@> crits;
+        uint num = cr.GetCritters(false, FIND_ALL, crits);
+
+        uint enemies = 0;
+
+        for(uint j = 0; j < num; j++)
+        {
+            if(!valid(crits[j]))
+                continue;
+
+            if(crits[j].Stat[ST_TEAM_ID] == FACTION_SKULZ)
+            {
+                cr.AddEnemyInStack(crits[j].Id);
+                enemies++;
+            }
+        }
+
+        Log("Raid NPC activated: " + cr.Id +
+            " | Destination: " + destEntires[i] +
+            " | Skulz enemies: " + enemies);
+    }
+
+    // Teleport player to the starting combat position
+    uint16 playerX = 0;
+    uint16 playerY = 0;
+
+    map.GetEntireCoords(24, 0, playerX, playerY);
+
+    player.TransitToHex(playerX, playerY, 0);
+
+    Log("Gizmo raid started. Player moved to entire 24.");
+}
+
+Critter@ GetOwner(Map& map)
+{
+    return GetCritter(map.GetLocation().GetMapByIndex(0).GetData(MAP_DATA_GIZMO_RAID_OWNER));
+}
+
+uint GetOwnerId(Map& map)
+{
+    return map.GetLocation().GetMapByIndex(0).GetData(MAP_DATA_GIZMO_RAID_OWNER);
+}
+
+void r_CompleterRaid(Critter& player, Critter@ npc)
+{
+    player.AddItem(PID_BOTTLE_CAPS, RAID_REWARD_COUNT);
+    player.StatBase[ST_EXPERIENCE] += 250;
+    if (player.ReputationBase[FACTION_JUNKTOWN] < 0) {
+        player.ReputationBase[FACTION_JUNKTOWN] = 300;
+    } else {
+        player.ReputationBase[FACTION_JUNKTOWN] += 300;
+    }    
+    player.SayMsg(SAY_NETMSG, TEXTMSG_DLG, DLGSTR(LARS_DIALOG_ID, SUCCESS_MSG_ID));
+}
+// =============================================
+// Critter stuff
+// =============================================
+
+void _Guard(Critter& cr, bool firstTime)
+{
+    cr.StatBase[ST_REPLICATION_TIME] = REPLICATION_NEVER;
+    cr.ModeBase[MODE_NO_HOME] = 1;
+    cr.SetEvent(CRITTER_EVENT_IDLE, "_MobIdle");
+    cr.SetEvent(CRITTER_EVENT_DEAD, "_Dead");
+    cr.SetEvent(CRITTER_EVENT_ATTACKED, "_Attacked");
+    cr.SetEvent(CRITTER_EVENT_MESSAGE, "_OnMessage");
+    cr.SetEvent(CRITTER_EVENT_SHOW_CRITTER, "_MobShowCritter");
+    cr.SetEvent(CRITTER_EVENT_HIDE_CRITTER, "_MobHideCritter");
+
+    if(firstTime)
+    {
+        NpcSetLevel(cr, 10);
+
+        Map @map = cr.GetMap();
+        map.SetData(MAP_DATA_GIZMO_RAID_GUARDS, map.GetData(MAP_DATA_GIZMO_RAID_GUARDS) + 1);
+    }
+}
+
+void _Dead(Critter& cr, Critter@ killer)
+{
+    Map@ map = cr.GetMap();
+    int count = map.GetData(MAP_DATA_GIZMO_RAID_GUARDS);
+    count--;
+    map.SetData(MAP_DATA_GIZMO_RAID_GUARDS, count);
+    if(count == 0)
+    {
+        GameVar@ var = GetLocalVar(LVAR_q_jt_stop_gizmo, GetOwnerId(map));        
+        if(valid(var))
+        {
+            var = GUARDS_KILLED;
+        }
+    }
+}
+
+bool _Attacked(Critter& cr, Critter& attacker)
+{
+    cr.SendMessage(MSG_IM_ATTACKED, attacker.Id, MESSAGE_TO_ALL_ON_MAP);
+    return false;
+}
+
+void _OnMessage(Critter& cr, Critter& fromCr, int message, int value)
+{
+    if(message == MSG_IM_ATTACKED)
+        AttackCritter(cr, fromCr);
+}
+
+void CheckOwner(Critter& cr, int p0, int p1, int p2)
+{
+    cr.Say(SAY_NETMSG, "Owner: " + GetSafePlayerName(cr.GetMap().GetData(MAP_DATA_GIZMO_RAID_OWNER)));
+}
+
+// =============================================
+// Mob script parts
+// =============================================
+
+//
+// Checks if critter is within attack distance
+//
+void _MobIdle(Critter& cr)
+{
+    // check critters in sight
+    array<Critter@> crits;
+    // get visible players
+    uint            num = cr.GetCritters(false, FIND_ALL, crits);
+    // check distance
+    uint dist = GetDistance(cr);
+    for(uint i = 0; i < num; i++)
+    {
+        if(GetCrittersDistantion(cr, crits[i]) > dist)
+            continue;
+        else
+        {
+            // attack
+            if(crits[i].IsPlayer() || crits[i].Stat[ST_TEAM_ID] == FACTION_JUNKTOWN)
+            {
+                cr.AddEnemyInStack(crits[i].Id);
+                return;
+            }
+        }
+    }
+    if(ALERTED(cr) > 0)
+    {
+        // MoveMob(mob, false);
+        cr.Wait(IDLE_ALERTED);
+    }
+    else
+    {
+        MoveMob(cr, false);
+        // mob.Say(SAY_NORM_ON_HEAD, "Don't care");
+        cr.Wait(IDLE_NORMAL);
+    }
+}
+
+void MoveMob(Critter& cr, bool run)
+{
+    int dist = Random(0, (cr.Stat[ST_NPC_ROLE] % 100 / 10));
+    if(dist == 0)
+    {
+        cr.MoveRandom();
+    }
+    else
+    {
+        // bool AddWalkPlane(Critter& npc, uint priory, uint16 hexX, uint16 hexY, uint8 dir, bool run, uint8 cut)
+        uint16 hexX = cr.HexX;
+        uint16 hexY = cr.HexY;
+        cr.GetMap().MoveHexByDir(hexX, hexY, Random(0, 5), dist);
+        AddWalkPlane(cr, 0, hexX, hexY, 0xff, run, 0);
+    }
+}
+
+//
+// Gets distance after which critter becomes agressive
+//
+uint GetDistance(Critter& cr)
+{
+    // TODO: damaged eye??
+    uint base = __LookNormal + 3 * cr.Stat[ST_PERCEPTION];
+
+    // switch works only for ints??
+    int role = int(cr.Stat[ST_NPC_ROLE]);
+    switch(role)
+    {
+    case ROLE_DEFAULT:
+        // mob.Say(SAY_NORM, "" + base + "/" + 3 + "=" + base/3);
+        return base / 3;
+    case ROLE_AGRESSIVE:
+        return base / 2;
+    case ROLE_PASSIVE:
+        return base / 4;
+    }
+    return base / 3;
+}
+//
+// Alerts that oponent is near
+//
+void _MobShowCritter(Critter& cr, Critter& showCrit)
+{
+    if(showCrit.IsPlayer() || showCrit.Stat[ST_TEAM_ID] == FACTION_JUNKTOWN)
+        ALERTED(cr) += 1;
+}
+
+void _MobHideCritter(Critter& cr, Critter& hideCrit)
+{
+    if(hideCrit.IsPlayer() || hideCrit.Stat[ST_TEAM_ID] == FACTION_JUNKTOWN)
+    {
+        if(ALERTED(cr) > 0)
+            ALERTED(cr) -= 1;
+    }
+}

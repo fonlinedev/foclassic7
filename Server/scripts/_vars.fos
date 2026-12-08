@@ -269,6 +269,7 @@
 #define LVAR_q_raiders_locid                    (7330)
 #define LVAR_quest_water_thief                  (7331)
 #define LVAR_quest_vault13_rebels               (7332)
+#define LVAR_quest_jk_dogmeat                   (7333)
 
 //	KLAMATH										#7600
 #define LVAR_q_klam_aldobooze                   (7601)
@@ -566,6 +567,7 @@
 #define LVAR_v15_shaft1                         (61013)
 #define LVAR_v15_shaft2                         (61014)
 
+#define LVAR_q_gizmo_raid_locid                 (61015)
 
 /*************************************************************************************
         Id	Type	Name		Start	Min	Max	Flags
@@ -1741,20 +1743,21 @@
 **********
     0 == inactive
     1 == active
-    2 == rescue objective reached
-    3 == Sinthia rescued
-    4 == quest completed
+    2 == negotiation started
+    3 == Sinthia rescued, peacefully
+    4 == quest completed, bad outcome
     5 == quest failed
 **********
 
-    $ 7215 1 q_jt_stop_gizmo	0	0	5	1
+    $ 7215 1 q_jt_stop_gizmo	0	0	6	1
 **********
     0 == inactive
     1 == active
     2 == Gizmo's plan exposed / countermeasure available
     3 == Gizmo's plan stopped
-    4 == quest completed
-    5 == quest failed
+    4 == all guards and gizmo killed
+    5 == quest completed
+    6 == quest failed
 **********
 
     $ 7216 1 q_jt_guard_caravans	0	0	4	1
@@ -1916,6 +1919,14 @@ Shared Hub state:
    2 == rebels discovered
    3 == quest completed (rebellion stopped)
    4 == quest failed
+**********
+
+   $    7333    1    quest_jk_dogmeat    0    0    2    1
+**********
+   0 == inactive
+   1 == active
+   2 == quest finished
+   
 **********
 
 
@@ -3285,6 +3296,10 @@ $	21016	1	LVAR_Book_Speaking          0	0	0	4
 	$	61014	1	v15_shaft2	0	0	1	0
 **********
 	Used to track vault 15 rope status. 0 = Not used, 1 = Rope is set.
+**********
+
+**********
+	$	61015	1	q_gizmo_raid_locid	0	0	1	0
 **********
 
 **********

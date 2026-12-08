@@ -12,6 +12,7 @@
 #include "_vars.fos"
 #include "ITEMPID.H"
 #include "follower_common.fos"
+#include "map_raiders_camp_lockers.fos"
 import bool   IsCompanion(Critter& follower) from "follower";
 import bool LockerOpen(Item& item) from "lockers";
 import bool LockerClose(Item& item) from "lockers";
@@ -51,10 +52,11 @@ void map_init(Map& map, bool firstTime)
     if(firstTime)
     {
         map.SetTurnBasedAvailability(true);
+        spawnLockers(map);
     }
     map.SetEvent(MAP_EVENT_IN_CRITTER, "_CritterIn");
     uint[] values = { map.GetProtoId() };
-    CreateTimeEvent(AFTER(REAL_MINUTE(5)), "cte_SpawnTandi", values, false);
+    spawnTandi(map);
 }
 
 void door_init(Item& item, bool firstTime)
@@ -69,21 +71,6 @@ void _CritterIn(Map& map, Critter& cr)
 
     if (isFollower(cr, TANDI_PID))
         return;
-
-    Map@   player_map = cr.GetMap();
-    if(valid(player_map))
-    {        
-        GameVar@ qVar = GetLocalVar(LVAR_q_shady_tandi, cr.Id);
-        if (valid(qVar)) {
-            if (qVar.GetValue() >= 1 && qVar.GetValue() <= 5) {
-                spawnTandi(player_map);
-            } else {
-                deleteTandi(player_map);
-            }            
-        } else {
-            Log("ERROR Tandi var invalid");
-        }
-    }
 }
 
 uint cte_SpawnTandi(array<uint>@ values) {
@@ -107,7 +94,7 @@ uint cte_SpawnTandi(array<uint>@ values) {
         Log("[TANDI] not found, spawning back");
         spawnTandi(map);
     }
-    return REAL_MINUTE(5);
+    return 0;
 }
 
 //
@@ -137,6 +124,7 @@ void spawnTandi(Map& map)
         LockerClose(cells[i]);
     }
 }
+
 // if Tandi is there but quest is inactive or finished
 void deleteTandi(Map& map)
 {

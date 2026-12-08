@@ -11447,6 +11447,97 @@ void _LockMap(Map& map)
     SetTimeoutForAll(map, TO_TRANSFER, REAL_SECOND(2238) + REAL_MS(800));
 }
 
+
+// Usage in-game: ~run cheats set_level <targetLevel> 0 0
+void set_level(Critter& player, int targetLevel, int, int)
+{
+    if (player.GetAccess() < ACCESS_ADMIN)
+    {
+        player.Say(SAY_NETMSG, "Access denied.");
+        return;
+    }
+
+    // Clamp between 1 and 100
+    if (targetLevel < 1) targetLevel = 1;
+    if (targetLevel > 100) targetLevel = 100;
+
+    int currentLevel = player.Stat[ST_LEVEL];
+
+    if (targetLevel > currentLevel)
+    {
+        // Loop level by level, adding EXP to force changedParam_Experience in parameters.fos to trigger
+        while (player.Stat[ST_LEVEL] < targetLevel && player.Stat[ST_LEVEL] < 100)
+        {
+            uint lvl = player.Stat[ST_LEVEL];
+            // Standard FO2 formula for next level EXP requirement: level * (level + 1) * 500
+            uint expNeeded = (lvl * (lvl + 1) * 500); 
+            
+            if (player.Stat[ST_EXPERIENCE] < expNeeded)
+            {
+                player.StatBase[ST_EXPERIENCE] = expNeeded;
+            }
+            else
+            {
+                // Fallback increment to guarantee level-up
+                player.StatBase[ST_EXPERIENCE] += 1000;
+            }
+        }
+
+        player.Say(SAY_NETMSG, "Level set to: " + player.Stat[ST_LEVEL]);
+    }
+    else if (targetLevel < currentLevel)
+    {
+        player.StatBase[ST_LEVEL] = targetLevel;
+        player.Say(SAY_NETMSG, "Level reduced to: " + targetLevel);
+    }
+    else
+    {
+        player.Say(SAY_NETMSG, "Already at level " + targetLevel);
+    }
+}
+
+void set_special(Critter& player, int p0, int p1, int p2)
+{
+    string statStr = "";
+    switch(p0)
+    {
+        case 1: statStr = "st"; break;
+        case 2: statStr = "pe"; break;
+        case 3: statStr = "en"; break;
+        case 4: statStr = "ch"; break;
+        case 5: statStr = "in"; break;
+        case 6: statStr = "ag"; break;
+        case 7: statStr = "lk"; break;
+        default: 
+            player.Say(SAY_NETMSG, "Invalid stat index (1-7)");
+            return;
+    }
+
+    if(statStr == "st") player.StatBase[ST_STRENGTH] = p1;
+    else if(statStr == "pe") player.StatBase[ST_PERCEPTION] = p1;
+    else if(statStr == "en") player.StatBase[ST_ENDURANCE] = p1;
+    else if(statStr == "ch") player.StatBase[ST_CHARISMA] = p1;
+    else if(statStr == "in") player.StatBase[ST_INTELLECT] = p1;
+    else if(statStr == "ag") player.StatBase[ST_AGILITY] = p1;
+    else if(statStr == "lk") player.StatBase[ST_LUCK] = p1;
+
+    player.Say(SAY_NETMSG, "Stat " + statStr + " set to " + p1);
+}
+
+void set_skill(Critter& player, int p0, int p1, int p2)
+{
+    // p0 = skill index (e.g. 200 for Small Guns), p1 = value (e.g. 300)
+    player.SkillBase[p0] = p1;
+    player.Say(SAY_NETMSG, "Skill " + p0 + " set to " + p1);
+}
+
+void set_stat_extended(Critter& player, int p0, int p1, int p2)
+{
+    // p0 = stat index, p1 = value
+    player.StatBase[p0] = p1;
+    player.Say(SAY_NETMSG, "Secondary Stat [" + p0 + "] set to " + p1);
+}
+
 void _DoNothing(Map& map)   // why am i needed, why?
 {}
 

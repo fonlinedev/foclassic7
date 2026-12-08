@@ -7,14 +7,18 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-0 1010 @
+7 1010 D _script dialog@d_IsNotBetweenHour 2 12 17 D _var p q_jt_rescue_sinthia = 0 #
+2 1020 D _var p q_jt_rescue_sinthia = 0 D _script dialog@d_IsBetweenHour 2 12 17 #
+3 1030 D _var p q_jt_rescue_sinthia = 1 #
+4 1040 D _var p q_jt_rescue_sinthia = 3 #
+15 1050 D _var p q_jt_rescue_sinthia = 4 @
 2 2000 None 0 #
 10 2010 #
 11 2020 #
 12 2030 @
 10 3000 None 0 #
-25 3010 #
-0 3020 @
+0 3010 #
+0 3020 R _var p q_jt_rescue_sinthia = 1 @
 25 4000 None 0 #
 34 4010 #
 14 4020 @
@@ -23,9 +27,9 @@ lang=engl
 14 6000 None 0 #
 0 6010 @
 11 7000 None 0 #
-0 7010 @
+0 7010 R _var p q_jt_rescue_sinthia = 1 @
 12 8000 None 0 #
-0 8010 @
+0 8010 R _var p q_jt_rescue_sinthia = 1 @
 3 9000 None 0 #
 0 9010 @
 4 10000 None 0 #
@@ -35,8 +39,7 @@ lang=engl
 0 11010 @
 5 12000 None 0 #
 0 12010 #
-0 12020 #
-14 12030 @
+0 12020 @
 6 13000 None 0 #
 15 13010 #
 16 13020 #
@@ -51,16 +54,16 @@ lang=engl
 17 17000 None 0 #
 0 17010 @
 7 18000 None 0 #
-18 18010 #
-19 18020 #
-20 18030 #
-21 18040 @
+18 18010 D _param p ST_INTELLECT } 3 #
+19 18020 D _param p ST_INTELLECT } 3 #
+20 18030 D _param p ST_INTELLECT } 3 #
+21 18040 D _param p ST_INTELLECT < 3 @
 18 19000 None 0 #
 0 19010 @
 19 20000 None 0 #
 0 20010 #
-27 20020 #
-28 20030 @
+36 20020 #
+35 20030 @
 27 21000 None 0 #
 35 21010 #
 36 21020 @
@@ -73,18 +76,19 @@ lang=engl
 36 24020 @
 20 25000 None 0 #
 0 25010 #
-29 25020 @
+37 25020 D _item p PID_BOTTLE_CAPS } 50 #
+38 25030 D _item p PID_BOTTLE_CAPS < 50 @
 29 26000 None 0 #
 37 26010 #
 38 26020 @
 37 27000 None 0 #
-0 27010 @
+0 27010 R _item p PID_BOTTLE_CAPS - 50 @
 38 28000 None 0 #
 0 28010 @
 21 29000 None 0 #
 30 29010 #
-27 29020 #
-28 29030 @
+35 29020 #
+36 29030 @
 30 30000 None 0 #
 0 30010 @
 8 31000 None 0 #
@@ -92,7 +96,7 @@ lang=engl
 22 31020 #
 23 31030 @
 22 32000 None 0 #
-31 32010 @
+0 32010 @
 31 33000 None 0 #
 39 33010 #
 40 33020 @
@@ -144,9 +148,12 @@ lang=engl
 {210}{}{You see a tough-looking woman.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
-{1010}{}{[MANUAL: initial branch condition/greeting -> go_to_room]}
-{2000}{}{Thank god you're here! Some crazy guy has Sinthia held hostage. He's threatening to kill
-her! You've got to help.}
+{1010}{}{default outside hours}
+{1020}{}{default - cheering}
+{1030}{}{sinthia quest rescue}
+{1040}{}{sinthia quest rescue finished}
+{1050}{}{sinthia quest rescue failed}
+{2000}{}{Thank god you're here! Some crazy guy has Sinthia held hostage. He's threatening to kill her! You've got to help.}
 {2010}{}{Nah, don't bother me.}
 {2020}{}{Hmm. I'll check it out.}
 {2030}{}{Dung!}
@@ -160,60 +167,48 @@ her! You've got to help.}
 {5010}{}{[Done.]}
 {6000}{}{[MANUAL: add NPC dialogue for diagram node 'BigDownReact']}
 {6010}{}{[Done.]}
-{7000}{}{[MANUAL: add NPC dialogue for diagram node 'UpReact']}
+{7000}{}{Help Sinthia. She's in trouble.}
 {7010}{}{[Done.]}
 {8000}{}{Oh, geez, I hope you can do it. He's in her room. Help her!}
 {8010}{}{[Done.]}
 {9000}{}{Help Sinthia. She's in trouble.}
 {9010}{}{[Done.]}
-{10000}{}{Thank you for helping Sinthia. She's usually not a problem. You deserve a good night's
-sleep. On me. But don't ask for another freebie.}
+{10000}{}{Thank you for helping Sinthia. She's usually not a problem. You deserve a good night's sleep. On me. But don't ask for another freebie.}
 {10010}{}{Hnn. Thug.}
 {10020}{}{Thanks.}
-{11000}{}{Enjoy your stay. Don't be a pain.
----
-No problem. Room #1. Follow me.}
+{11000}{}{Enjoy your stay. Don't be a pain.}
 {11010}{}{[Done.]}
-{12000}{}{You should have saved Sinthia. It's your fault she died. I hope you are happy with
-yourself.}
+{12000}{}{You should have saved Sinthia. It's your fault she died. I hope you are happy with yourself.}
 {12010}{}{Yeah, whatever.}
 {12020}{}{Hnnn.}
-{12030}{}{[MANUAL: add player response/transition -> BigDownReact]}
 {13000}{}{You killed Killian, didn't you?}
 {13010}{}{Yep, sure did.}
 {13020}{}{Nah, wasn't me. Really it wasn't.}
 {13030}{}{Hnn.}
-{14000}{}{You son of a bitch. I can't believe you killed him. He was a good man, and now I get all
-sorts of hell . . . get out, and don't come back.}
+{14000}{}{You son of a bitch. I can't believe you killed him. He was a good man, and now I get all sorts of hell . . . get out, and don't come back.}
 {14010}{}{[Done.]}
 {15000}{}{[MANUAL: add NPC dialogue for diagram node 'Marcelles29a']}
 {15010}{}{[MANUAL: add player response/transition -> Marcelles31]}
 {15020}{}{[MANUAL: add player response/transition -> Marcelles32]}
-{16000}{}{Yeah, whatever you say, but that's not what I heard. You'd better behave around here, or
-I'll get out ol' Betsy and ram some buckshot up your ass.}
+{16000}{}{Yeah, whatever you say, but that's not what I heard. You'd better behave around here, or I'll get out ol' Betsy and ram some buckshot up your ass.}
 {16010}{}{[MANUAL: add player response/transition -> BigDownReact]}
 {17000}{}{Get out! You're too dumb to realize what you did, but my life is hell now!}
 {17010}{}{[Done.]}
 {18000}{}{Welcome to the Crash House. How can I help you, stranger?}
 {18010}{}{I'm looking for some water.}
-{18020}{}{I need a good night's sleep.}
+{18020}{}{[Disabled] I need a good night's sleep.}
 {18030}{}{I'm looking for some info.}
 {18040}{}{Hnnn.}
-{19000}{}{Then you should try the Skum Pitt. I heard you can get a lot of water in your booze
-there.}
+{19000}{}{Then you should try the Skum Pitt. I heard you can get a lot of water in your booze there.}
 {19010}{}{[Done.]}
-{20000}{}{I don't know about that, but I will rent you a room. It's a good place to rest and heal
-up. $25 for a day, or a week is $150. Most people go for the weekly rate. You should, if
-you ask me.}
+{20000}{}{I don't know about that, but I will rent you a room. It's a good place to rest and heal up. $25 for a day, or a week is $150. Most people go for the weekly rate. You should, if you ask me.}
 {20010}{}{No, thanks.}
 {20020}{}{Just one night.}
 {20030}{}{Okay. A week.}
 {21000}{}{[MANUAL: add NPC dialogue for diagram node 'Marcelles08a']}
 {21010}{}{[MANUAL: add player response/transition -> Marcelles10]}
 {21020}{}{[MANUAL: add player response/transition -> Marcelles11]}
-{22000}{}{Have a good stay.
----
-Okay, thanks. Your room is room #1. Follow me. Don't be shooting any guns in here, okay?}
+{22000}{}{Have a good stay.@@Okay, thanks. Your room is room #1. Follow me. Don't be shooting any guns in here, okay?}
 {22010}{}{[Done.]}
 {23000}{}{You need some money before I can rent you a room.}
 {23010}{}{[Done.]}
@@ -223,6 +218,7 @@ Okay, thanks. Your room is room #1. Follow me. Don't be shooting any guns in her
 {25000}{}{I'm just a hotel manager, bub. Don't ask too much of me.}
 {25010}{}{No thanks.}
 {25020}{}{Here's $50, tell me what you know.}
+{25030}{}{Here's $50, tell me what you know.}
 {26000}{}{[MANUAL: add NPC dialogue for diagram node 'Marcelles14a']}
 {26010}{}{[MANUAL: add player response/transition -> Marcelles15]}
 {26020}{}{[MANUAL: add player response/transition -> Marcelles16]}

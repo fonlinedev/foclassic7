@@ -60,9 +60,9 @@ void _CritterOut(Map& map, Critter& cr)
             if (garl.StatBase[ST_CURRENT_HP] > 0) {
                 cr.Say(SAY_NETMSG, "You failed defeating Garl in the duel.");
                 rescueVar = DUEL_STARTED;
-            }            
+            }
         }
-    }    
+    }
 }
 
 Critter@ GetGarl(Map@ map)
@@ -102,7 +102,22 @@ Critter@ spawnGarl(Map& map)
         "garl@critter_init",
         "GARL"
     );
+
+    cr.ParamBase[ST_AP_REGEN_RATE] = -1;
+
+    cr.PerkBase[PE_BETTER_CRITICALS] += 1;
     
+    if(Random(0, 1) == 0)
+        cr.PerkBase[PE_STONEWALL] += 1;
+
+    if(Random(0, 1) == 0)
+        cr.PerkBase[PE_MORE_CRITICALS] += 1;
+
+    if(Random(0, 1) == 0)
+        cr.PerkBase[PE_TOUGHNESS] += 1;
+
+    if(Random(0, 5) == 0)
+        cr.TraitBase[TRAIT_HEAVY_HANDED] = 1;
     return cr;
 }
 

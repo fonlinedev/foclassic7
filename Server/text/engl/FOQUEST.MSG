@@ -576,19 +576,21 @@ In order to do this, I have to find new electronic parts with that I can repair 
 # 7213 / q_jt_gizmo_confession
 # Junktown, Get Gizmo's confession
 #=======================================
-{7213001}{}{Killian Darkwater suspects Gizmo is behind the trouble in Junktown. I should look for a way to obtain evidence or a confession that can connect Gizmo to the plot.
+{7213001}{}{Killian Darkwater suspects Gizmo is behind the trouble in Junktown. He needs proof of Gizmo's involvement before he can take action. I should find a way to obtain a confession or gather evidence that exposes Gizmo's plans.
 
 :: New Quest Available ::}
-{7213011}{}{I am trying to obtain Gizmo's confession. I should investigate the available leads and make sure I have what Killian needs before returning to him.}
-{7213070}{}{I have obtained the confession or evidence needed for Killian. I should return to him and present what I found.}
-{7213081}{}{I can no longer obtain or deliver Gizmo's confession through this approach.
 
-:: Quest Failed ::}
-{7213099}{}{HARD_COMPLETED:I obtained Gizmo's confession and brought the evidence to a conclusion.
+{7213002}{}{I've obtained Gizmo's confession or gathered evidence of his assassination plot against Killian Darkwater. I should return to Killian and show him what I've discovered so he can act against Gizmo.}
+{7213003}{}{HARD_COMPLETED:Gizmo's confession and evidence have been delivered to Killian Darkwater. His assassination plot has been exposed, giving Killian the opportunity to put an end to Gizmo's schemes in Junktown.
 
 :: Quest Completed ::}
+
+{7213004}{}{I've obtained Gizmo's confession, but I can no longer bring the evidence to Killian Darkwater or use it to expose Gizmo's plans.
+
+:: Quest Failed ::}
+
 {7213101}{}{Junktown: Get Gizmo's Confession}
-{7213102}{}{QUEST:Get Gizmo's confession}
+{7213102}{}{QUEST:Get Gizmo's Confession}
 
 #=======================================
 # 7214 / q_jt_rescue_sinthia
@@ -597,14 +599,14 @@ In order to do this, I have to find new electronic parts with that I can repair 
 {7214001}{}{I've heard that Sinthia needs help. I should find out where she is being held or threatened, learn what has happened, and work out how to get her to safety.
 
 :: New Quest Available ::}
-{7214011}{}{I'm looking into Sinthia's situation. I should follow the leads I've found and help her escape the danger she is in.}
-{7214070}{}{I've helped Sinthia reach safety. I should report back to anyone who asked me to help her.}
-{7214081}{}{I was unable to rescue Sinthia through the current plan.
+{7214002}{}{I'm looking into Sinthia's situation. I should be careful in the negotiation to no put her life in danger.}
+{7214003}{}{Sinthia has been rescued and is safe, the raider accepted the terms of the negotiation.}
+{7214004}{}{Sinthia has been rescued and is safe, but the raider has been killed.}
 
-:: Quest Failed ::}
-{7214099}{}{HARD_COMPLETED:Sinthia has been rescued and is safe.
+{7214005}{}{HARD_COMPLETED:I was able to rescue Sinthia through the current plan.
 
 :: Quest Completed ::}
+
 {7214101}{}{Junktown: Rescue Sinthia}
 {7214102}{}{QUEST:Rescue Sinthia}
 
@@ -612,17 +614,21 @@ In order to do this, I have to find new electronic parts with that I can repair 
 # 7215 / q_jt_stop_gizmo
 # Junktown, Stop Gizmo
 #=======================================
-{7215001}{}{Gizmo's influence is causing trouble in Junktown. I should investigate his plans and decide how to stop him before he can continue threatening the town.
+{7215001}{}{Killian Darkwater believes Gizmo is responsible for the trouble in Junktown. I should investigate Gizmo's activities, uncover his plans, and find a way to stop him before he can cause any more harm.
 
 :: New Quest Available ::}
-{7215011}{}{I'm working to stop Gizmo. I should follow the leads available to me and choose an approach that prevents him from carrying out his plans.}
-{7215070}{}{I've taken action to stop Gizmo. I should report back if the person who sent me expects confirmation.}
-{7215081}{}{I can no longer stop Gizmo through the approach I was following.
 
-:: Quest Failed ::}
-{7215099}{}{HARD_COMPLETED:Gizmo's threat to Junktown has been dealt with.
+{7215002}{}{I've uncovered Gizmo's plan to have Killian Darkwater assassinated. I should bring the evidence to Killian so he can prepare a countermeasure against Gizmo and put an end to his scheme.}
+{7215003}{}{I've exposed Gizmo's assassination plot to Killian Darkwater. With the evidence in hand, Killian can take action against Gizmo. I should make sure the threat to Junktown is dealt with.}
+{7215004}{}{I've decided to deal with Gizmo myself. I should go to the casino and eliminate Gizmo and all his guards to put an end to his influence over Junktown.}
+{7215005}{}{Gizmo's threat to Junktown has been dealt with. Whether through Killian's intervention or by eliminating Gizmo and his guards, the town is finally free of his schemes.
 
 :: Quest Completed ::}
+
+{7215006}{}{I failed to stop Gizmo's plans and can no longer prevent his scheme from threatening Junktown.
+
+:: Quest Failed ::}
+
 {7215101}{}{Junktown: Stop Gizmo}
 {7215102}{}{QUEST:Stop Gizmo}
 

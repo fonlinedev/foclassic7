@@ -161,8 +161,7 @@ void InitGreet() {
     //  Vault 13
     AddGreet(MAP_Vault13Level1, "Vault 13: Level 1");
     AddGreet(MAP_Vault13Level2, "Vault 13: Level 2");
-    AddGreet(MAP_Vault13Level3, "Vault 13: Level 3");
-    AddGreet(MAP_Vault13Level4, "Vault 13: Level 4");
+    AddGreet(MAP_Vault13Level4, "Vault 13: Level 3");
 
     //  Ares Military Base
     AddGreet(MAP_AresMilitaryBase_Entrance, "Ares Rocket Silo - Entrance");
@@ -450,7 +449,7 @@ void GreetPlayer(Critter@ player, Map@ map) {
         case MAP_Glow_Floor6:
         //  vault 13
         case MAP_Vault13Level2:
-        case MAP_Vault13Level3:
+       
         case MAP_Vault13Level4:
         //  ares
         case MAP_AresMilitaryBase_Entrance:
