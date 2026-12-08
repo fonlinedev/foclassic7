@@ -4,8 +4,6 @@
 
 This project is a customized FOClassic/FOnline prototype used for development and testing. Most original example content has been reduced while retaining functionality needed for more complex tests.
 
-Here's an updated `README.md` section you can use for FONLINE Revival. It keeps the setup instructions simple while clarifying the proprietary game-data requirement.
-
 ## Getting Started
 
 ### 1. Download the Executables
