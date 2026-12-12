@@ -1,0 +1,359 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+5 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 #
+9 3020 #
+10 3030 #
+11 3040 @
+9 4000 None 0 #
+0 4010 @
+10 5000 None 0 #
+24 5010 #
+25 5020 @
+24 6000 None 0 #
+0 6010 @
+25 7000 None 0 #
+0 7010 @
+11 8000 None 0 #
+0 8010 @
+4 9000 None 0 #
+0 9010 @
+5 10000 None 0 #
+12 10010 #
+12 10020 #
+12 10030 @
+12 11000 None 0 #
+13 11010 #
+14 11020 #
+15 11030 #
+30 11040 #
+17 11050 #
+0 11060 #
+18 11070 @
+13 12000 None 0 #
+0 12010 @
+14 13000 None 0 #
+26 13010 #
+27 13020 #
+28 13030 #
+29 13040 @
+26 14000 None 0 #
+0 14010 @
+27 15000 None 0 #
+35 15010 #
+36 15020 #
+36 15030 #
+37 15040 @
+35 16000 None 0 #
+0 16010 @
+36 17000 None 0 #
+0 17010 @
+37 18000 None 0 #
+0 18010 @
+28 19000 None 0 #
+0 19010 #
+38 19020 @
+38 20000 None 0 #
+0 20010 @
+29 21000 None 0 #
+0 21010 @
+15 22000 None 0 #
+0 22010 @
+16 23000 None 0 #
+30 23010 @
+30 24000 None 0 #
+14 24010 #
+15 24020 @
+17 25000 None 0 #
+0 25010 #
+31 25020 #
+32 25030 @
+31 26000 None 0 #
+14 26010 #
+0 26020 #
+32 26030 @
+32 27000 None 0 #
+39 27010 #
+40 27020 #
+41 27030 @
+39 28000 None 0 #
+40 28010 @
+40 29000 None 0 #
+0 29010 #
+44 29020 @
+44 30000 None 0 #
+0 30010 @
+41 31000 None 0 #
+0 31010 #
+45 31020 @
+45 32000 None 0 #
+0 32010 @
+18 33000 None 0 #
+0 33010 #
+0 33020 @
+6 34000 None 0 #
+13 34010 #
+14 34020 #
+15 34030 #
+16 34040 #
+17 34050 #
+0 34060 #
+18 34070 @
+7 35000 None 0 #
+16 35010 #
+17 35020 #
+0 35030 #
+18 35040 #
+19 35050 #
+20 35060 #
+21 35070 @
+19 36000 None 0 #
+0 36010 @
+20 37000 None 0 #
+0 37010 @
+21 38000 None 0 #
+0 38010 @
+8 39000 None 0 #
+16 39010 #
+17 39020 #
+0 39030 #
+22 39040 #
+23 39050 @
+22 40000 None 0 #
+0 40010 #
+33 40020 #
+34 40030 @
+33 41000 None 0 #
+0 41010 #
+42 41020 @
+42 42000 None 0 #
+46 42010 #
+0 42020 #
+47 42030 @
+46 43000 None 0 #
+0 43010 @
+47 44000 None 0 #
+46 44010 #
+0 44020 @
+34 45000 None 0 #
+43 45010 @
+43 46000 None 0 #
+48 46010 #
+49 46020 @
+48 47000 None 0 #
+0 47010 @
+49 48000 None 0 #
+46 48010 @
+23 49000 None 0 #
+0 49010 &
+
+[engl]
+{100}{}{Demetre}
+{200}{}{You see Demetre.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Demetre00]}
+{2000}{}{[MANUAL: add NPC dialogue for diagram node 'Demetre10']}
+{2010}{}{[Done.]}
+{3000}{}{Sorry, but we're paid good money to be sure the job gets done! We'll only hire the best! We've got to have reliable men and women on those caravans!
+---
+Huta?
+---
+Demetre ignores you.}
+{3010}{}{Like I really wanted a job, ya' loud-mouthed moron!}
+{3020}{}{Sorry to have bothered you.}
+{3030}{}{Please, can I have another job?}
+{3040}{}{Huta?}
+{4000}{}{Get out of here, you make me sick!}
+{4010}{}{[Done.]}
+{5000}{}{[MANUAL: add NPC dialogue for diagram node 'Demetre20a']}
+{5010}{}{[MANUAL: add player response/transition -> Demetre24]}
+{5020}{}{[MANUAL: add player response/transition -> Demetre23]}
+{6000}{}{Sorry, you'll have to see if one of the others' houses will take a risk with you. I can't afford to take another one.}
+{6010}{}{[Done.]}
+{7000}{}{Hell, no! I don't think you realize just how much is at stake! We can't afford to take the risk! Hell, I don't no how the Far Go Traders are still in business with all those missin' caravans!}
+{7010}{}{[Done.]}
+{8000}{}{Doing chems are we? Hell, it's a good thing we aren't hiring your ass again!}
+{8010}{}{[Done.]}
+{9000}{}{You're lucky, we almost lost that caravan you bugged out on! I'm afraid we can't hire you for any more jobs, sorry.}
+{9010}{}{[Done.]}
+{10000}{}{Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
+caravan in the wastes. Are you lookin' for a job?
+---
+Hmmm, you don't look very strong at all, but... you MUST be great with guns then to have
+survived the outside! Hell, you're probably one mean fighter when the time comes!
+---
+Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
+caravan in the wastes. Are you lookin' for a job?
+---
+You look pretty fit.
+---
+Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
+caravan in the wastes. Are you lookin' for a job?
+---
+You look pretty strong.
+---
+Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
+caravan in the wastes. Are you lookin' for a job?
+@@Damn, you look strong!@@Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn caravan in the wastes. Are you lookin' for a job?@@Damn! You look like you could lift a mountain!}
+{10010}{}{Yeah, so?}
+{10020}{}{What's it to you?}
+{10030}{}{Huh?}
+{11000}{}{That's just what we're lookin' for! You like the thrill and excitement of battle don't
+you?! Bullets flying everywhere, whippin' by your head, blowin' your enemy in two,
+seein' the fear in their eyes! Ahhhh, that's the life! You look like the kind of person
+that could serve us well, and we pay well! Oh yes, we do! We've just had a few new
+openin's, if you are interested; but of course you are, right?!}
+{11010}{}{I'll kill anything that gets in our way!}
+{11020}{}{What's the pay?}
+{11030}{}{No thanks.}
+{11040}{}{I need a water chip.}
+{11050}{}{What do you know about the missing caravans?}
+{11060}{}{I've got to go.}
+{11070}{}{Ugggg uggg!}
+{12000}{}{Yeah! I like you! You're hired! Go talk to Keri in the next room, she'll assign you to a
+caravan.}
+{12010}{}{[Done.]}
+{13000}{}{We pay 600 hub bucks a job! That's each way! Hell, people say we take all the dangerous routes but I say they're the most excitin'! You need a little excitement in your life, am I right? Of course I am!}
+{13010}{}{Hell, I think that's just what I'm lookin' for!}
+{13020}{}{Do you always talk so loud?}
+{13030}{}{Dangerous?}
+{13040}{}{No thanks, bub.}
+{14000}{}{Damn straight it is! Just go talk to Keri in the next room, she'll let you know when the
+next caravan is leavin'.}
+{14010}{}{[Done.]}
+{15000}{}{What, are you afraid of loud noises or somethin'?}
+{15010}{}{Yes.}
+{15020}{}{Only at night.}
+{15030}{}{No, but my ears were getting a little sore.}
+{15040}{}{No, I was just wondering you were deaf or dumb.}
+{16000}{}{Ha! That's a funny one! Well, if you think you can brave the darkness, come see me.}
+{16010}{}{[Done.]}
+{17000}{}{You're a smart little ass, are you? Well, it doesn't matter to me! Just as long as you defend the caravans I'll be satisfied. Go talk to Keri in the next room if you want a job.}
+{17010}{}{[Done.]}
+{18000}{}{Ha! Maybe both! Well, go talk to Keri in the next room if you do want a job.}
+{18010}{}{[Done.]}
+{19000}{}{Of course it's dangerous -- why else would I fork out 600 bucks?}
+{19010}{}{Oh, okay. Bye.}
+{19020}{}{I'll still take the job.}
+{20000}{}{Of course you will! Go talk to Keri in the next room, she works the schedules.}
+{20010}{}{[Done.]}
+{21000}{}{Bub? What the hell are you talkin' about? Well, no skin off my back.}
+{21010}{}{[Done.]}
+{22000}{}{Hell, that's disappointin', but oh well.}
+{22010}{}{[Done.]}
+{23000}{}{[MANUAL: add NPC dialogue for diagram node 'Demetre31a']}
+{23010}{}{[MANUAL: add player response/transition -> Demetre14]}
+{24000}{}{A water chip? Hmmm, haven't heard of one of those before. You might want to check with
+one of the shops outside -- they have lots of stuff. So, did you want a job?}
+{24010}{}{Well, what's it pay?}
+{24020}{}{No, not really.}
+{25000}{}{Not much, I've only lost two. I really have no idea why they're hittin' the Far Go
+Traders more then anyone else.}
+{25010}{}{Okay, thanks.}
+{25020}{}{Any suspicions?}
+{25030}{}{What about your routes and cargo?}
+{26000}{}{Who ever is doin' this has got to have one hell of a raidin' party. Our caravans are
+well armed and you would think that someone would have gotten away by now. They don't
+leave a trace.}
+{26010}{}{So, how much does that job pay?}
+{26020}{}{Okay, thanks.}
+{26030}{}{What about your routes and cargo?}
+{27000}{}{Hell, we go to more dangerous places than they do and our cargo is better!}
+{27010}{}{How is your cargo better?}
+{27020}{}{Just checking, thanks.}
+{27030}{}{You're full of crap!}
+{28000}{}{Well, okay -- maybe it's not better but we do carry a larger variety than them.}
+{28010}{}{Okay, thanks.}
+{29000}{}{[MANUAL: add NPC dialogue for diagram node 'Demetre17a']}
+{29010}{}{[MANUAL: add player response/transition -> DemetreEnd]}
+{29020}{}{[MANUAL: add player response/transition -> Demetre19]}
+{30000}{}{You know, Beth's been yapping about some Death Claw. I would check that out if I where
+you! I've heard a few rumors from other sources about somethin' creepin' around at night
+to the northwest.}
+{30010}{}{[Done.]}
+{31000}{}{[MANUAL: add NPC dialogue for diagram node 'Demetre17b']}
+{31010}{}{[MANUAL: add player response/transition -> DemetreEnd]}
+{31020}{}{[MANUAL: add player response/transition -> BigDownReact]}
+{32000}{}{[MANUAL: add NPC dialogue for diagram node 'BigDownReact']}
+{32010}{}{[Done.]}
+{33000}{}{Hell, I don't hire dirty chem cravers! If you want a job you better sober up!}
+{33010}{}{I'm no chem add . . . I mean . . . Arg!}
+{33020}{}{Blah!}
+{34000}{}{So? Do you want a job or what? I'm offerin' you a great chance at some excitement and
+lots of cash! You can never have too much of either!}
+{34010}{}{I'll kill anything that gets in our way!}
+{34020}{}{Oh, yeah. How much was that?}
+{34030}{}{No, thanks.}
+{34040}{}{I need a water chip.}
+{34050}{}{What do you know about the missing caravans?}
+{34060}{}{I've got to go.}
+{34070}{}{Ruk luk?}
+{35000}{}{Well, what are you waiting for? There are caravans to run!}
+{35010}{}{I need a water chip.}
+{35020}{}{Tell me what you know about the missing caravans.}
+{35030}{}{Okay, bye.}
+{35040}{}{Rik rok?}
+{35050}{}{They're not ready to leave yet.}
+{35060}{}{I've still got some things to do first.}
+{35070}{}{Roerow?}
+{36000}{}{Damn! You're missing out on some good action! I'm sure there are lots of people,
+creatures, and things waiting to attack the caravans! Nothing beats a good fire fight!
+Here - take this, it'll give you something to play with until the next caravan is ready
+to go. [He hands you a frag grenade.]
+---
+Damn! Do our caravans ever leave?}
+{36010}{}{[Done.]}
+{37000}{}{Don't take too long.}
+{37010}{}{[Done.]}
+{38000}{}{What about your boat?}
+{38010}{}{[Done.]}
+{39000}{}{Hey, you did a fine job on that last caravan -- good goin'! Did you need somethin'?}
+{39010}{}{I need a water chip.}
+{39020}{}{What do you know about the missing caravans?}
+{39030}{}{Nothing, bye.}
+{39040}{}{Yeah, I wanted another job.}
+{39050}{}{No. Just stopped by to say hi.}
+{40000}{}{Well, you should be talking to my daughter, Keri; she takes care of all that! She's in
+the next room.
+---
+I already told you. Just talk to Keri in the next room.}
+{40010}{}{Okay.}
+{40020}{}{Your daughter?}
+{40030}{}{That ugly thing is your daughter? That explains a lot!}
+{41000}{}{Yes, she's my pride and joy! Isn't she beautiful? Just talk to her when you want another
+job. Some day . . . hopefully soon, I'll be able to retire and she'll take over for me.}
+{41010}{}{Okay, thanks.}
+{41020}{}{You can't if you're both dead!}
+{42000}{}{Is that your poor attempt at a threat?}
+{42010}{}{It's not a threat! You're about to die!}
+{42020}{}{No, I'm sorry. I've got to go. Bye!}
+{42030}{}{Yeah, well, I gave it the old college try!}
+{43000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{43010}{}{[Done.]}
+{44000}{}{Well I've got to admit, I've heard better.}
+{44010}{}{Well, you're still going to die!}
+{44020}{}{Yeah, I know. See ya.}
+{45000}{}{[MANUAL: add NPC dialogue for diagram node 'Demetre33a']}
+{45010}{}{[MANUAL: add player response/transition -> Demetre35]}
+{46000}{}{You dare insult someone's family? I should rip your heart out!}
+{46010}{}{I'm sorry, I was just kidding!}
+{46020}{}{I'll do more than insult you!}
+{47000}{}{Too late for apologies! [His face gets very red . . . then in a calm, controlled voice.]
+Get, before I make good on my threat!}
+{47010}{}{[Done.]}
+{48000}{}{[MANUAL: add NPC dialogue for diagram node 'Demetre35a']}
+{48010}{}{[MANUAL: add player response/transition -> combat]}
+{49000}{}{Uh, okay.}
+{49010}{}{[Done.]}
+

@@ -2,7 +2,7 @@
 Version              4
 MaxHexX              200
 MaxHexY              200
-WorkHexX             48
+WorkHexX             106
 WorkHexY             39
 ScriptModule         -
 ScriptFunc           -
@@ -9596,6 +9596,12 @@ MapObjType           1
 ProtoId              146
 MapX                 105
 MapY                 32
+ScriptName           faction_locker
+FuncName             locker_init
+Item_Val0            31
+Item_Val1            100
+Item_Val2            4024
+Item_Val3            1
 
 MapObjType           2
 ProtoId              5622
@@ -9651,6 +9657,12 @@ MapObjType           1
 ProtoId              145
 MapX                 117
 MapY                 32
+ScriptName           faction_locker
+FuncName             locker_init
+Item_Val0            31
+Item_Val1            100
+Item_Val2            4024
+Item_Val3            1
 
 MapObjType           2
 ProtoId              5622
@@ -9766,6 +9778,12 @@ MapObjType           1
 ProtoId              63
 MapX                 116
 MapY                 33
+ScriptName           faction_locker
+FuncName             locker_init
+Item_Val0            31
+Item_Val1            100
+Item_Val2            4024
+Item_Val3            1
 
 MapObjType           2
 ProtoId              5530
@@ -12960,7 +12978,7 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2549
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  1
 Critter_ParamIndex2  ST_BAG_ID
@@ -15600,26 +15618,6 @@ ProtoId              2581
 MapX                 55
 MapY                 82
 
-MapObjType           0
-ProtoId              195
-MapX                 57
-MapY                 82
-Critter_Cond         1
-Critter_Anim1        0
-Critter_Anim2        0
-Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
-Critter_ParamIndex1  ST_AI_ID
-Critter_ParamValue1  1
-Critter_ParamIndex2  ST_BAG_ID
-Critter_ParamValue2  0
-Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  1
-Critter_ParamIndex4  ST_NPC_ROLE
-Critter_ParamValue4  0
-Critter_ParamIndex5  ST_REPLICATION_TIME
-Critter_ParamValue5  0
-
 MapObjType           2
 ProtoId              2209
 MapX                 60
@@ -15846,26 +15844,6 @@ MapObjType           2
 ProtoId              5594
 MapX                 55
 MapY                 84
-
-MapObjType           0
-ProtoId              217
-MapX                 61
-MapY                 84
-Critter_Cond         1
-Critter_Anim1        0
-Critter_Anim2        0
-Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
-Critter_ParamIndex1  ST_AI_ID
-Critter_ParamValue1  1
-Critter_ParamIndex2  ST_BAG_ID
-Critter_ParamValue2  0
-Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  1
-Critter_ParamIndex4  ST_NPC_ROLE
-Critter_ParamValue4  0
-Critter_ParamIndex5  ST_REPLICATION_TIME
-Critter_ParamValue5  0
 
 MapObjType           2
 ProtoId              5510
@@ -16469,26 +16447,6 @@ ProtoId              2141
 MapX                 58
 MapY                 88
 LightDistance        8
-
-MapObjType           0
-ProtoId              170
-MapX                 59
-MapY                 89
-Critter_Cond         1
-Critter_Anim1        0
-Critter_Anim2        0
-Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
-Critter_ParamIndex1  ST_AI_ID
-Critter_ParamValue1  1
-Critter_ParamIndex2  ST_BAG_ID
-Critter_ParamValue2  0
-Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  1
-Critter_ParamIndex4  ST_NPC_ROLE
-Critter_ParamValue4  0
-Critter_ParamIndex5  ST_REPLICATION_TIME
-Critter_ParamValue5  0
 
 MapObjType           2
 ProtoId              5530
@@ -20780,8 +20738,8 @@ Scenery_ToMapPid     224
 
 MapObjType           2
 ProtoId              3853
-MapX                 79
-MapY                 29
+MapX                 76
+MapY                 27
 
 MapObjType           2
 ProtoId              3853
@@ -22813,26 +22771,21 @@ MapY                 13
 MapObjType           2
 ProtoId              4012
 MapX                 92
-MapY                 13
+MapY                 12
 
 MapObjType           2
 ProtoId              4012
 MapX                 93
-MapY                 13
+MapY                 12
 
 MapObjType           2
 ProtoId              4012
 MapX                 94
-MapY                 12
+MapY                 11
 
 MapObjType           2
 ProtoId              4012
 MapX                 95
-MapY                 12
-
-MapObjType           2
-ProtoId              4012
-MapX                 96
 MapY                 11
 
 MapObjType           2
@@ -23115,7 +23068,7 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2258
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  18
 Critter_ParamIndex2  ST_BAG_ID
@@ -23144,7 +23097,7 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2257
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  18
 Critter_ParamIndex2  ST_BAG_ID
@@ -23202,11 +23155,11 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2255
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  13
 Critter_ParamIndex2  ST_BAG_ID
-Critter_ParamValue2  0
+Critter_ParamValue2  332
 Critter_ParamIndex3  ST_TEAM_ID
 Critter_ParamValue3  12
 Critter_ParamIndex4  ST_NPC_ROLE
@@ -23231,11 +23184,11 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2253
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  13
 Critter_ParamIndex2  ST_BAG_ID
-Critter_ParamValue2  0
+Critter_ParamValue2  400
 Critter_ParamIndex3  ST_TEAM_ID
 Critter_ParamValue3  12
 Critter_ParamIndex4  ST_NPC_ROLE
@@ -23260,7 +23213,7 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2254
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  13
 Critter_ParamIndex2  ST_BAG_ID
@@ -23289,11 +23242,11 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2253
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  13
 Critter_ParamIndex2  ST_BAG_ID
-Critter_ParamValue2  0
+Critter_ParamValue2  327
 Critter_ParamIndex3  ST_TEAM_ID
 Critter_ParamValue3  12
 Critter_ParamIndex4  ST_NPC_ROLE
@@ -23795,11 +23748,13 @@ ProtoId              54
 MapX                 116
 MapY                 79
 Dir                  3
+ScriptName           peasant_random
+FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  2256
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  25
 Critter_ParamIndex2  ST_BAG_ID
@@ -24143,7 +24098,7 @@ MapY                 136
 MapObjType           2
 ProtoId              3853
 MapX                 84
-MapY                 29
+MapY                 27
 
 MapObjType           2
 ProtoId              3853
@@ -24162,5 +24117,107 @@ ProtoId              3853
 MapX                 124
 MapY                 101
 Scenery_ToEntire     6
+
+MapObjType           2
+ProtoId              4022
+MapX                 165
+MapY                 104
+Scenery_ToMapPid     223
+
+MapObjType           2
+ProtoId              4022
+MapX                 167
+MapY                 104
+Scenery_ToMapPid     223
+
+MapObjType           0
+ProtoId              307
+MapX                 59
+MapY                 88
+ScriptName           peasant_random
+FuncName             critter_init
+Critter_Cond         1
+Critter_Anim1        0
+Critter_Anim2        0
+Critter_ParamIndex0  ST_DIALOG_ID
+Critter_ParamValue0  0
+Critter_ParamIndex1  ST_AI_ID
+Critter_ParamValue1  14
+Critter_ParamIndex2  ST_BAG_ID
+Critter_ParamValue2  0
+Critter_ParamIndex3  ST_TEAM_ID
+Critter_ParamValue3  0
+Critter_ParamIndex4  ST_NPC_ROLE
+Critter_ParamValue4  0
+Critter_ParamIndex5  ST_REPLICATION_TIME
+Critter_ParamValue5  0
+Critter_ParamIndex6  ST_FACTION_RANK
+Critter_ParamValue6  0
+Critter_ParamIndex7  ST_FACTION_MODE
+Critter_ParamValue7  0
+Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
+Critter_ParamValue8  48
+Critter_ParamIndex9  ST_LEVEL
+Critter_ParamValue9  0
+
+MapObjType           0
+ProtoId              239
+MapX                 61
+MapY                 83
+ScriptName           peasant_random
+FuncName             critter_init
+Critter_Cond         1
+Critter_Anim1        0
+Critter_Anim2        0
+Critter_ParamIndex0  ST_DIALOG_ID
+Critter_ParamValue0  0
+Critter_ParamIndex1  ST_AI_ID
+Critter_ParamValue1  13
+Critter_ParamIndex2  ST_BAG_ID
+Critter_ParamValue2  0
+Critter_ParamIndex3  ST_TEAM_ID
+Critter_ParamValue3  0
+Critter_ParamIndex4  ST_NPC_ROLE
+Critter_ParamValue4  0
+Critter_ParamIndex5  ST_REPLICATION_TIME
+Critter_ParamValue5  0
+Critter_ParamIndex6  ST_FACTION_RANK
+Critter_ParamValue6  0
+Critter_ParamIndex7  ST_FACTION_MODE
+Critter_ParamValue7  0
+Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
+Critter_ParamValue8  34
+Critter_ParamIndex9  ST_LEVEL
+Critter_ParamValue9  0
+
+MapObjType           0
+ProtoId              447
+MapX                 56
+MapY                 81
+ScriptName           peasant_random
+FuncName             critter_init
+Critter_Cond         1
+Critter_Anim1        0
+Critter_Anim2        0
+Critter_ParamIndex0  ST_DIALOG_ID
+Critter_ParamValue0  0
+Critter_ParamIndex1  ST_AI_ID
+Critter_ParamValue1  45
+Critter_ParamIndex2  ST_BAG_ID
+Critter_ParamValue2  0
+Critter_ParamIndex3  ST_TEAM_ID
+Critter_ParamValue3  0
+Critter_ParamIndex4  ST_NPC_ROLE
+Critter_ParamValue4  0
+Critter_ParamIndex5  ST_REPLICATION_TIME
+Critter_ParamValue5  0
+Critter_ParamIndex6  ST_FACTION_RANK
+Critter_ParamValue6  0
+Critter_ParamIndex7  ST_FACTION_MODE
+Critter_ParamValue7  0
+Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
+Critter_ParamValue8  37
+Critter_ParamIndex9  ST_LEVEL
+Critter_ParamValue9  0
 
 

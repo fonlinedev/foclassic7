@@ -1,0 +1,287 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 #
+5 2010 #
+6 2020 #
+7 2030 #
+8 2040 @
+5 3000 None 0 #
+0 3010 @
+6 4000 None 0 #
+5 4010 #
+10 4020 #
+11 4030 @
+10 5000 None 0 #
+7 5010 #
+13 5020 #
+14 5030 @
+7 6000 None 0 #
+5 6010 #
+12 6020 #
+13 6030 @
+12 7000 None 0 #
+14 7010 #
+19 7020 @
+14 8000 None 0 #
+0 8010 @
+19 9000 None 0 #
+14 9010 #
+38 9020 D _item p PID_BOTTLE_CAPS } 1000 #
+39 9030 D _item p PID_BOTTLE_CAPS } 800 #
+40 9040 D _param p ST_STRENGTH } 9 #
+34 9050 D _param p ST_STRENGTH < 9 @
+27 10000 None 0 #
+31 10010 #
+38 10020 @
+31 11000 None 0 #
+0 11010 @
+38 12000 None 0 #
+43 12010 R _item p PID_BOTTLE_CAPS - 1000 @
+43 13000 None 0 #
+14 13010 #
+9 13020 @
+23 14000 None 0 #
+9 14010 @
+9 15000 None 0 #
+8 15010 #
+12 15020 #
+14 15030 #
+15 15040 #
+16 15050 #
+17 15060 @
+8 16000 None 0 #
+0 16010 @
+15 17000 None 0 #
+14 17010 #
+20 17020 #
+21 17030 #
+22 17040 @
+20 18000 None 0 #
+30 18010 #
+31 18020 @
+30 19000 None 0 #
+41 19010 @
+41 20000 None 0 #
+14 20010 #
+23 20020 @
+21 21000 None 0 #
+31 21010 #
+31 21020 #
+32 21030 @
+32 22000 None 0 #
+41 22010 @
+22 23000 None 0 #
+33 23010 #
+34 23020 @
+33 24000 None 0 #
+41 24010 @
+34 25000 None 0 #
+0 25010 @
+16 26000 None 0 #
+14 26010 #
+23 26020 @
+17 27000 None 0 #
+14 27010 #
+35 27020 D _item p PID_BOTTLE_CAPS } 300 #
+25 27030 D _item p PID_BOTTLE_CAPS } 240 #
+26 27040 @
+24 28000 None 0 #
+31 28010 #
+35 28020 @
+35 29000 None 0 #
+42 29010 R _item p PID_BOTTLE_CAPS - 300 @
+42 30000 None 0 #
+14 30010 #
+23 30020 #
+44 30030 @
+44 31000 None 0 #
+0 31010 #
+14 31020 #
+23 31030 @
+11 32000 None 0 #
+18 32010 @
+18 33000 None 0 #
+0 33010 @
+25 34000 None 0 #
+31 34010 #
+31 34020 #
+36 34030 @
+36 35000 None 0 #
+42 35010 @
+26 36000 None 0 #
+34 36010 #
+37 36020 @
+37 37000 None 0 #
+42 37010 @
+28 38000 None 0 #
+31 38010 #
+31 38020 #
+39 38030 @
+39 39000 None 0 #
+43 39010 R _item p PID_BOTTLE_CAPS - 800 @
+29 40000 None 0 #
+34 40010 #
+40 40020 @
+40 41000 None 0 #
+43 41010 @
+13 42000 None 0 #
+9 42010 @
+3 43000 None 0 #
+0 43010 @
+4 44000 None 0 #
+9 44010 &
+
+[engl]
+{100}{}{Lemmy}
+{200}{}{You see a shifty looking character.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Lemmy01]}
+{2000}{}{So'a, whatcha doin' in the Hub?}
+{2010}{}{I don't really see where that is any of your business.}
+{2020}{}{Why?}
+{2030}{}{Looking for something that I need.}
+{2040}{}{Where my Mommie?!?}
+{3000}{}{No sweat off my back. Just seein' if I could be neighborly like. [Lemmy turns away]}
+{3010}{}{[Done.]}
+{4000}{}{@sex@|Well, you look like a businessman. And I'm a businessman, and I thought we could, ah, discuss, ah, business.||Well, you look like a businesswoman. And I'm a in business, so I thought we could, ah, discuss, ah, business.|}
+{4010}{}{I don't think I want to have anything to do with your "business".}
+{4020}{}{Well, what do you do around here?}
+{4030}{}{I think I'm just going to give you the business!}
+{5000}{}{I do a little bit of this, and a little bit of that. I get things and information for people, whatever they might need or be lookin' for.}
+{5010}{}{Well, I do need some things.}
+{5020}{}{Anything you can tell me about specifically?}
+{5030}{}{I'll see you later.}
+{6000}{}{Well, we all got needs. I might be able to help with some of 'em. So what sort of needs do you got?}
+{6010}{}{I certainly don't need anything you might be talking about.}
+{6020}{}{Needs, huh? I understand needs, but what might you know about satiating these needs?}
+{6030}{}{I have need of some information.}
+{7000}{}{Stuff for needs, huh? Well, I knows a guy over in Old Town that can probably fix you up with some stuff like that. But you know what? He needs to know who you are before you show up at his doorstep.}
+{7010}{}{I can see where this is going. I'll find him on my own.}
+{7020}{}{Let me guess. This "invite" is going to "costs" me?}
+{8000}{}{Not a problem. If there's anything else you might be wanting, you come and talk to Lemmy first.}
+{8010}{}{[Done.]}
+{9000}{}{Exactly. So I'm thinking... only for you of course... 1000 caps so youse can talks to this guy without him blowing your head off first.}
+{9010}{}{Can't afford that.}
+{9020}{}{Alright, I'll pay your price.}
+{9030}{}{How about 800 caps instead?}
+{9040}{}{Because you like me so much Lemmy, why don't you just do it for free? [As you flex your
+muscles]}
+{9050}{}{Because you like me so much Lemmy, why don't you just do it for free? [As you flex your muscles]}
+{10000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy24a']}
+{10010}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{10020}{}{[MANUAL: add player response/transition -> Lemmy24d]}
+{11000}{}{Now, now. I wouldn't be the man I am if I gave information away for less than it's worth. Come back when you've got the caps.}
+{11010}{}{[Done.]}
+{12000}{}{[Lemmy takes your money]}
+{12010}{}{So?}
+{13000}{}{Well, what you gotta' do is find your way over to Old Town. Over there is a guy named Vance. Just talk to him. Like I said, I'll let him know you're coming.}
+{13010}{}{Thanks.}
+{13020}{}{You're all heart. Can I ask you a few more things?}
+{14000}{}{Sure, what else do you want to know about?}
+{14010}{}{[MANUAL: add player response/transition -> Lemmy18]}
+{15000}{}{Sure, what else do you want to know about?}
+{15010}{}{Where my Mommie?!?}
+{15020}{}{Well, I'm looking for a certain commodity, if you know what I mean.}
+{15030}{}{Nothing right now.}
+{15040}{}{Anything you know about Water Chips that you can tell me?}
+{15050}{}{What do you know about Decker?}
+{15060}{}{Do you know anything about the missing caravans?}
+{16000}{}{Not really sure big fella. I'll see ya around.}
+{16010}{}{Ahh.}
+{17000}{}{So, you think I might know a little more about those Water Chip things, huh? Well, you might be right. It's gonna' cost you, though. I think 500 bottle caps oughta' do it.}
+{17010}{}{Too rich for my blood.}
+{17020}{}{Alright, what's the info?}
+{17030}{}{I'll give you 400 instead.}
+{17040}{}{I think you need to tell me, right now, and without the freakin' caps!}
+{18000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy10a']}
+{18010}{}{[MANUAL: add player response/transition -> Lemmy13]}
+{18020}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{19000}{}{[Lemmy takes your money]}
+{19010}{}{[MANUAL: add player response/transition -> Lemmy16]}
+{20000}{}{Well, so here's what I know about the Water Chips. The thing I've heard is that they all
+used to come from the Vaults. So if I was lookin' for one, I'd find out where the rest
+of these Vaults were. I'm not sure where all the Vaults are exactly, but I've heard that
+there are about 4 around here somewhere's.}
+{20010}{}{Thanks.}
+{20020}{}{I want to ask you a few more questions.}
+{21000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy10b']}
+{21010}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{21020}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{21030}{}{[MANUAL: add player response/transition -> Lemmy14]}
+{22000}{}{Well, that's fair enough. I'll take that instead.}
+{22010}{}{[MANUAL: add player response/transition -> Lemmy16]}
+{23000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy10c']}
+{23010}{}{[MANUAL: add player response/transition -> Lemmy15]}
+{23020}{}{[MANUAL: add player response/transition -> Lemmy12]}
+{24000}{}{Ok, Ok, Ok, see I was just kidding about paying for the info. Good joke, huh?}
+{24010}{}{[MANUAL: add player response/transition -> Lemmy16]}
+{25000}{}{Trying to intimidate poor old Lemmy, huh? Well, I's not afraid of the likes of you. I'll
+just be seein' you around.}
+{25010}{}{[Done.]}
+{26000}{}{Now, normally I don't mind selling information, but you're not gonna' get anything
+outta' Lemmy about Mr. Decker.}
+{26010}{}{Thanks.}
+{26020}{}{Ok, but can I ask you about some other things?}
+{27000}{}{Missing caravans, huh? Well, I might be knowin' a bit about those. It's gonna cost you 300 caps, though.}
+{27010}{}{Too rich for my blood.}
+{27020}{}{Alright, what do you know?}
+{27030}{}{I'll give you 240.}
+{27040}{}{I think you need to tell me, right now, and without the freakin' caps!}
+{28000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy20a']}
+{28010}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{28020}{}{[MANUAL: add player response/transition -> Lemmy20d]}
+{29000}{}{[Lemmy takes your money]}
+{29010}{}{So?}
+{30000}{}{Well, I'm not really that sure, but what I's heard is that it ain't what everybody thinks. Some new guy is getting into the action with some kind of mutants or something.
+But don't quote me on that.}
+{30010}{}{Thanks.}
+{30020}{}{Can I ask you another question?}
+{30030}{}{Figures. Is there anything I can quote you on, Lemmy?}
+{31000}{}{Now, you might be insinuating that Lemmy ain't a stand-up guy. Well, you's right. But
+Lemmy is an ALIVE type of guy.}
+{31010}{}{Well, I'm going to make you a lying down and not breathing type of guy!}
+{31020}{}{Forget about it. See ya'.}
+{31030}{}{Ok, forget about it. Can I ask you another question?}
+{32000}{}{[MANUAL: add NPC dialogue for diagram node 'LemmyCombat']}
+{32010}{}{[MANUAL: add player response/transition -> combat]}
+{33000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{33010}{}{[Done.]}
+{34000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy20b']}
+{34010}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{34020}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{34030}{}{[MANUAL: add player response/transition -> Lemmy20e]}
+{35000}{}{Well, that's fair enough. I'll take that instead.}
+{35010}{}{[MANUAL: add player response/transition -> Lemmy21]}
+{36000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy20c']}
+{36010}{}{[MANUAL: add player response/transition -> Lemmy12]}
+{36020}{}{[MANUAL: add player response/transition -> Lemmy20f]}
+{37000}{}{Ok, Ok, Ok, see I was just kidding about paying for the info. Good joke, huh?}
+{37010}{}{[MANUAL: add player response/transition -> Lemmy21]}
+{38000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy24b']}
+{38010}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{38020}{}{[MANUAL: add player response/transition -> Lemmy11]}
+{38030}{}{[MANUAL: add player response/transition -> Lemmy24e]}
+{39000}{}{Well, that's fair enough. I'll take that instead.}
+{39010}{}{So?}
+{40000}{}{[MANUAL: add NPC dialogue for diagram node 'Lemmy24c']}
+{40010}{}{[MANUAL: add player response/transition -> Lemmy12]}
+{40020}{}{[MANUAL: add player response/transition -> Lemmy24f]}
+{41000}{}{Ok, Ok, Ok, see I was just kidding about paying for the info. Good joke, huh?}
+{41010}{}{Tell me now.}
+{42000}{}{So, you're lookin' for information, huh? Being a respectable businessman, I gots overhead, so I'll need a few caps to tell you what you need to know. Now that we got that straight, whattcha' wanna' know about?}
+{42010}{}{[MANUAL: add player response/transition -> Lemmy18]}
+{43000}{}{Sorry man, got things to do. Nice chattin' with you, though.}
+{43010}{}{[Done.]}
+{44000}{}{Well, you've come back to talk to your old firend Lemmy, huh? What's it I can help you
+with?}
+{44010}{}{[MANUAL: add player response/transition -> Lemmy18]}
+

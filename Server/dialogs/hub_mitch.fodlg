@@ -12,10 +12,9 @@ lang=engl
 2 1030 D _var n name_mem_npc_player = 1 @
 2 2000 None 0 #
 4 2010 D _param p ST_INTELLECT > 3 #
-6 2020 D _var p q_jt_power_house_handy = 1 #
-0 2030 D _param p ST_INTELLECT > 3 #
-3 2040 D _param p ST_INTELLECT < 4 #
-0 2050 D _param p ST_INTELLECT < 4 @
+0 2020 D _param p ST_INTELLECT > 3 #
+3 2030 D _param p ST_INTELLECT < 4 #
+0 2040 D _param p ST_INTELLECT < 4 @
 3 3000 None 0 #
 0 3010 @
 4 4000 None 0 #
@@ -63,11 +62,10 @@ lang=engl
 {1030}{}{Familiar}
 {2000}{}{Hello, how can I help you?@@How may I help you today?}
 {2010}{}{I'd like to buy something.@@I want to buy something.@@Show me what you have to sell.}
-{2020}{}{I've heard you might have a robot motivator unit for purchase?}
-{2030}{}{Nevermind. Bye.@@Nothing. Thanks.}
-{2040}{}{Runk.}
-{2050}{}{Me going. Bye.@@Me not, me go.}
-{3000}{}{Sorry, I can't understand you. Come back when you finish school.}
+{2020}{}{Nevermind. Bye.@@Nothing. Thanks.}
+{2030}{}{Runk.}
+{2040}{}{Me going. Bye.@@Me not, me go.}
+{3000}{}{Sorry, I can't understand you. Come back when you get more of a brain.}
 {3010}{}{Uh.}
 {4000}{}{Great. Here's what I have.@@Great, always looking for new things.}
 {4010}{}{Alright, let me take a look at it.@@Let me see.}

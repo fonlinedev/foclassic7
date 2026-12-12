@@ -1,0 +1,26 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 &
+
+[engl]
+{100}{}{Guido}
+{200}{}{You see Guido.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Guido00]}
+{2000}{}{I say you just use brute force. It don't take that much to bust a knee cap.@@Who cares about shock value? We ain't artists, we're professionals. Uh, Leone, someone's trying to talk to us. Aren't we supposed to kill them if they do that?}
+{2010}{}{[Done.]}
+{3000}{}{I ain't paid to talk.}
+{3010}{}{[Done.]}
+
