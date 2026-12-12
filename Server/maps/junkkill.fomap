@@ -2,8 +2,8 @@
 Version              4
 MaxHexX              200
 MaxHexY              200
-WorkHexX             95
-WorkHexY             88
+WorkHexX             91
+WorkHexY             134
 ScriptModule         map_junktown
 ScriptFunc           map_init
 NoLogOut             0
@@ -19877,6 +19877,8 @@ ProtoId              307
 MapX                 83
 MapY                 128
 Dir                  2
+ScriptName           trader
+FuncName             _Killian
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0

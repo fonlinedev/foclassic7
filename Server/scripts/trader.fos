@@ -819,28 +819,284 @@ void _Killian(Critter& npc, bool firstTime)   // darkwater's in junktown, genera
     DefaultTraderInit(npc, firstTime);
 }
 
-void _Mitch(Critter& npc, bool firstTime)   // dwarf hub trader, general+stuff
+uint[][] mitchItems =
+{
+    // Drugs (no PID_JET)
+    { PID_BUFFOUT,            1 },
+    { PID_MENTATS,            1 },
+    { PID_PSYCHO,             1 },
+    { PID_RADAWAY,            1 },
+    { PID_RAD_X,              1 },
+
+    // Generic / misc items (kept from misc1/misc2, no spears/molotovs/grenades)
+    { PID_KNIFE,              1 },
+    { PID_THROWING_KNIFE,     2 },
+    { PID_SLEDGEHAMMER,       1 },
+    { PID_SUPER_SLEDGE,       1 },
+    { PID_ROPE,               1 },
+    { PID_GECKO_PELT,         1 },
+    { PID_GOLDEN_GECKO_PELT,  1 },
+    { PID_BRAHMIN_HIDE,       1 },
+    { PID_AXE,                1 },
+    { PID_WATERBAG_EMPTY,     1 },
+    { PID_LOCKPICKS,          1 },
+    { PID_LOCK,               1 },
+    { PID_HOLODISK,           1 },
+
+    // Requested additions
+    { PID_TENT,               5 },
+    { PID_RADIO,              1 }
+};
+
+bool IsMitchAllowedItem(uint pid)
+{
+    for(uint i = 0, j = mitchItems.length(); i < j; i++)
+    {
+        if(mitchItems[i][0] == pid)
+            return true;
+    }
+    return false;
+}
+
+void FilterMitchInventory(Critter@ npc)
+{
+    if(!valid(npc))
+        return;
+
+    array<Item@> items;
+    uint count = npc.GetItems(SLOT_INV, items);
+    for(uint i = 0; i < count; i++)
+    {
+        if(!valid(items[i]))
+            continue;
+
+        uint pid = items[i].GetProtoId();
+        if(pid == PID_BOTTLE_CAPS)
+            continue;
+
+        if(!IsMitchAllowedItem(pid))
+            DeleteItem(items[i]);
+    }
+}
+
+void StockMitchItems(Critter@ npc)
+{
+    if(!valid(npc))
+        return;
+
+    FilterMitchInventory(npc);
+
+    for(uint i = 0, j = mitchItems.length(); i < j; i++)
+    {
+        uint pid = mitchItems[i][0];
+        uint qty = mitchItems[i][1];
+        if(npc.CountItem(pid) < qty)
+            npc.AddItem(pid, qty - npc.CountItem(pid));
+    }
+
+    if(npc.CountItem(PID_BOTTLE_CAPS) < 5000)
+        npc.AddItem(PID_BOTTLE_CAPS, Random(5000, 10000));
+}
+
+void _Mitch(Critter& npc, bool firstTime)
 {
     //                            1  2  3  4  5  6  A  D  A  G  M  C
-    /* Mitch */ uint[] levels =
-    {
-        1, 0, 0, 0, 2, 0, 2
-    };
+    /* Mitch */ uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
     SetTraderLevels(npc, levels);
     npc.SkillBase[SK_BARTER] = 100;
     DefaultTraderInit(npc, firstTime);
+
+    if(firstTime)
+        StockMitchItems(npc);
+    else
+        FilterMitchInventory(npc);
 }
 
-void _Beth(Critter& npc, bool firstTime)   // lady in hub, general, weapons, ammo
+uint[][] bethItems =
+{
+    // Pistols
+    { PID_ZIP_GUN,              1 },
+    { PID_9MM_MAUSER,           1 },
+    { PID_10MM_PISTOL,          1 },
+    { PID_14MM_PISTOL,          1 },
+    { PID_DESERT_EAGLE,         1 },
+    { PID_44_MAGNUM_REVOLVER,   1 },
+    { PID_NEEDLER_PISTOL,       1 },
+
+    // Hunting / light rifles & shotguns
+    { PID_HUNTING_RIFLE,        1 },
+    { PID_SCOPED_HUNTING_RIFLE, 1 },
+    { PID_SPRINGER_RIFLE,       1 },
+    { PID_RED_RYDER_BB_GUN,     1 },
+    { PID_SHOTGUN,              1 },
+    { PID_SAWED_OFF_SHOTGUN,    1 },
+    { PID_COMBAT_SHOTGUN,       1 },
+
+    // Ammo for her guns
+    { PID_9MM_AMMO,             10 },
+    { PID_9MM_BALL,             10 },
+    { PID_10MM_JHP,             15 },
+    { PID_10MM_AP,              10 },
+    { PID_14MM_AP,              10 },
+    { PID_44_MAGNUM_JHP,        10 },
+    { PID_44_FMJ_MAGNUM,        10 },
+    { PID_45_CALIBER_AMMO,      10 },
+    { PID_SHOTGUN_SHELLS,       15 },
+    { PID_SHOTGUN_SHELLS_SLUG,  10 },
+    { PID_SHOTGUN_SHELLS_FLECHETTE, 10 },
+    { PID_BBS,                  25 },
+    { PID_HN_NEEDLER_CARTRIDGE, 15 },
+    { PID_HN_AP_NEEDLER_CARTRIDGE, 10 },
+
+    // Knives, spears, and standard Power Fist
+    { PID_THROWING_KNIFE,       3 },
+    { PID_KNIFE,                1 },
+    { PID_COMBAT_KNIFE,         1 },
+    { PID_SPEAR,                1 },
+    { PID_SHARP_SPEAR,          1 },
+    { PID_POWER_FIST,           1 }
+};
+
+bool IsBethAllowedItem(uint pid)
+{
+    for(uint i = 0, j = bethItems.length(); i < j; i++)
+    {
+        if(bethItems[i][0] == pid)
+            return true;
+    }
+    return false;
+}
+
+void FilterBethInventory(Critter@ npc)
+{
+    if(!valid(npc))
+        return;
+
+    array<Item@> items;
+    uint count = npc.GetItems(SLOT_INV, items);
+    for(uint i = 0; i < count; i++)
+    {
+        if(!valid(items[i]))
+            continue;
+
+        uint pid = items[i].GetProtoId();
+        if(pid == PID_BOTTLE_CAPS)
+            continue;
+
+        if(!IsBethAllowedItem(pid))
+            DeleteItem(items[i]);
+    }
+}
+
+void StockBethItems(Critter@ npc)
+{
+    if(!valid(npc))
+        return;
+
+    FilterBethInventory(npc);
+
+    for(uint i = 0, j = bethItems.length(); i < j; i++)
+    {
+        uint pid = bethItems[i][0];
+        uint qty = bethItems[i][1];
+        if(npc.CountItem(pid) < qty)
+            npc.AddItem(pid, qty - npc.CountItem(pid));
+    }
+
+    if(npc.CountItem(PID_BOTTLE_CAPS) < 5000)
+        npc.AddItem(PID_BOTTLE_CAPS, Random(5000, 10000));
+}
+
+void _Beth(Critter& npc, bool firstTime)
 {
     //                           1  2  3  4  5  6  A  D  A  G  M  C
-    /* Beth */ uint[] levels =
-    {
-        0, 0, 1, 0, 1, 1, 1
-    };
+    /* Beth */ uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
     SetTraderLevels(npc, levels);
     npc.SkillBase[SK_BARTER] = 120;
     DefaultTraderInit(npc, firstTime);
+
+    if(firstTime)
+        StockBethItems(npc);
+    else
+        FilterBethInventory(npc);
+}
+
+
+uint[][] stapletonBooks =
+{
+    { PID_BIG_BOOK_OF_SCIENCE, 1 },
+    { PID_DEANS_ELECTRONICS,   1 },
+    { PID_FIRST_AID_BOOK,      1 },
+    { PID_SCOUT_HANDBOOK,      1 },
+    { PID_GUNS_AND_BULLETS,    1 },
+    { PID_TECHNICAL_MANUAL,    1 },
+    { PID_CHEMISTRY_MANUAL,    1 },
+    { PID_BARTER_BOOK,         1 }
+};
+
+bool IsStapletonBook(uint pid)
+{
+    return pid == PID_BIG_BOOK_OF_SCIENCE ||
+           pid == PID_DEANS_ELECTRONICS   ||
+           pid == PID_FIRST_AID_BOOK      ||
+           pid == PID_SCOUT_HANDBOOK      ||
+           pid == PID_GUNS_AND_BULLETS    ||
+           pid == PID_TECHNICAL_MANUAL    ||
+           pid == PID_CHEMISTRY_MANUAL    ||
+           pid == PID_BARTER_BOOK;
+}
+
+void FilterStapletonInventory(Critter@ npc)
+{
+    if(!valid(npc))
+        return;
+
+    array<Item@> items;
+    uint count = npc.GetItems(SLOT_INV, items);
+    for(uint i = 0; i < count; i++)
+    {
+        if(!valid(items[i]))
+            continue;
+
+        uint pid = items[i].GetProtoId();
+        if(pid == PID_BOTTLE_CAPS)
+            continue;
+
+        if(!IsStapletonBook(pid))
+            DeleteItem(items[i]);
+    }
+}
+
+void StockStapletonBooks(Critter@ npc)
+{
+    if(!valid(npc))
+        return;
+
+    FilterStapletonInventory(npc);
+
+    for(uint i = 0, j = stapletonBooks.length(); i < j; i++)
+    {
+        uint pid = stapletonBooks[i][0];
+        uint qty = stapletonBooks[i][1];
+        if(npc.CountItem(pid) == 0)
+            npc.AddItem(pid, qty);
+    }
+
+    if(npc.CountItem(PID_BOTTLE_CAPS) < 5000)
+        npc.AddItem(PID_BOTTLE_CAPS, Random(5000, 10000));
+}
+
+void _Stapleton(Critter& npc, bool firstTime)
+{
+    uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
+    SetTraderLevels(npc, levels);
+    npc.SkillBase[SK_BARTER] = 120;
+    DefaultTraderInit(npc, firstTime);
+
+    if(firstTime)
+        StockStapletonBooks(npc);
+    else
+        FilterStapletonInventory(npc);
 }
 
 void _Jacob(Critter& npc, bool firstTime)   // old town hub, weapons, ammo
