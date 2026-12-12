@@ -2084,6 +2084,40 @@ bool d_IsBetweenHour(Critter& player, Critter@ npc, int begin, int end) {
     return (hour >= begin && hour < end);
 }
 
+bool d_IsBetweenTime(Critter& player, Critter@ npc, int h1, int m1, int h2, int m2)
+{
+    // Basic input validation
+    if (h1 < 0 || h1 > 23 || h2 < 0 || h2 > 23 || m1 < 0 || m1 > 59 || m2 < 0 || m2 > 59)
+    {
+        return false;
+    }
+
+    uint16 year = 0, month = 0, day = 0, dayofweek = 0;
+    uint16 hour = 0, minute = 0, second = 0;
+
+    GetGameTime(__FullSecond, year, month, day, dayofweek, hour, minute, second);
+
+    int currentMinutes = int(hour) * 60 + int(minute);
+    int startMinutes   = h1 * 60 + m1;
+    int endMinutes     = h2 * 60 + m2;
+
+    // Normal same-day window: [start, end)
+    if (startMinutes < endMinutes)
+    {
+        return (currentMinutes >= startMinutes && currentMinutes < endMinutes);
+    }
+
+    // Overnight / midnight-crossing window (e.g., 22:00 to 06:00): [start, 1440) U [0, end)
+    if (startMinutes > endMinutes)
+    {
+        return (currentMinutes >= startMinutes || currentMinutes < endMinutes);
+    }
+
+    // startMinutes == endMinutes: treat as false (or return true if you want a full 24h match)
+    return false;
+}
+
+
 bool d_IsNotBetweenHour(Critter& player, Critter@ npc, int begin, int end) {
     return !d_IsBetweenHour(player, npc, begin, end);
 }
