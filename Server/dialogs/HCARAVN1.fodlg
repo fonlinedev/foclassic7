@@ -1,0 +1,31 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _script dialog@d_IsBetweenTime 4 6 0 11 59 #
+3 1020 D _script dialog@d_IsBetweenTime 4 12 0 17 59 #
+4 1030 D _script dialog@d_IsBetweenTime 4 18 0 23 59 #
+5 1040 D _script dialog@d_IsBetweenTime 4 0 0 5 59 @
+2 2000 None 0 @
+3 3000 None 0 @
+4 4000 None 0 @
+5 5000 None 0 &
+
+[engl]
+{100}{}{Caravan Driver}
+{200}{}{You see a caravan driver.}
+{1000}{}{Predialogue installations}
+{1010}{}{morning 600 - 1159}
+{1020}{}{daytime 12 - 1749}
+{1030}{}{evening 18 - 2359}
+{1040}{}{night 00 - 0559}
+{2000}{}{Today’s going to be a long day!@@I really don’t want to work today.@@I hope we don’t get raided… or worse.@@Sorry, we don’t need anymore guards… I think.@@Sorry we’re full.@@You should check at the Merchant Market if you want a job.@@I hope we sell everything.@@Let’s hit the road.@@I’m ready to kick some butt.@@We’re out of here!}
+{3000}{}{I can’t wait until we finish.@@It sure was hot today.@@Boy am I thirsty.@@What day is it?@@I’m off to the Falcon as soon as I’m done!@@Sorry we’re just getting back from a route.@@You should check at the Merchant Market if you want a job.@@Today’s payday!@@I'm heading strait for Bob’s!@@I’ve got to pay back the loan today!@@I’m so tired.@@That was a long trip!}
+{4000}{}{Time to call it a night, I guess.@@See ya tomorrow, folks.@@I'm getting old…}
+{5000}{}{Oh man, what a night that was.@@I'm getting old…}
+

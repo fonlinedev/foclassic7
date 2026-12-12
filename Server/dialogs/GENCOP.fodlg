@@ -1,0 +1,37 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 @
+4 4000 None 0 @
+5 5000 None 0 @
+6 6000 None 0 @
+7 7000 None 0 @
+8 8000 None 0 @
+9 9000 None 0 @
+10 10000 None 0 &
+
+[engl]
+{100}{}{Hub Guard}
+{200}{}{You see a police officer of the Hub.}
+{1000}{}{Predialogue installations}
+{1010}{}{default}
+{2000}{}{I wish I was stationed closer to my home.@@I wonder what happened to those caravans.@@Move along.}
+{2010}{}{[Done.]}
+{3000}{}{You'd better keep your weapons holstered, stranger.}
+{4000}{}{You'd better keep your weapons holstered, stranger.@@Don't be waving your weapon in my face.@@Put that away unless you want some jail time.}
+{5000}{}{If you're the one that killed the deathclaw . . . thank you.}
+{6000}{}{I would keep clear of Decker if I was you.}
+{7000}{}{Enjoy your stay.}
+{8000}{}{Visit the Maltese Falcon for refreshing drinks.@@Follow the main road if you're looking for the market.}
+{9000}{}{Welcome Paladin, it's been a while.}
+{10000}{}{Did you hear? The Underground has finally been wiped out!}
+

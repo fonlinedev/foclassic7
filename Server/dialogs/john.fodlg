@@ -1,0 +1,57 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 #
+3 2010 #
+4 2020 #
+0 2030 #
+0 2040 @
+3 3000 None 0 #
+5 3010 #
+7 3020 #
+6 3030 #
+0 3040 @
+4 4000 None 0 #
+5 4010 #
+65507 4020 #
+0 4030 @
+5 5000 None 0 #
+0 5010 @
+6 6000 None 0 #
+0 6010 @
+7 7000 None 0 #
+0 7010 &
+
+[engl]
+{100}{}{John}
+{200}{}{You see a caravan driver.}
+{1000}{}{Predialogue installations}
+{1010}{}{standard}
+{2000}{}{You're an idiot. Get outta here you skag.}
+{2010}{}{What is this place?}
+{2020}{}{What are you doing out here at this hour?}
+{2030}{}{Oh. Excuse me I thought you were someone else. Bye.}
+{2040}{}{Yeah. You could die.}
+{3000}{}{This is the Hub. It is a trade center for the wastes. It's the biggest city I know of, you can find just about any thing you could want here. And if you're lookin' for work this is the place to be. It seems like just about everyone here is lookin' ta hire you for somethin' be it legal or not.}
+{3010}{}{What are all of these carts doing here?}
+{3020}{}{Where would I go to get a job?}
+{3030}{}{What is it you trade?}
+{3040}{}{Thank you. Good bye.}
+{4000}{}{I'm a security guard hired by the Merchants who own the goods in these carts. Dangerous job, but it pays well. Just the other night one of my coworkers was killed while watching over the Caravans.}
+{4010}{}{What are the caravans?}
+{4020}{}{Ahhhh.[sarcastic] What a sad story. How would you like to join your friend.}
+{4030}{}{Good bye.}
+{5000}{}{These are the caravans that I'm guarding. The merchant's cart goods to just about all corners of the wastes, Junktown, The Brotherhood, Shady Sands, and numerous other places.}
+{5010}{}{Good bye.}
+{6000}{}{Well...Lots of stuff. General stuff people need to live, Food, Water, lots of Water. Since water probably is the most scarcest commodity in the wastes.}
+{6010}{}{Good bye.}
+{7000}{}{You could just about ask any one here in the Hub. Or you can check one of the job bulletin boards. There are a few of them around the Hub. Definitely more jobs than people here.}
+{7010}{}{Good bye.}
+
