@@ -50,7 +50,8 @@ lang=engl
 22 12000 None 0 #
 21 12010 @
 21 13000 None 0 #
-65505 13010 @
+65505 13010 #
+0 13020 @
 23 14000 None 0 #
 19 14010 #
 0 14020 @
@@ -141,10 +142,9 @@ shoot a few people. Seth organized the guards to help fight them off.}
 few Radscorpions, but they always wind up coming back. There are just too many for him
 to fight.}
 {12010}{}{Are the Radscorpions really that dangerous?}
-{13000}{}{Radscorpions are very dangerous. They have a poisonous stinger in the tail, and they are
-very quick. Aradesh has been trying to find a way to get rid of them. If you feel brave,
-you could talk to Aradesh about them.}
+{13000}{}{Radscorpions are very dangerous. They have a poisonous stinger in the tail, and they are very quick. Aradesh has been trying to find a way to get rid of them. If you feel brave, you could talk to Aradesh about them.}
 {13010}{}{Tell me more about...}
+{13020}{}{Nothing, thanks.}
 {14000}{}{There are three groups: the Khans, the Vipers, and the Jackals. They pretty much hate
 each other, but they all raid Shady Sands.}
 {14010}{}{Tell me more about Shady Sands.}

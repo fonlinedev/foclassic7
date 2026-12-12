@@ -12,7 +12,8 @@ lang=engl
 4 1030 D _var p q_shady_radscorpions = 2 #
 11 1040 D _var p q_shady_radscorpions = 0 D _script dialog@d_IsNotArmed 0  #
 29 1050 D _script dialog@d_IsArmed 0  #
-14 1060 D _var p q_shady_radscorpions = 3 @
+14 1060 D _var p q_shady_radscorpions = 3 #
+28 1070 D _var p q_shady_radscorpions = 1 @
 2 2000 None 0 #
 5 2010 #
 6 2020 #
@@ -128,6 +129,7 @@ conditions.]}
 {1040}{}{Begin}
 {1050}{}{Armed}
 {1060}{}{After radscorpions}
+{1070}{}{radscorpions ongoing}
 {2000}{}{Thank Dharma you're here wanderer. My girl . . . uh, Tandi, Aradesh's daughter, has been kidnapped. We believe the raiders have her.}
 {2010}{}{Where are these raiders?}
 {2020}{}{Wow. Tough break. Well, I'll see you later.}
