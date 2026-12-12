@@ -2,8 +2,8 @@
 Version              4
 MaxHexX              105
 MaxHexY              105
-WorkHexX             55
-WorkHexY             53
+WorkHexX             57
+WorkHexY             54
 ScriptModule         -
 ScriptFunc           -
 NoLogOut             0
@@ -4397,21 +4397,21 @@ ProtoId              4020
 MapX                 55
 MapY                 67
 Scenery_ToMapPid     12
-Scenery_ToEntire     8
+Scenery_ToEntire     6
 
 MapObjType           2
 ProtoId              4020
 MapX                 55
 MapY                 69
 Scenery_ToMapPid     12
-Scenery_ToEntire     8
+Scenery_ToEntire     6
 
 MapObjType           2
 ProtoId              4022
 MapX                 59
 MapY                 66
 Scenery_ToMapPid     12
-Scenery_ToEntire     8
+Scenery_ToEntire     6
 
 MapObjType           2
 ProtoId              5622
@@ -4426,6 +4426,214 @@ MapY                 64
 MapObjType           2
 ProtoId              5622
 MapX                 59
+MapY                 64
+
+MapObjType           2
+ProtoId              2348
+MapX                 58
+MapY                 65
+Scenery_ToMapPid     12
+Scenery_ToEntire     6
+
+MapObjType           2
+ProtoId              2349
+MapX                 58
+MapY                 66
+Scenery_ToMapPid     12
+Scenery_ToEntire     6
+
+MapObjType           2
+ProtoId              2350
+MapX                 57
+MapY                 67
+Scenery_ToMapPid     12
+Scenery_ToEntire     6
+
+MapObjType           2
+ProtoId              2351
+MapX                 56
+MapY                 66
+Scenery_ToMapPid     12
+Scenery_ToEntire     1
+
+MapObjType           2
+ProtoId              2352
+MapX                 55
+MapY                 67
+Scenery_ToMapPid     12
+Scenery_ToEntire     1
+
+MapObjType           2
+ProtoId              2354
+MapX                 53
+MapY                 67
+Scenery_ToMapPid     12
+
+MapObjType           2
+ProtoId              2353
+MapX                 54
+MapY                 66
+Scenery_ToMapPid     12
+Scenery_ToEntire     1
+
+MapObjType           2
+ProtoId              5586
+MapX                 60
+MapY                 64
+
+MapObjType           2
+ProtoId              5591
+MapX                 59
+MapY                 64
+
+MapObjType           2
+ProtoId              5610
+MapX                 48
+MapY                 70
+
+MapObjType           2
+ProtoId              5588
+MapX                 49
+MapY                 70
+
+MapObjType           2
+ProtoId              5588
+MapX                 49
+MapY                 70
+
+MapObjType           2
+ProtoId              5586
+MapX                 50
+MapY                 70
+
+MapObjType           2
+ProtoId              5589
+MapX                 52
+MapY                 70
+
+MapObjType           2
+ProtoId              5587
+MapX                 58
+MapY                 70
+
+MapObjType           2
+ProtoId              5591
+MapX                 55
+MapY                 70
+
+MapObjType           2
+ProtoId              5590
+MapX                 57
+MapY                 70
+
+MapObjType           2
+ProtoId              5592
+MapX                 56
+MapY                 70
+
+MapObjType           2
+ProtoId              5590
+MapX                 51
+MapY                 70
+
+MapObjType           2
+ProtoId              5587
+MapX                 54
+MapY                 70
+
+MapObjType           2
+ProtoId              5590
+MapX                 53
+MapY                 70
+
+MapObjType           2
+ProtoId              5615
+MapX                 62
+MapY                 64
+
+MapObjType           2
+ProtoId              5591
+MapX                 61
+MapY                 64
+
+MapObjType           2
+ProtoId              5589
+MapX                 68
+MapY                 64
+
+MapObjType           2
+ProtoId              5588
+MapX                 69
+MapY                 64
+
+MapObjType           2
+ProtoId              5588
+MapX                 67
+MapY                 64
+
+MapObjType           2
+ProtoId              5588
+MapX                 67
+MapY                 64
+
+MapObjType           2
+ProtoId              5589
+MapX                 66
+MapY                 64
+
+MapObjType           2
+ProtoId              5591
+MapX                 65
+MapY                 64
+
+MapObjType           2
+ProtoId              5589
+MapX                 64
+MapY                 64
+
+MapObjType           2
+ProtoId              5589
+MapX                 62
+MapY                 64
+
+MapObjType           2
+ProtoId              5588
+MapX                 63
+MapY                 64
+
+MapObjType           2
+ProtoId              5615
+MapX                 60
+MapY                 70
+
+MapObjType           2
+ProtoId              5588
+MapX                 59
+MapY                 70
+
+MapObjType           2
+ProtoId              5598
+MapX                 60
+MapY                 69
+
+MapObjType           2
+ProtoId              5598
+MapX                 60
+MapY                 68
+
+MapObjType           2
+ProtoId              5595
+MapX                 60
+MapY                 67
+
+MapObjType           2
+ProtoId              5595
+MapX                 60
+MapY                 66
+
+MapObjType           2
+ProtoId              5609
+MapX                 60
 MapY                 64
 
 
