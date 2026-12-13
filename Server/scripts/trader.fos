@@ -819,14 +819,18 @@ void _Killian(Critter& npc, bool firstTime)   // darkwater's in junktown, genera
     DefaultTraderInit(npc, firstTime);
 }
 
+uint[][] falconItems =
+{
+    {PID_BEER, 10},
+    {PID_BOOZE, 10}
+};
+
 uint[][] mitchItems =
 {
     // Drugs (no PID_JET)
     { PID_BUFFOUT,            1 },
     { PID_MENTATS,            1 },
     { PID_PSYCHO,             1 },
-    { PID_RADAWAY,            1 },
-    { PID_RAD_X,              1 },
 
     // Generic / misc items (kept from misc1/misc2, no spears/molotovs/grenades)
     { PID_KNIFE,              1 },
@@ -847,70 +851,6 @@ uint[][] mitchItems =
     { PID_TENT,               5 },
     { PID_RADIO,              1 }
 };
-
-bool IsMitchAllowedItem(uint pid)
-{
-    for(uint i = 0, j = mitchItems.length(); i < j; i++)
-    {
-        if(mitchItems[i][0] == pid)
-            return true;
-    }
-    return false;
-}
-
-void FilterMitchInventory(Critter@ npc)
-{
-    if(!valid(npc))
-        return;
-
-    array<Item@> items;
-    uint count = npc.GetItems(SLOT_INV, items);
-    for(uint i = 0; i < count; i++)
-    {
-        if(!valid(items[i]))
-            continue;
-
-        uint pid = items[i].GetProtoId();
-        if(pid == PID_BOTTLE_CAPS)
-            continue;
-
-        if(!IsMitchAllowedItem(pid))
-            DeleteItem(items[i]);
-    }
-}
-
-void StockMitchItems(Critter@ npc)
-{
-    if(!valid(npc))
-        return;
-
-    FilterMitchInventory(npc);
-
-    for(uint i = 0, j = mitchItems.length(); i < j; i++)
-    {
-        uint pid = mitchItems[i][0];
-        uint qty = mitchItems[i][1];
-        if(npc.CountItem(pid) < qty)
-            npc.AddItem(pid, qty - npc.CountItem(pid));
-    }
-
-    if(npc.CountItem(PID_BOTTLE_CAPS) < 5000)
-        npc.AddItem(PID_BOTTLE_CAPS, Random(5000, 10000));
-}
-
-void _Mitch(Critter& npc, bool firstTime)
-{
-    //                            1  2  3  4  5  6  A  D  A  G  M  C
-    /* Mitch */ uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 100;
-    DefaultTraderInit(npc, firstTime);
-
-    if(firstTime)
-        StockMitchItems(npc);
-    else
-        FilterMitchInventory(npc);
-}
 
 uint[][] bethItems =
 {
@@ -957,71 +897,6 @@ uint[][] bethItems =
     { PID_POWER_FIST,           1 }
 };
 
-bool IsBethAllowedItem(uint pid)
-{
-    for(uint i = 0, j = bethItems.length(); i < j; i++)
-    {
-        if(bethItems[i][0] == pid)
-            return true;
-    }
-    return false;
-}
-
-void FilterBethInventory(Critter@ npc)
-{
-    if(!valid(npc))
-        return;
-
-    array<Item@> items;
-    uint count = npc.GetItems(SLOT_INV, items);
-    for(uint i = 0; i < count; i++)
-    {
-        if(!valid(items[i]))
-            continue;
-
-        uint pid = items[i].GetProtoId();
-        if(pid == PID_BOTTLE_CAPS)
-            continue;
-
-        if(!IsBethAllowedItem(pid))
-            DeleteItem(items[i]);
-    }
-}
-
-void StockBethItems(Critter@ npc)
-{
-    if(!valid(npc))
-        return;
-
-    FilterBethInventory(npc);
-
-    for(uint i = 0, j = bethItems.length(); i < j; i++)
-    {
-        uint pid = bethItems[i][0];
-        uint qty = bethItems[i][1];
-        if(npc.CountItem(pid) < qty)
-            npc.AddItem(pid, qty - npc.CountItem(pid));
-    }
-
-    if(npc.CountItem(PID_BOTTLE_CAPS) < 5000)
-        npc.AddItem(PID_BOTTLE_CAPS, Random(5000, 10000));
-}
-
-void _Beth(Critter& npc, bool firstTime)
-{
-    //                           1  2  3  4  5  6  A  D  A  G  M  C
-    /* Beth */ uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 120;
-    DefaultTraderInit(npc, firstTime);
-
-    if(firstTime)
-        StockBethItems(npc);
-    else
-        FilterBethInventory(npc);
-}
-
-
 uint[][] stapletonBooks =
 {
     { PID_BIG_BOOK_OF_SCIENCE, 1 },
@@ -1034,19 +909,17 @@ uint[][] stapletonBooks =
     { PID_BARTER_BOOK,         1 }
 };
 
-bool IsStapletonBook(uint pid)
+bool IsAllowedTraderItem(const uint[][]& stock, uint pid)
 {
-    return pid == PID_BIG_BOOK_OF_SCIENCE ||
-           pid == PID_DEANS_ELECTRONICS   ||
-           pid == PID_FIRST_AID_BOOK      ||
-           pid == PID_SCOUT_HANDBOOK      ||
-           pid == PID_GUNS_AND_BULLETS    ||
-           pid == PID_TECHNICAL_MANUAL    ||
-           pid == PID_CHEMISTRY_MANUAL    ||
-           pid == PID_BARTER_BOOK;
+    for(uint i = 0, j = stock.length(); i < j; i++)
+    {
+        if(stock[i][0] == pid)
+            return true;
+    }
+    return false;
 }
 
-void FilterStapletonInventory(Critter@ npc)
+void FilterTraderInventory(Critter@ npc, const uint[][]& stock)
 {
     if(!valid(npc))
         return;
@@ -1062,41 +935,62 @@ void FilterStapletonInventory(Critter@ npc)
         if(pid == PID_BOTTLE_CAPS)
             continue;
 
-        if(!IsStapletonBook(pid))
+        if(!IsAllowedTraderItem(stock, pid))
             DeleteItem(items[i]);
     }
 }
 
-void StockStapletonBooks(Critter@ npc)
+void StockTraderItems(Critter@ npc, const uint[][]& stock, uint minCaps = 5000, uint maxCaps = 10000)
 {
     if(!valid(npc))
         return;
 
-    FilterStapletonInventory(npc);
+    FilterTraderInventory(npc, stock);
 
-    for(uint i = 0, j = stapletonBooks.length(); i < j; i++)
+    for(uint i = 0, j = stock.length(); i < j; i++)
     {
-        uint pid = stapletonBooks[i][0];
-        uint qty = stapletonBooks[i][1];
-        if(npc.CountItem(pid) == 0)
-            npc.AddItem(pid, qty);
+        uint pid = stock[i][0];
+        uint qty = stock[i][1];
+        uint current = npc.CountItem(pid);
+        if(current < qty)
+            npc.AddItem(pid, qty - current);
     }
 
-    if(npc.CountItem(PID_BOTTLE_CAPS) < 5000)
-        npc.AddItem(PID_BOTTLE_CAPS, Random(5000, 10000));
+    if(npc.CountItem(PID_BOTTLE_CAPS) < minCaps)
+        npc.AddItem(PID_BOTTLE_CAPS, Random(minCaps, maxCaps));
+}
+
+void InitTrader(Critter& npc, bool firstTime, const uint[][]& stock, int barterSkill, uint minCaps = 5000, uint maxCaps = 10000)
+{
+    uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
+    SetTraderLevels(npc, levels);
+    npc.SkillBase[SK_BARTER] = barterSkill;
+    DefaultTraderInit(npc, firstTime);
+
+    if(firstTime)
+        StockTraderItems(npc, stock, minCaps, maxCaps);
+    else
+        FilterTraderInventory(npc, stock);
+}
+
+void _Mitch(Critter& npc, bool firstTime)
+{
+    InitTrader(npc, firstTime, mitchItems, 100);
+}
+
+void _Beth(Critter& npc, bool firstTime)
+{
+    InitTrader(npc, firstTime, bethItems, 120);
 }
 
 void _Stapleton(Critter& npc, bool firstTime)
 {
-    uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 120;
-    DefaultTraderInit(npc, firstTime);
+    InitTrader(npc, firstTime, stapletonBooks, 120);
+}
 
-    if(firstTime)
-        StockStapletonBooks(npc);
-    else
-        FilterStapletonInventory(npc);
+void _Falcon(Critter& npc, bool firstTime)
+{
+    InitTrader(npc, firstTime, falconItems, 100);
 }
 
 void _Jacob(Critter& npc, bool firstTime)   // old town hub, weapons, ammo
