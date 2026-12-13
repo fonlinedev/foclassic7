@@ -1,0 +1,287 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+7 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+12 3010 @
+12 4000 None 0 #
+22 4010 @
+22 5000 None 0 #
+0 5010 @
+4 6000 None 0 #
+0 6010 @
+5 7000 None 0 #
+0 7010 @
+6 8000 None 0 #
+13 8010 #
+14 8020 #
+15 8030 #
+16 8040 #
+16 8050 @
+13 9000 None 0 #
+2 9010 #
+20 9020 #
+23 9030 @
+20 10000 None 0 #
+24 10010 #
+25 10020 @
+24 11000 None 0 #
+0 11010 @
+25 12000 None 0 #
+27 12010 #
+28 12020 #
+29 12030 #
+30 12040 @
+27 13000 None 0 #
+0 13010 @
+28 14000 None 0 #
+0 14010 @
+29 15000 None 0 #
+0 15010 @
+30 16000 None 0 #
+0 16010 @
+23 17000 None 0 #
+18 17010 #
+26 17020 #
+27 17030 @
+18 18000 None 0 #
+2 18010 @
+26 19000 None 0 #
+0 19010 @
+14 20000 None 0 #
+0 20010 @
+15 21000 None 0 #
+0 21010 @
+16 22000 None 0 #
+0 22010 @
+7 23000 None 0 #
+0 23010 @
+8 24000 None 0 #
+17 24010 #
+17 24020 @
+17 25000 None 0 #
+18 25010 #
+19 25020 @
+19 26000 None 0 #
+13 26010 #
+14 26020 #
+15 26030 #
+16 26040 #
+16 26050 @
+9 27000 None 0 #
+18 27010 #
+19 27020 #
+19 27030 @
+10 28000 None 0 #
+16 28010 #
+20 28020 #
+21 28030 @
+21 29000 None 0 #
+0 29010 @
+11 30000 None 0 #
+18 30010 &
+
+[engl]
+{100}{}{Fgtcarvn}
+{200}{}{You see the Fargo Traders Caravan Driver.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> FGTDriver00]}
+{2000}{}{[MANUAL: add NPC dialogue for diagram node 'RecalcDate']}
+{2010}{}{[Done.]}
+{3000}{}{If you don't get out of here, I'm gonna call the cops!
+---
+Guards! Police!}
+{3010}{}{[MANUAL: add player response/transition -> FGTDriver31]}
+{4000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver31']}
+{4010}{}{[MANUAL: add player response/transition -> combat]}
+{5000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{5010}{}{[Done.]}
+{6000}{}{I think you should leave..
+---
+Sorry, but I ain't gonna offer you a job.
+---
+I'd love to give you a job, but it's just not gonna happen.
+---
+Leave.}
+{6010}{}{[Done.]}
+{7000}{}{Not sure what happened, but the whole caravan was lost. Funny thing for something like
+that to happen, and for you to be the only one left standing? Things don't generally
+fall that way. I just don't think I can hire you anymore because of it. I'm sure you
+understand why.}
+{7010}{}{[Done.]}
+{8000}{}{You did a good piece of work. You want to sign up for another?}
+{8010}{}{Sure.}
+{8020}{}{No.}
+{8030}{}{Maybe.}
+{8040}{}{Eeek!}
+{8050}{}{Lub.}
+{9000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver04a']}
+{9010}{}{[MANUAL: add player response/transition -> RecalcDate]}
+{9020}{}{[MANUAL: add player response/transition -> FGTDriver17]}
+{9030}{}{[MANUAL: add player response/transition -> FGTDriver18]}
+{10000}{}{Well OK then! It'll pay 400 hubbucks. Which route would you prefer?}
+{10010}{}{[MANUAL: add player response/transition -> FGTDriver33]}
+{10020}{}{[MANUAL: add player response/transition -> FGTDriver20]}
+{11000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver33']}
+{11010}{}{[Done.]}
+{12000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver20']}
+{12010}{}{Um, not right now. Maybe another time.}
+{12020}{}{Junktown}
+{12030}{}{LA Boneyard}
+{12040}{}{Brotherhood of Steel}
+{13000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver34']}
+{13010}{}{[Done.]}
+{14000}{}{Good to hear, I'll round up the rest of the crew.
+---
+Great.
+---
+Get on out of here. Good luck!
+---
+Try to avoid trouble, don't go lookin' for it.
+---
+Great. Junktown ain't a bad place.
+---
+Oh, and stop on by Killain, and tell him 'Hi" for me. Man, the times we used to have on
+the caravans.
+---
+Hear some odd doctor is out that way. Deals in the dead, so they say.}
+{14010}{}{[Done.]}
+{15000}{}{Good to hear, I'll round up the rest of the crew.
+---
+Great.
+---
+Get on out of here. Good luck!
+---
+Try to avoid trouble, don't go lookin' for it.
+---
+You be careful out there, the Boneyard ain't the safest of places..
+---
+That's good. Those black walkways are really strange, but they're great to travel on.
+---
+They definitely got a bad element out that way. I'd watch who you deal with while down
+that way.}
+{15010}{}{[Done.]}
+{16000}{}{Good to hear, I'll round up the rest of the crew.
+---
+Great.
+---
+Get on out of here. Good luck!
+---
+Try to avoid trouble, don't go lookin' for it.
+---
+Brotherhood of Steel, here we come! Well… I'm not going with you, but you know what I
+mean.
+---
+Okay, get out of my face already. Those Brotherhood fanatics are waiting for you.
+---
+I hope you like mountains! You're going right into them. You should see lots of action
+there.
+---
+Ready to go, and you'll be heading straight though the mountains! It should be a blast!}
+{16010}{}{[Done.]}
+{17000}{}{Great to hear. Come back by on
+---
+. You'll be headin' out then. Like always it'll pay 400 hubbucks.}
+{17010}{}{[MANUAL: add player response/transition -> RecalcDateString]}
+{17020}{}{Okay.}
+{17030}{}{Sorry, can't wait.}
+{18000}{}{January
+---
+February
+---
+March
+---
+April
+---
+May
+---
+June
+---
+July
+---
+August
+---
+September
+---
+October
+---
+November
+---
+December
+---
+8th
+---
+18th
+---
+28th}
+{18010}{}{[MANUAL: add player response/transition -> RecalcDate]}
+{19000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver30']}
+{19010}{}{[Done.]}
+{20000}{}{Alrighty. Not a problem. Just let me know if you change your mind.}
+{20010}{}{[Done.]}
+{21000}{}{Come back by if you end up looking for something to do. That's the 8st, 18th, and 28th.
+Bye.}
+{21010}{}{[Done.]}
+{22000}{}{Uh, it ain't gonna work if you can't tell your right foot from your left. Sorry big guy.}
+{22010}{}{[Done.]}
+{23000}{}{Hi, if you're wantin' a job on a caravan, you should talk to Rutger. He's just over there.@@You're gonna need to talk to Rutger.}
+{23010}{}{[Done.]}
+{24000}{}{So you signed up. Good to hear it. So ya know, we leave just about every ten days.
+That's the 8th, 18th, and 28th of each month. Right now we're making runs to The
+Brotherhood, Junktown and the LA Boneyard.}
+{24010}{}{So what's the pay?}
+{24020}{}{Um.}
+{25000}{}{You'll get 400 hubbucks. You might be sayin' that it ain't that much, but we go out
+often and you ain't gonna lose your life that easy. But you get that pay going each way,
+not that you have to go each way, but you'll get a total of 800 if you do.
+---
+We're headin' out today. You interested?
+---
+You'll get 400 hubbucks. You might be sayin' that it ain't that much, but we go out
+often and you ain't gonna lose your life that easy. But you get that pay going each way,
+not that you have to go each way, but you'll get a total of 800 if you do.
+---
+We take off on
+---
+. You interested?}
+{25010}{}{[MANUAL: add player response/transition -> RecalcDateString]}
+{25020}{}{[MANUAL: add player response/transition -> FGTDriver04]}
+{26000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver04']}
+{26010}{}{Sure.}
+{26020}{}{No.}
+{26030}{}{Maybe.}
+{26040}{}{Yaya.}
+{26050}{}{Tae?}
+{27000}{}{I'll still give you a job, even though... never mind. Are you interested?
+---
+We're headin' out today. You interested?
+---
+We take off on
+---
+. You interested?}
+{27010}{}{[MANUAL: add player response/transition -> RecalcDateString]}
+{27020}{}{[MANUAL: add player response/transition -> FGTDriver04]}
+{27030}{}{[MANUAL: add player response/transition -> FGTDriver04]}
+{28000}{}{Got all you're gear? We're going out today.}
+{28010}{}{Ack!}
+{28020}{}{Yes.}
+{28030}{}{No!}
+{29000}{}{[MANUAL: add NPC dialogue for diagram node 'FGTDriver35']}
+{29010}{}{[Done.]}
+{30000}{}{Next caravan ain't runnin' until
+---
+. Head on back here if you still want the job.
+---
+Otherwise I'll just give it to someone else, don't worry about it. You're not
+obligated... until you leave with the caravan, right?}
+{30010}{}{[MANUAL: add player response/transition -> RecalcDateString]}
+

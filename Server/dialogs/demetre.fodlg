@@ -29,17 +29,17 @@ lang=engl
 4 9000 None 0 #
 0 9010 @
 5 10000 None 0 #
-12 10010 #
-12 10020 #
-12 10030 @
+12 10010 D _param p ST_INTELLECT } 3 #
+12 10020 D _param p ST_INTELLECT } 3 #
+12 10030 D _param p ST_INTELLECT < 3 @
 12 11000 None 0 #
-13 11010 #
-14 11020 #
-15 11030 #
-30 11040 #
-17 11050 #
-0 11060 #
-18 11070 @
+13 11010 D _param p ST_INTELLECT } 3 #
+14 11020 D _param p ST_INTELLECT } 3 #
+15 11030 D _param p ST_INTELLECT } 3 #
+30 11040 D _param p ST_INTELLECT } 3 #
+17 11050 D _param p ST_INTELLECT } 3 #
+0 11060 D _param p ST_INTELLECT } 3 #
+18 11070 D _param p ST_INTELLECT < 3 @
 13 12000 None 0 #
 0 12010 @
 14 13000 None 0 #
@@ -187,25 +187,9 @@ Demetre ignores you.}
 {8010}{}{[Done.]}
 {9000}{}{You're lucky, we almost lost that caravan you bugged out on! I'm afraid we can't hire you for any more jobs, sorry.}
 {9010}{}{[Done.]}
-{10000}{}{Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
-caravan in the wastes. Are you lookin' for a job?
----
-Hmmm, you don't look very strong at all, but... you MUST be great with guns then to have
-survived the outside! Hell, you're probably one mean fighter when the time comes!
----
-Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
-caravan in the wastes. Are you lookin' for a job?
----
-You look pretty fit.
----
-Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
-caravan in the wastes. Are you lookin' for a job?
----
-You look pretty strong.
----
-Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn
-caravan in the wastes. Are you lookin' for a job?
-@@Damn, you look strong!@@Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn caravan in the wastes. Are you lookin' for a job?@@Damn! You look like you could lift a mountain!}
+{10000}{}{Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn 
+caravan in the wastes. Are you lookin' for a job?@@Hmmm, you don't look very strong at all, but... you MUST be great with guns then to have
+survived the outside! Hell, you're probably one mean fighter when the time comes!@@Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn caravan in the wastes. Are you lookin' for a job?@@You look pretty fit.@@Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn caravan in the wastes. Are you lookin' for a job?@@You look pretty strong.@@Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn caravan in the wastes. Are you lookin' for a job?@@Damn, you look strong!@@Hey there! How are you doin'? The name's Demetre, Demetre Romara, head of the best damn caravan in the wastes. Are you lookin' for a job?@@Damn! You look like you could lift a mountain!}
 {10010}{}{Yeah, so?}
 {10020}{}{What's it to you?}
 {10030}{}{Huh?}
@@ -221,8 +205,7 @@ openin's, if you are interested; but of course you are, right?!}
 {11050}{}{What do you know about the missing caravans?}
 {11060}{}{I've got to go.}
 {11070}{}{Ugggg uggg!}
-{12000}{}{Yeah! I like you! You're hired! Go talk to Keri in the next room, she'll assign you to a
-caravan.}
+{12000}{}{Yeah! I like you! You're hired! Go talk to Keri in the next room, she'll assign you to a caravan.}
 {12010}{}{[Done.]}
 {13000}{}{We pay 600 hub bucks a job! That's each way! Hell, people say we take all the dangerous routes but I say they're the most excitin'! You need a little excitement in your life, am I right? Of course I am!}
 {13010}{}{Hell, I think that's just what I'm lookin' for!}

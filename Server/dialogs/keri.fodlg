@@ -7,7 +7,9 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-7 1010 @
+7 1010 D _param p ST_INTELLECT < 3 #
+9 1020 D _param p ST_INTELLECT } 3 D _var p q_hub_crimson_caravan_job = 0 #
+8 1030 D _var p q_hub_crimson_caravan_job = 1 @
 2 2000 None 0 #
 0 2010 @
 3 3000 None 0 #
@@ -25,18 +27,13 @@ lang=engl
 7 9000 None 0 #
 0 9010 @
 8 10000 None 0 #
-14 10010 #
-15 10020 #
-16 10030 #
-17 10040 #
-17 10050 @
+0 10010 @
 14 11000 None 0 #
 2 11010 #
 21 11020 #
 23 11030 @
 21 12000 None 0 #
-25 12010 #
-26 12020 @
+0 12010 R _var p q_hub_crimson_caravan_job = 1 R _param p REPUTATION_CRIMSON_CARAVANS = 0 @
 25 13000 None 0 #
 0 13010 @
 26 14000 None 0 #
@@ -70,15 +67,14 @@ lang=engl
 17 25000 None 0 #
 0 25010 @
 9 26000 None 0 #
-18 26010 #
-18 26020 @
+20 26010 @
 18 27000 None 0 #
 19 27010 #
 20 27020 @
 20 28000 None 0 #
-14 28010 #
+21 28010 #
 15 28020 #
-24 28030 #
+30 28030 #
 16 28040 #
 17 28050 @
 24 29000 None 0 #
@@ -101,7 +97,9 @@ lang=engl
 21 34020 #
 0 34030 @
 12 35000 None 0 #
-19 35010 &
+19 35010 @
+36 36000 None 0 #
+0 36010 &
 
 [engl]
 {100}{}{Keri}
@@ -109,6 +107,8 @@ lang=engl
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
 {1010}{}{[MANUAL: initial branch condition/greeting -> Keri00]}
+{1020}{}{get the job}
+{1030}{}{have the ok already}
 {2000}{}{[MANUAL: add NPC dialogue for diagram node 'RecalcDate']}
 {2010}{}{[Done.]}
 {3000}{}{You're dead meat.}
@@ -129,19 +129,14 @@ the hell out of my face! I'm going to catch some serious shit for this one.}
 {8010}{}{[Done.]}
 {9000}{}{Who the hell are you? If you want a job you'll need to talk to Demetre.@@I said to talk to my dad if you want a job, not me.}
 {9010}{}{[Done.]}
-{10000}{}{You did good on that last job. Are you looking for another one?}
+{10000}{}{Just find a driver and leave me alone we have business to deal here. . .}
 {10010}{}{Sure.}
-{10020}{}{No.}
-{10030}{}{Maybe.}
-{10040}{}{Ug.}
-{10050}{}{Lug.}
 {11000}{}{[MANUAL: add NPC dialogue for diagram node 'Keri04a']}
 {11010}{}{[MANUAL: add player response/transition -> RecalcDate]}
 {11020}{}{[MANUAL: add player response/transition -> Keri17]}
 {11030}{}{[MANUAL: add player response/transition -> Keri18]}
-{12000}{}{Good. Like I said before we pay 600 scripts. Which route did you want to take?}
-{12010}{}{[MANUAL: add player response/transition -> Keri33]}
-{12020}{}{[MANUAL: add player response/transition -> Keri20]}
+{12000}{}{Good. Like I said before we pay 100  scripts.Talk to any of our driver and they will accept you in.}
+{12010}{}{[Done.]}
 {13000}{}{[MANUAL: add NPC dialogue for diagram node 'Keri33']}
 {13010}{}{[Done.]}
 {14000}{}{[MANUAL: add NPC dialogue for diagram node 'Keri20']}
@@ -251,45 +246,19 @@ December
 {21010}{}{[MANUAL: add player response/transition -> RecalcDate]}
 {22000}{}{[MANUAL: add NPC dialogue for diagram node 'Keri30']}
 {22010}{}{[Done.]}
-{23000}{}{Ha, I thought you were a coward! Well… if you brave'n up, stop by and I might still give
-you a job. We leave on the 3rd and 17th, you can just show up that day if you like. We
-can always use more guns.}
+{23000}{}{Ha, I thought you were a coward! Well… if you brave'n up, stop by and I might still give you a job. We leave every night, you can just show up that day if you like. We can always use more guns.}
 {23010}{}{[Done.]}
-{24000}{}{Whatever. If you get the urge for some action come back and I'll hook you up on the next
-caravan out.}
+{24000}{}{Whatever. If you get the urge for some action come back and I'll hook you up on the next caravan out.}
 {24010}{}{[Done.]}
 {25000}{}{Hey! I know you can get some good chems here, but I'm not supposed to hire you unless
 your sober.}
 {25010}{}{[Done.]}
-{26000}{}{So, that old bastard gave you the okay to work for us, eh? Well you must be one tough
-bitch. I'm impressed, but we'll see how you do. We leave only twice a month, on the 3rd
-and 17th. Can you handle that? We go to all the local hot spots: the Brotherhood of
-Steel, Junktown, Necropolis, and the Boneyard.
----
-So, that old bastard gave you the okay to work for us, eh? Well you must have balls of
-steel. I'm impressed, but we'll see how you do. We leave only twice a month, on the 3rd
-and 17th. Can you handle that? We go to all the local hot spots: the Brotherhood of
-Steel, Junktown, Necropolis, and the Boneyard.}
+{26000}{}{So, that old bastard gave you the okay to work for us, eh? Well you must be one tough bitch. I'm impressed, but we'll see how you do. Can you handle that? We go to all the local hot spots: the Brotherhood of Steel, Junktown, Necropolis, and the Shady Sands.}
 {26010}{}{And the pay?}
-{26020}{}{Uh.}
-{27000}{}{Our pay's the best, 600 scripts, and yes, that is for each way… but you don't have to do
-both. This is a pretty tough caravan ride, and you're almost guaranteed to run into some
-raiders… or worse. We'll have no sissies on my caravans and you better have plenty of
-ammo.
----
-We're leaving today. Are you interested?
----
-Our pay's the best, 600 scripts, and yes, that is for each way… but you don't have to do
-both. This is a pretty tough caravan ride, and you're almost guaranteed to run into some
-raiders… or worse. We'll have no sissies on my caravans and you better have plenty of
-ammo.
----
-We leave on
----
-. Are you interested?}
+{27000}{}{Our pay's the best, 600 scripts, and yes, that is for each way… but you don't have to do both. This is a pretty tough caravan ride, and you're almost guaranteed to run into some raiders… or worse. We'll have no sissies on my caravans and you better have plenty of ammo.@@We're leaving today. Are you interested?}
 {27010}{}{[MANUAL: add player response/transition -> RecalcDateString]}
 {27020}{}{[MANUAL: add player response/transition -> Keri04]}
-{28000}{}{[MANUAL: add NPC dialogue for diagram node 'Keri04']}
+{28000}{}{Our pay's the best, 600 scripts, and yes, that is for each way… but you don't have to do both. This is a pretty tough caravan ride, and you're almost guaranteed to run into some raiders… or worse. We'll have no sissies on my caravans and you better have plenty of ammo.@@We're leaving today. Are you interested?}
 {28010}{}{Sure.}
 {28020}{}{No.}
 {28030}{}{I think I'm interested in you.}
@@ -320,13 +289,7 @@ got tough guy. (She leads you around a corner)
 ---
 Well, you can last for QUITE a while.}
 {32010}{}{[Done.]}
-{33000}{}{I'll still give your sorry ass a job, if you're interested?
----
-We're all heading out today.
----
-We're going out on
----
-Are you interested?}
+{33000}{}{I'll still give your sorry ass a job, if you're interested?}
 {33010}{}{[MANUAL: add player response/transition -> RecalcDateString]}
 {33020}{}{[MANUAL: add player response/transition -> Keri04]}
 {33030}{}{[MANUAL: add player response/transition -> Keri04]}
@@ -339,4 +302,6 @@ Are you interested?}
 . Come back then if you still want the damn job. I really don't care if you show or not.
 But if you do still want it come back then.}
 {35010}{}{[MANUAL: add player response/transition -> RecalcDateString]}
+{36000}{}{Good. Like I said before we pay 100  scripts.Talk to any of our driver and they will accept you in.}
+{36010}{}{[Done.]}
 

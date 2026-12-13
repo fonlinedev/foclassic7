@@ -1,0 +1,462 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 #
+0 2010 #
+8 2020 @
+8 3000 None 0 #
+17 3010 #
+18 3020 #
+18 3030 @
+17 4000 None 0 #
+28 4010 #
+0 4020 @
+28 5000 None 0 #
+18 5010 #
+0 5020 #
+39 5030 @
+18 6000 None 0 #
+30 6010 #
+31 6020 @
+30 7000 None 0 #
+40 7010 #
+41 7020 #
+42 7030 @
+40 8000 None 0 #
+0 8010 #
+58 8020 @
+29 9000 None 0 #
+0 9010 @
+49 10000 None 0 #
+58 10010 @
+58 11000 None 0 #
+65 11010 #
+45 11020 #
+66 11030 @
+65 12000 None 0 #
+41 12010 #
+61 12020 #
+43 12030 #
+59 12040 @
+41 13000 None 0 #
+21 13010 @
+21 14000 None 0 #
+0 14010 @
+61 15000 None 0 #
+45 15010 @
+45 16000 None 0 #
+51 16010 #
+52 16020 #
+53 16030 #
+54 16040 #
+0 16050 @
+51 17000 None 0 #
+34 17010 #
+60 17020 @
+34 18000 None 0 #
+45 18010 #
+46 18020 @
+46 19000 None 0 #
+55 19010 @
+55 20000 None 0 #
+45 20010 @
+60 21000 None 0 #
+45 21010 #
+0 21020 @
+67 22000 None 0 #
+43 22010 #
+59 22020 #
+72 22030 @
+43 23000 None 0 #
+0 23010 @
+59 24000 None 0 #
+0 24010 @
+72 25000 None 0 #
+61 25010 #
+43 25020 @
+52 26000 None 0 #
+61 26010 #
+62 26020 #
+62 26030 @
+62 27000 None 0 #
+68 27010 #
+69 27020 @
+68 28000 None 0 #
+45 28010 #
+73 28020 @
+73 29000 None 0 #
+45 29010 @
+69 30000 None 0 #
+45 30010 #
+68 30020 @
+53 31000 None 0 #
+40 31010 @
+54 32000 None 0 #
+63 32010 #
+64 32020 @
+63 33000 None 0 #
+45 33010 @
+64 34000 None 0 #
+70 34010 #
+71 34020 @
+70 35000 None 0 #
+45 35010 #
+74 35020 @
+74 36000 None 0 #
+45 36010 @
+71 37000 None 0 #
+45 37010 #
+0 37020 @
+66 38000 None 0 #
+41 38010 #
+61 38020 #
+43 38030 @
+42 39000 None 0 #
+0 39010 @
+31 40000 None 0 #
+43 40010 #
+50 40020 @
+44 41000 None 0 #
+30 41010 #
+50 41020 @
+50 42000 None 0 #
+41 42010 #
+42 42020 #
+59 42030 @
+39 43000 None 0 #
+29 43010 #
+48 43020 @
+48 44000 None 0 #
+18 44010 #
+39 44020 #
+56 44030 #
+57 44040 @
+56 45000 None 0 #
+18 45010 #
+43 45020 #
+59 45030 @
+57 46000 None 0 #
+0 46010 @
+3 47000 None 0 #
+9 47010 @
+9 48000 None 0 #
+0 48010 @
+4 49000 None 0 #
+10 49010 @
+10 50000 None 0 #
+0 50010 @
+5 51000 None 0 #
+11 51010 #
+12 51020 #
+13 51030 #
+14 51040 @
+11 52000 None 0 #
+19 52010 #
+20 52020 @
+19 53000 None 0 #
+32 53010 #
+33 53020 @
+32 54000 None 0 #
+10 54010 @
+33 55000 None 0 #
+10 55010 @
+20 56000 None 0 #
+34 56010 #
+32 56020 @
+12 57000 None 0 #
+21 57010 @
+13 58000 None 0 #
+22 58010 #
+23 58020 @
+22 59000 None 0 #
+21 59010 @
+23 60000 None 0 #
+22 60010 #
+35 60020 @
+35 61000 None 0 #
+21 61010 @
+14 62000 None 0 #
+0 62010 @
+6 63000 None 0 #
+0 63010 #
+15 63020 #
+16 63030 @
+15 64000 None 0 #
+24 64010 #
+25 64020 @
+24 65000 None 0 #
+11 65010 #
+19 65020 @
+25 66000 None 0 #
+36 66010 #
+37 66020 @
+36 67000 None 0 #
+24 67010 #
+12 67020 @
+37 68000 None 0 #
+12 68010 #
+47 68020 @
+47 69000 None 0 #
+10 69010 @
+16 70000 None 0 #
+26 70010 #
+27 70020 @
+26 71000 None 0 #
+13 71010 @
+27 72000 None 0 #
+13 72010 #
+38 72020 @
+38 73000 None 0 #
+21 73010 @
+7 74000 None 0 #
+0 74010 @
+102 75000 None 0 #
+9 75010 R _var p q_hub_fargotraders_caravan_job = 1 #
+57 75020 &
+
+[engl]
+{100}{}{Butch}
+{200}{}{You see Butch.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{missing caravans begin}
+{2000}{}{What do you want?}
+{2010}{}{Nothing, thanks.}
+{2020}{}{I need to ask you a few questions.}
+{3000}{}{Time is money. Chit-chat is not money. You here about the job or what?}
+{3010}{}{Yes.}
+{3020}{}{What job?}
+{3030}{}{Here for the what or the money?}
+{4000}{}{Hot damn, someone with guts! Done and done. Go talk with my second, Rutger, and get the details.}
+{4010}{}{Wait! I have some questions about this job first!}
+{4020}{}{Okay, thanks.}
+{5000}{}{Ahh, don't spoil it! Make 'em quick.}
+{5010}{}{Uh . . . what is the job?}
+{5020}{}{Well, if you feel that way, I'll just go talk to Rutger.}
+{5030}{}{How much does it pay?}
+{6000}{}{Well, some caravans have been disappearing on us lately. Damn if anyone can figure out
+what happened to 'em.}
+{6010}{}{So what do you want me to do?}
+{6020}{}{I bet you didn't even look for them.}
+{7000}{}{Simple. Find out who's doing it, and tell me. Or take 'em out. It makes no damn difference to me. Just get that job done!}
+{7010}{}{Any clues on who's doing this?}
+{7020}{}{I'll take them out.}
+{7030}{}{Sounds scary . . . I better pass.}
+{8000}{}{Well there's uh . . . something, but I never listen to those rumors.}
+{8010}{}{Okay, thanks.}
+{8020}{}{Well, I do. What is it?}
+{9000}{}{[MANUAL: add NPC dialogue for diagram node 'ButchEndAccept']}
+{9010}{}{[Done.]}
+{10000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch12a']}
+{10010}{}{[MANUAL: add player response/transition -> Butch13]}
+{11000}{}{You uh . . . you really want to hear it, huh? Well, some say it's the Death Claw, but .
+. . but I don't know nothin' about that.}
+{11010}{}{You sound scared.}
+{11020}{}{Thanks. Can I ask you a few questions?}
+{11030}{}{How do I find out about the Death Claw?}
+{12000}{}{Listen you, I ain't scared. I'm . . . cautious. You'd be stupid not to be, with the
+Death Claw. Go talk to Beth, she'll tell ya more.}
+{12010}{}{Sorrrry. I'll go check it out.}
+{12020}{}{I need some more information.}
+{12030}{}{You sound as scared as a whipped dog.}
+{12040}{}{[MANUAL: add player response/transition -> DownReactLevel]}
+{13000}{}{Done and done. Now get on outta here, but come back and talk to me when you've found
+something.}
+{13010}{}{[MANUAL: add player response/transition -> ButchX3]}
+{14000}{}{[MANUAL: add NPC dialogue for diagram node 'ButchX3']}
+{14010}{}{[Done.]}
+{15000}{}{Make it quick.}
+{15010}{}{[MANUAL: add player response/transition -> Butch00]}
+{16000}{}{Make it quick.}
+{16010}{}{What else is around here, besides the Hub?}
+{16020}{}{Tell me about yourself.}
+{16030}{}{Heard any good rumors?}
+{16040}{}{What's in the Hub?}
+{16050}{}{Thanks, that's it.}
+{17000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch00a']}
+{17010}{}{[MANUAL: add player response/transition -> Butch34]}
+{17020}{}{[MANUAL: add player response/transition -> Butch36]}
+{18000}{}{Well, you got the Junktown to the north, and the Brotherhood of Steel to the northwest.
+And, of course, the Boneyard to the south.}
+{18010}{}{Thanks. Can I ask you a few questions?}
+{18020}{}{Anything else?}
+{19000}{}{Well, Necropolis is east. But uh . . . I wouldn't spit there if it came out gold, if ya'
+get my drift. Those ghouls'll eat a man's face faster than an old lady shopping at
+bargain day.}
+{19010}{}{Sounds like fun.}
+{20000}{}{Puhh. Maybe for you! If you like that, then the Glow's down south. It's a radioactive pit.}
+{20010}{}{Thanks. Can I ask you a few questions?}
+{21000}{}{Just a bunch of different places. Go find out for yourself!}
+{21010}{}{Thanks. Can I ask you a few questions?}
+{21020}{}{Well, thanks for nothing.}
+{22000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch30a']}
+{22010}{}{[MANUAL: add player response/transition -> Butch15]}
+{22020}{}{[MANUAL: add player response/transition -> DownReactLevel]}
+{22030}{}{[MANUAL: add player response/transition -> Butch31]}
+{23000}{}{I'm tired of your insults you . . . you pinhead! Don't come back! Rutger, take this annoying bug away!}
+{23010}{}{[Done.]}
+{24000}{}{[MANUAL: add NPC dialogue for diagram node 'DownReactLevel']}
+{24010}{}{[Done.]}
+{25000}{}{Uh . . . what did you say?}
+{25010}{}{Nothing. I need to ask you a few more questions, though.}
+{25020}{}{Are you deaf?}
+{26000}{}{Hmmm. Whatta ya want'a know?}
+{26010}{}{Nevermind. I have some more questions.}
+{26020}{}{Just curious.}
+{26030}{}{No reason.}
+{27000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch23a']}
+{27010}{}{[MANUAL: add player response/transition -> Butch24]}
+{27020}{}{[MANUAL: add player response/transition -> Butch26]}
+{28000}{}{Well, I've run the Far Go Traders for about five years. Before that I was in Adytum.
+Before that, near the Glow.}
+{28010}{}{[MANUAL: add player response/transition -> Butch00]}
+{28020}{}{Anything else?}
+{29000}{}{Not really.}
+{29010}{}{[MANUAL: add player response/transition -> Butch00]}
+{30000}{}{Yeah, well I don't like going around talking about my personal life and such.}
+{30010}{}{[MANUAL: add player response/transition -> Butch00]}
+{30020}{}{Oh come on, please?}
+{31000}{}{Nah. Just the normal stuff.}
+{31010}{}{Oh come on. There has to be something I can use.}
+{32000}{}{What do I look like, a . . . a . . . one of those tourist things? Jeez.}
+{32010}{}{No, you seem to be a brilliant man.}
+{32020}{}{I just want to know some general places.}
+{33000}{}{Thanks. Now, is there anything else?}
+{33010}{}{Thanks. Can I ask you a few questions?}
+{34000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch27a']}
+{34010}{}{[MANUAL: add player response/transition -> Butch29]}
+{34020}{}{[MANUAL: add player response/transition -> Butch30]}
+{35000}{}{Well, you got Old Town and the Heights, but that's just houses. Downtown's got all the
+stores and stuff.}
+{35010}{}{Thanks. Can I ask you a few questions?}
+{35020}{}{What stores?}
+{36000}{}{Well, you got the Maltese Falcon, a nice place to eat, believe you me. And then . . .
+let's see, the All in One Store, the Weapons Shop . . . and, of course, Bob's Iguana
+Bits.}
+{36010}{}{Thanks. Can I ask you a few questions?}
+{37000}{}{Just stuff. you wanta' see the town, go look around yourself!}
+{37010}{}{Thanks. Can I ask you a few questions?}
+{37020}{}{Uh, thanks for nothing.}
+{38000}{}{How do ya . . . Go talk to Beth, she knows more about that crap.}
+{38010}{}{I'll go check it out.}
+{38020}{}{I need some more information.}
+{38030}{}{Yep, you're as scared as a whipped dog.}
+{39000}{}{Then what the hell am I doing still looking at you? Get out!}
+{39010}{}{[Done.]}
+{40000}{}{Uh . . . what did you say?}
+{40010}{}{I was implying that you were too frightened to go look for them.}
+{40020}{}{Nothing. So what do you want me to do?}
+{41000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch19a']}
+{41010}{}{[MANUAL: add player response/transition -> Butch09]}
+{41020}{}{[MANUAL: add player response/transition -> Butch20]}
+{42000}{}{You know, I don't like you. But that doesn't matter. You want the job or not?}
+{42010}{}{Sure.}
+{42020}{}{No thanks.}
+{42030}{}{[MANUAL: add player response/transition -> DownReactLevel]}
+{43000}{}{Uh . . . Rutger'll handle that. He does all the trivial stuff for the Far Go Traders.
+Now get on out, cause I got work to do!}
+{43010}{}{Okay, thanks.}
+{43020}{}{One more question, okay?}
+{44000}{}{Just one. [You notice that he seems tense.]}
+{44010}{}{Uh . . . what's the job?}
+{44020}{}{Uh, how much does it pay again?}
+{44030}{}{Just how stupid are you?}
+{44040}{}{You seem tense. Want to talk about it?}
+{45000}{}{Uh . . . what did you say?}
+{45010}{}{Nothing. So, what do you want me to do?}
+{45020}{}{You heard me.}
+{45030}{}{[MANUAL: add player response/transition -> DownReactLevel]}
+{46000}{}{Listen, I don't have time to swap stories with you.}
+{46010}{}{[Done.]}
+{47000}{}{Make it quick.}
+{47010}{}{Where do I get my reward?}
+{48000}{}{Go talk to Rutger. He can tell you more about that crap.}
+{48010}{}{[Done.]}
+{49000}{}{Leave me alone! You got your reward, now get out!}
+{49010}{}{[MANUAL: add player response/transition -> ButchX2]}
+{50000}{}{[MANUAL: add NPC dialogue for diagram node 'ButchX2']}
+{50010}{}{[Done.]}
+{51000}{}{Well, whatta'ya got for me?}
+{51010}{}{It was Mutants.}
+{51020}{}{Nothing yet.}
+{51030}{}{Well, I know it wasn't the Death Claw who took the caravans.}
+{51040}{}{What was I supposed to do again?}
+{52000}{}{What, do I look a crate shy of a load? Did you even see the Death Claw?}
+{52010}{}{I'm telling you that it wasn't the Death Claw.}
+{52020}{}{Been there, saw that, killed it.}
+{53000}{}{Alright, so it wasn't the Death Claw. But what would the mutants in Old Town want with
+our caravans? Unless it's some kind of conspiracy.}
+{53010}{}{No, no, no, you pinhead. These mutants are big and green and they have an army in the
+mountains to the north.}
+{53020}{}{You really are stupid, aren't you? You're not listening!}
+{54000}{}{An outpost? Well . . . um . . . well uh. I'll have to talk to the Committee. Yeah . . .
+yeah, they'll know what to do. Done and done. Get out, 'cause I got stuff to do . . .
+okay?}
+{54010}{}{[MANUAL: add player response/transition -> ButchX2]}
+{55000}{}{What? Get out! I need to tell the Committee about this. Go on, get out!}
+{55010}{}{[MANUAL: add player response/transition -> ButchX2]}
+{56000}{}{You . . . you killed it? Well . . . I uh . . . um . . . uh, where did these mutants come
+from?}
+{56010}{}{They work for The Master. They aren't your regular mutants, either.}
+{56020}{}{I don't know yet. But they have an outpost in the mountains.}
+{57000}{}{I don't have time for this. Get out, and don't come back until you find something useful!}
+{57010}{}{[MANUAL: add player response/transition -> ButchX3]}
+{58000}{}{Well then, then who's stealing my caravans?}
+{58010}{}{I don't know yet, but I'll find out.}
+{58020}{}{Ralph did it.}
+{59000}{}{Uhh, do that. And come back and tell me . . . okay?}
+{59010}{}{[MANUAL: add player response/transition -> ButchX3]}
+{60000}{}{Who the hell's Ralph?}
+{60010}{}{Nevermind. I'll get more info on the caravan problem.}
+{60020}{}{He's coming for your soul!}
+{61000}{}{Hey! You're making fun of me, aren't you? Rutger, show this jerk the street! And don't
+come back without some real information!}
+{61010}{}{[MANUAL: add player response/transition -> ButchX3]}
+{62000}{}{Well, you're a bright one, ain't you? Here's the job: Find out who's stealing my
+caravans. Money, big. You fail, hurt, big. Understand? Now get outta here!}
+{62010}{}{[MANUAL: add player response/transition -> ButchEnd]}
+{63000}{}{Well, what do you have?}
+{63010}{}{Nothing right now. Goodbye.}
+{63020}{}{Well, I found out who's taking the caravans.}
+{63030}{}{Well, I know it wasn't the Death Claw who took the caravans.}
+{64000}{}{Really? Who?}
+{64010}{}{It's these big mutant guys.}
+{64020}{}{Rats! BIG rats with BIG teeth . . .}
+{65000}{}{Wha . . . what would mutants want with our caravans?}
+{65010}{}{I don't know, but they seem to be taking the humans prisoner.}
+{65020}{}{I don't know for sure. But it's mutants, not the Death Claw.}
+{66000}{}{Rats? You've got to be kidding me.}
+{66010}{}{You're right. I was just kidding.}
+{66020}{}{No, really. BIG rats!}
+{67000}{}{Well then, what is it?}
+{67010}{}{Actually, it IS these big mutant guys . . .}
+{67020}{}{Rats, I tell you! Big, hairy . . .}
+{68000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch51a']}
+{68010}{}{[MANUAL: add player response/transition -> Butch49]}
+{68020}{}{[MANUAL: add player response/transition -> Butch52]}
+{69000}{}{Well . . . okay. I'll tell the Committee, but I don't think they'll believe it. Although
+I have seen mighty big rats around . . .}
+{69010}{}{[MANUAL: add player response/transition -> ButchX2]}
+{70000}{}{How do you know? Did you see the Death Claw?}
+{70010}{}{Been there, saw that, killed it.}
+{70020}{}{Just trust me. I know.}
+{71000}{}{You . . . you killed it?}
+{71010}{}{Yep, sure did.}
+{72000}{}{[MANUAL: add NPC dialogue for diagram node 'Butch53a']}
+{72010}{}{[MANUAL: add player response/transition -> Butch54a]}
+{72020}{}{[MANUAL: add player response/transition -> Butch58]}
+{73000}{}{Yeah, right. Like I'd believe that. Get out until you can find me something useful.}
+{73010}{}{[MANUAL: add player response/transition -> ButchX3]}
+{74000}{}{[MANUAL: add NPC dialogue for diagram node 'ButchEndTransport']}
+{74010}{}{[Done.]}
+{75000}{}{Time is money. Chit-chat is not money. You here about the job or what?}
+{75010}{}{Yes}
+{75020}{}{Not now. . .}
+
