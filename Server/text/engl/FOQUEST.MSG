@@ -376,7 +376,24 @@ The mutants are using some heavy weaponry- our group should prepare for that.}
 #		HUB		#
 #################
 
+#=======================================
+# 6801 / q_hub_crimson_caravan_job
+# The Hub, crimson caravan
+#=======================================
+{6801001}{}{Caravans leaving The Hub need protection. I should speak with the people organizing the guards and join the caravan.
 
+:: New Job Available ::}
+{6801011}{}{I've agreed to help guard the Crimson Caravans.}
+{6801012}{}{HIDDEN:The caravan is safe for now.}
+{6801013}{}{NO_POPUP:The caravan is safe for now.}
+{6801097}{}{I failed to protect the caravan or can no longer complete this assignment.
+
+:: Quest Failed ::}
+{6801099}{}{SOFT_COMPLETED:I completed the caravan-guard assignment. I may be able to take another caravan job later.
+
+:: Job Completed ::}
+{6801101}{}{The Hub: Crimson Caravans}
+{6801102}{}{JOB:Crimson Caravans}
 
 #=======================================
 # 6803 / q_hub_gunrunner_supplies
@@ -482,8 +499,43 @@ The mutants are using some heavy weaponry- our group should prepare for that.}
 {6820101}{}{The Hub: Cavehunting for Risto}
 {6820102}{}{JOB:Cavehunting for Risto}
 
+#=======================================
+# 6825 / q_hub_fargotraders_caravan_job
+# The Hub, far go traders
+#=======================================
+{6825001}{}{Far Go Traders Caravans need protection. I should speak with the people organizing the guards and join the caravan.
 
+:: New Job Available ::}
+{6825011}{}{I've agreed to help guard the caravans. I should stay with the caravan, protect its members from threats, and make sure it reaches its destination.}
+{6825012}{}{HIDDEN:The caravan is safe for now.}
+{6825013}{}{NO_POPUP:The caravan is safe for now.}
+{6825097}{}{I failed to protect the caravan or can no longer complete this assignment.
 
+:: Quest Failed ::}
+{6825099}{}{SOFT_COMPLETED:I completed the caravan-guard assignment. I may be able to take another caravan job later.
+
+:: Job Completed ::}
+{6825101}{}{The Hub: Far Go Traders Caravans}
+{6825102}{}{JOB:Far Go Traders caravans}
+
+#=======================================
+# 6826 / q_hub_gunrunners_caravan_job
+# Boneyard, gun runners
+#=======================================
+{6826001}{}{Gun Runners Caravans need protection. I should speak with the people organizing the guards and join the caravan.
+
+:: New Job Available ::}
+{6826011}{}{I've agreed to help guard the caravans. I should stay with the caravan, protect its members from threats, and make sure it reaches its destination.}
+{6826012}{}{HIDDEN:The caravan is safe for now.}
+{6826013}{}{NO_POPUP:The caravan is safe for now.}
+{6826097}{}{I failed to protect the caravan or can no longer complete this assignment.
+
+:: Quest Failed ::}
+{6826099}{}{SOFT_COMPLETED:I completed the caravan-guard assignment. I may be able to take another caravan job later.
+
+:: Job Completed ::}
+{6826101}{}{Boneyard: Gun Runners Caravans}
+{6826102}{}{JOB:Gun Runners caravans}
 
 #########################
 #		JUNKTOWN		#

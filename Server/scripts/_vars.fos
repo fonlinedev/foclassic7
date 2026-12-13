@@ -228,7 +228,8 @@
 #define LVAR_q_hub_risto_cave_node              (6822)
 #define LVAR_q_hub_risto_cave_loc               (6823)
 #define LVAR_q_hub_jkelly_rats                  (6824)
-
+#define LVAR_q_hub_fargotraders_caravan_job     (6825)
+#define LVAR_q_hub_gunrunners_caravan_job       (6826)
 
 
 //	JUNKTOWN									#7200
@@ -1535,9 +1536,13 @@
 //
 
 
-   $	6801	1	q_hub_crimson_caravan_job	0	0	0	4
+   $	6801	1	q_hub_crimson_caravan_job	0	0	99	1
 **********
-
+    0 == inactive
+    1 == available
+    2 == accepted / guarding
+    3 == completed
+    4 == failed
 **********
 
    $	6802	1	q_hub_give_grenade	0	0	0	4
@@ -1637,7 +1642,23 @@
 
 **********
 
+   $	6825	1	q_hub_fargotraders_caravan_job	0	0	99	1
+**********
+    0 == inactive
+    1 == available
+    2 == accepted / guarding
+    3 == completed
+    4 == failed
+**********
 
+   $	6826	1	q_hub_gunrunners_caravan_job	0	0	99	1
+**********
+    0 == inactive
+    1 == available
+    2 == accepted / guarding
+    3 == completed
+    4 == failed
+**********
 //
 //	JUNKTOWN									#7200
 //
