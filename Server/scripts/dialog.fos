@@ -2085,6 +2085,12 @@ bool d_IsBetweenHour(Critter& player, Critter@ npc, int begin, int end) {
 }
 
 bool d_IsBetweenTime(Critter& player, Critter@ npc, int h1, int m1, int h2, int m2)
+{    
+    return IsBetweenTime(h1, m1, h2, m2);
+}
+
+
+bool IsBetweenTime(int h1, int m1, int h2, int m2)
 {
     // Basic input validation
     if (h1 < 0 || h1 > 23 || h2 < 0 || h2 > 23 || m1 < 0 || m1 > 59 || m2 < 0 || m2 > 59)
@@ -2116,7 +2122,6 @@ bool d_IsBetweenTime(Critter& player, Critter@ npc, int h1, int m1, int h2, int 
     // startMinutes == endMinutes: treat as false (or return true if you want a full 24h match)
     return false;
 }
-
 
 bool d_IsNotBetweenHour(Critter& player, Critter@ npc, int begin, int end) {
     return !d_IsBetweenHour(player, npc, begin, end);
