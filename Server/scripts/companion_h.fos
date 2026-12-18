@@ -10,6 +10,12 @@
 
 #define COMPANIONS_UPDATE_INTERVAL    (REAL_MINUTE(15))
 #define COMPANION_DIALOG_ID           (9310)
+#define BOS1_PID            (122)
+#define BOS2_PID            (486)
+#define COMPANION_BOS_DIALOG_ID           (9316)
+#define GUN1_PID            (134)
+#define GUN2_PID            (370)
+#define COMPANION_GUN_DIALOG_ID           (9315)
 
 #define TANDI_PID            (68)
 #define IAN_PID              (32)
@@ -20,7 +26,11 @@
 #define DOGMEAT_PID            (9)
 #define DOGMEAT_DIALOGID      (9311)
 
+
+
 #define COMPANION_DIALOG_PRE_ID       (9321)
+#define COMPANION_DIALOG_GUN_PRE_ID       (9319)
+#define COMPANION_DIALOG_BOS_PRE_ID       (9317)
 #define COMPANION_INITIAL_SPAWNS      (35)
 
 #define COMPANION_TYPE_MELEE          (0)
@@ -29,12 +39,13 @@
 #define COMPANION_TYPE_ENERGY         (3)
 #define COMPANION_TYPE_THROW          (4)
 
-uint[] companion_map_pids = { MAP_ShadySandsEast, MAP_JunktownSouth }; // Add any new maps here, they should contain at least one entire of each type, see _entires.fos
-uint[] companion_pids = { 23, 24, 36, 37, 40, 41, 122, 134, 486 };                                      // Critter pids used when spawning new companions
-uint[] companion_bags_melee = { 150, 151, 152, };                                        // Bags for melee type
-uint[] companion_bags_sg = { 166, 167, 170, 171, 172, 212 };             				 // Bags for small guns type
-uint[] companion_bags_bg = { 1 };                                                        // Bags for big guns type
-uint[] companion_bags_energy = { 1 };                                                    // Bags for energy weapon type
+uint[] companion_map_pids = { MAP_ShadySandsEast, MAP_JunktownSouth, MAP_HubMarket }; // Add any new maps here, they should contain at least one entire of each type, see _entires.fos
+//122 BOS, 134 GUN, 486 BOS, 370 GUN
+uint[] companion_pids = { 23, 24, 36, 37, 40, 41, 122, 134, 486, 370 };                                      // Critter pids used when spawning new companions
+uint[] companion_bags_melee = { 153 };                                        // Bags for melee type
+uint[] companion_bags_sg = { 166, 167 };             				 // Bags for small guns type
+uint[] companion_bags_bg = { 165 };                                                        // Bags for big guns type
+uint[] companion_bags_energy = { 173 };                                                    // Bags for energy weapon type
 
 //uint[] companion_bags_throw = { 210 };                                                   // Bags for throw type
 uint[] companion_bags_throw = { 1 };                                                   // Bags for throw type

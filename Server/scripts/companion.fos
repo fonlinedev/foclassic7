@@ -51,46 +51,101 @@ void CreateCompanion()
     uint type = Random(0, 3);
     uint bag = 1;
     uint aipack = 0;
-    if(type == COMPANION_TYPE_MELEE)
-    {
-        bag = random_from_array(companion_bags_melee);
-        aipack = AIPACKET_2238_MERC_MELEE;
-    }
-    else if(type == COMPANION_TYPE_SG)
-    {
-        bag = random_from_array(companion_bags_sg);
-        aipack = AIPACKET_2238_MERC_RANGED;
-    }
-    else if(type == COMPANION_TYPE_BG)
-    {
-        bag = random_from_array(companion_bags_bg);
-        aipack = AIPACKET_2238_MERC_RANGED;
-    }
-    else if(type == COMPANION_TYPE_ENERGY)
+    uint pid = random_from_array(companion_pids);
+    
+    if (pid == BOS1_PID)
     {
         bag = random_from_array(companion_bags_energy);
         aipack = AIPACKET_2238_MERC_RANGED;
-    }    
-    Critter@ cr = AddNpc(map, random_from_array(companion_pids), 0, 0, 0, COMPANION_DIALOG_PRE_ID, "companion@CompanionInit", aipack, bag, 0, false, Random(1, 3));
-    GenerateNewName(cr);
-    switch(type)
+        type = COMPANION_TYPE_ENERGY;
+    } else if (pid == BOS2_PID) {
+        bag = random_from_array(companion_bags_bg);
+        aipack = AIPACKET_2238_MERC_RANGED;
+        type = COMPANION_TYPE_BG;
+    } else if (pid == GUN1_PID) {
+        bag = random_from_array(companion_bags_energy);
+        aipack = AIPACKET_2238_MERC_RANGED;
+        type = COMPANION_TYPE_ENERGY;
+    } else if (pid == GUN2_PID) {
+        bag = random_from_array(companion_bags_bg);
+        aipack = AIPACKET_2238_MERC_RANGED;
+        type = COMPANION_TYPE_BG;
+    } else {
+        if(type == COMPANION_TYPE_MELEE)
+        {
+            bag = random_from_array(companion_bags_melee);
+            aipack = AIPACKET_2238_MERC_MELEE;
+        }
+        else if(type == COMPANION_TYPE_SG)
+        {
+            bag = random_from_array(companion_bags_sg);
+            aipack = AIPACKET_2238_MERC_RANGED;
+        }
+        else if(type == COMPANION_TYPE_BG)
+        {
+            bag = random_from_array(companion_bags_bg);
+            aipack = AIPACKET_2238_MERC_RANGED;
+        }
+        else if(type == COMPANION_TYPE_ENERGY)
+        {
+            bag = random_from_array(companion_bags_energy);
+            aipack = AIPACKET_2238_MERC_RANGED;
+        }
+        else if (type == COMPANION_TYPE_THROW)
+        {
+            Log("throw companion is disabled");
+            bag = random_from_array(companion_bags_melee);
+            aipack = AIPACKET_2238_MERC_MELEE;
+        }
+    }
+    
+    uint dialogId = COMPANION_DIALOG_PRE_ID;
+    
+    if (pid == BOS1_PID || pid == BOS2_PID)    
     {
-    case COMPANION_TYPE_MELEE:
-        cr.SkillBase[SK_UNARMED] = Random(150, 250);
-        break;
-    case COMPANION_TYPE_SG:
-        cr.SkillBase[SK_SMALL_GUNS] = Random(150, 250);
-        break;
-    case COMPANION_TYPE_BG:
-        cr.SkillBase[SK_BIG_GUNS] = Random(150, 250);
-        break;
-    case COMPANION_TYPE_ENERGY:
-        cr.SkillBase[SK_ENERGY_WEAPONS] = Random(150, 250);
-        break;    
-    default:
-        break;
+        dialogId = COMPANION_DIALOG_BOS_PRE_ID;
+    }
+    if (pid == GUN1_PID || pid == GUN2_PID) {
+        dialogId = COMPANION_DIALOG_GUN_PRE_ID;
     }
 
+    Critter@ cr = AddNpc(map, pid, 0, 0, 0, dialogId, "companion@CompanionInit", aipack, bag, 0, false, Random(1, 3));   
+    GenerateNewName(cr);
+    _CritSetMode(cr, MODE_NO_LOOT);
+    _CritSetMode(cr, MODE_NO_DROP);
+    
+    cr.SkillBase[SK_SMALL_GUNS] = 0;
+    cr.SkillBase[SK_BIG_GUNS] = 0;
+    cr.SkillBase[SK_ENERGY_WEAPONS] = 0;
+    cr.SkillBase[SK_UNARMED] = 0;
+    cr.SkillBase[SK_THROWING] = 0;
+    cr.SkillBase[SK_FIRST_AID] = 0;
+    
+    if (pid == BOS1_PID || pid == GUN1_PID)
+        cr.SkillBase[SK_ENERGY_WEAPONS] = Random(150, 250);
+    else if (pid == BOS2_PID || pid == GUN2_PID) {
+        cr.SkillBase[SK_BIG_GUNS] = Random(150, 250);
+    } else {
+        switch(type)
+        {
+        case COMPANION_TYPE_MELEE:
+            cr.SkillBase[SK_UNARMED] = Random(150, 250);
+            break;
+        case COMPANION_TYPE_SG:
+            cr.SkillBase[SK_SMALL_GUNS] = Random(150, 250);
+            break;
+        case COMPANION_TYPE_BG:
+            cr.SkillBase[SK_BIG_GUNS] = Random(150, 250);
+            break;
+        case COMPANION_TYPE_ENERGY:
+            cr.SkillBase[SK_ENERGY_WEAPONS] = Random(150, 250);
+            break;    
+        default:
+            cr.SkillBase[SK_UNARMED] = Random(150, 250);
+            break;
+        }
+    }
+    
     for(uint i = 0; i <= ST_LUCK; i++)
         cr.StatBase[i] = Random(6, 10);
 
@@ -438,6 +493,24 @@ void r_BefriendCompanion(Critter& player, Critter@ npc)
             FOLLOWER_TYPE_DOG,
             "follower@FollowerBaseInit",
             DOGMEAT_DIALOGID,
+            player,
+            true
+        );
+    } else if (npcId == BOS1_PID || npcId == BOS2_PID) {
+        MakeFollower(
+            npc,
+            FOLLOWER_TYPE_COMPANION,
+            "follower@FollowerBaseInit",
+            COMPANION_BOS_DIALOG_ID,
+            player,
+            true
+        );
+    } else if (npcId == GUN1_PID || npcId == GUN2_PID) {
+        MakeFollower(
+            npc,
+            FOLLOWER_TYPE_COMPANION,
+            "follower@FollowerBaseInit",
+            COMPANION_GUN_DIALOG_ID,
             player,
             true
         );

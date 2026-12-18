@@ -2,8 +2,8 @@
 Version              4
 MaxHexX              200
 MaxHexY              200
-WorkHexX             97
-WorkHexY             151
+WorkHexX             112
+WorkHexY             120
 ScriptModule         map_junktown
 ScriptFunc           map_init
 NoLogOut             0
@@ -14856,6 +14856,8 @@ MapObjType           2
 ProtoId              2466
 MapX                 107
 MapY                 116
+ScriptName           slots
+FuncName             item_init
 
 MapObjType           2
 ProtoId              5622
@@ -14866,6 +14868,8 @@ MapObjType           2
 ProtoId              2466
 MapX                 109
 MapY                 116
+ScriptName           slots
+FuncName             item_init
 
 MapObjType           2
 ProtoId              5622
@@ -15013,6 +15017,8 @@ MapObjType           2
 ProtoId              2465
 MapX                 103
 MapY                 118
+ScriptName           slots
+FuncName             item_init
 
 MapObjType           2
 ProtoId              2141
@@ -15597,6 +15603,8 @@ MapObjType           2
 ProtoId              2465
 MapX                 103
 MapY                 125
+ScriptName           slots
+FuncName             item_init
 
 MapObjType           2
 ProtoId              2067
@@ -15897,6 +15905,8 @@ MapObjType           2
 ProtoId              2465
 MapX                 103
 MapY                 127
+ScriptName           slots
+FuncName             item_init
 
 MapObjType           2
 ProtoId              2067
@@ -18433,7 +18443,7 @@ Critter_ParamValue1  14
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -18740,7 +18750,7 @@ Critter_ParamValue1  12
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  351
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  93
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -18769,7 +18779,7 @@ Critter_ParamValue1  12
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  350
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -18798,7 +18808,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -18827,7 +18837,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  394
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -18856,7 +18866,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -18885,7 +18895,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -18913,7 +18923,7 @@ Critter_ParamValue1  12
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  352
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  93
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -19227,7 +19237,7 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  1760
+Critter_ParamValue0  2269
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  12
 Critter_ParamIndex2  ST_BAG_ID
@@ -21495,186 +21505,6 @@ MapY                 139
 
 MapObjType           2
 ProtoId              4012
-MapX                 172
-MapY                 138
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 137
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 136
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 135
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 134
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 133
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 131
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 132
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 122
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 124
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 125
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 126
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 127
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 128
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 129
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 130
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 131
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 123
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 105
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 106
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 107
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 108
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 109
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 110
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 111
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 112
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 112
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 113
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 114
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 115
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 116
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 117
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 118
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 119
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 120
-
-MapObjType           2
-ProtoId              4012
-MapX                 172
-MapY                 121
-
-MapObjType           2
-ProtoId              4012
 MapX                 161
 MapY                 85
 
@@ -22290,11 +22120,6 @@ MapY                 104
 
 MapObjType           2
 ProtoId              4012
-MapX                 172
-MapY                 104
-
-MapObjType           2
-ProtoId              4012
 MapX                 89
 MapY                 181
 
@@ -22765,5 +22590,270 @@ ProtoId              3853
 MapX                 87
 MapY                 153
 Scenery_ToEntire     31
+
+MapObjType           2
+ProtoId              4012
+MapX                 174
+MapY                 105
+
+MapObjType           2
+ProtoId              4012
+MapX                 175
+MapY                 106
+
+MapObjType           2
+ProtoId              4012
+MapX                 175
+MapY                 107
+
+MapObjType           2
+ProtoId              4012
+MapX                 176
+MapY                 107
+
+MapObjType           2
+ProtoId              4012
+MapX                 176
+MapY                 108
+
+MapObjType           2
+ProtoId              4012
+MapX                 177
+MapY                 109
+
+MapObjType           2
+ProtoId              4012
+MapX                 177
+MapY                 110
+
+MapObjType           2
+ProtoId              4012
+MapX                 178
+MapY                 110
+
+MapObjType           2
+ProtoId              4012
+MapX                 178
+MapY                 111
+
+MapObjType           2
+ProtoId              4012
+MapX                 179
+MapY                 112
+
+MapObjType           2
+ProtoId              4012
+MapX                 179
+MapY                 113
+
+MapObjType           2
+ProtoId              4012
+MapX                 174
+MapY                 104
+
+MapObjType           2
+ProtoId              4012
+MapX                 190
+MapY                 128
+
+MapObjType           2
+ProtoId              4012
+MapX                 191
+MapY                 130
+
+MapObjType           2
+ProtoId              4012
+MapX                 190
+MapY                 130
+
+MapObjType           2
+ProtoId              4012
+MapX                 189
+MapY                 131
+
+MapObjType           2
+ProtoId              4012
+MapX                 188
+MapY                 131
+
+MapObjType           2
+ProtoId              4012
+MapX                 187
+MapY                 132
+
+MapObjType           2
+ProtoId              4012
+MapX                 186
+MapY                 132
+
+MapObjType           2
+ProtoId              4012
+MapX                 185
+MapY                 133
+
+MapObjType           2
+ProtoId              4012
+MapX                 184
+MapY                 133
+
+MapObjType           2
+ProtoId              4012
+MapX                 183
+MapY                 134
+
+MapObjType           2
+ProtoId              4012
+MapX                 182
+MapY                 134
+
+MapObjType           2
+ProtoId              4012
+MapX                 181
+MapY                 135
+
+MapObjType           2
+ProtoId              4012
+MapX                 180
+MapY                 135
+
+MapObjType           2
+ProtoId              4012
+MapX                 179
+MapY                 136
+
+MapObjType           2
+ProtoId              4012
+MapX                 178
+MapY                 136
+
+MapObjType           2
+ProtoId              4012
+MapX                 177
+MapY                 137
+
+MapObjType           2
+ProtoId              4012
+MapX                 176
+MapY                 137
+
+MapObjType           2
+ProtoId              4012
+MapX                 175
+MapY                 138
+
+MapObjType           2
+ProtoId              4012
+MapX                 174
+MapY                 138
+
+MapObjType           2
+ProtoId              4012
+MapX                 173
+MapY                 139
+
+MapObjType           2
+ProtoId              4012
+MapX                 189
+MapY                 128
+
+MapObjType           2
+ProtoId              4012
+MapX                 189
+MapY                 127
+
+MapObjType           2
+ProtoId              4012
+MapX                 188
+MapY                 126
+
+MapObjType           2
+ProtoId              4012
+MapX                 188
+MapY                 125
+
+MapObjType           2
+ProtoId              4012
+MapX                 187
+MapY                 125
+
+MapObjType           2
+ProtoId              4012
+MapX                 187
+MapY                 124
+
+MapObjType           2
+ProtoId              4012
+MapX                 186
+MapY                 123
+
+MapObjType           2
+ProtoId              4012
+MapX                 186
+MapY                 122
+
+MapObjType           2
+ProtoId              4012
+MapX                 185
+MapY                 122
+
+MapObjType           2
+ProtoId              4012
+MapX                 185
+MapY                 121
+
+MapObjType           2
+ProtoId              4012
+MapX                 184
+MapY                 120
+
+MapObjType           2
+ProtoId              4012
+MapX                 184
+MapY                 119
+
+MapObjType           2
+ProtoId              4012
+MapX                 183
+MapY                 119
+
+MapObjType           2
+ProtoId              4012
+MapX                 183
+MapY                 118
+
+MapObjType           2
+ProtoId              4012
+MapX                 182
+MapY                 117
+
+MapObjType           2
+ProtoId              4012
+MapX                 182
+MapY                 116
+
+MapObjType           2
+ProtoId              4012
+MapX                 181
+MapY                 116
+
+MapObjType           2
+ProtoId              4012
+MapX                 181
+MapY                 115
+
+MapObjType           2
+ProtoId              4012
+MapX                 180
+MapY                 114
+
+MapObjType           2
+ProtoId              4012
+MapX                 180
+MapY                 113
+
+MapObjType           2
+ProtoId              4012
+MapX                 190
+MapY                 129
 
 

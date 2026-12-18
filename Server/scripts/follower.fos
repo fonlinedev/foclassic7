@@ -134,7 +134,7 @@ void r_ClaimFollower(Critter& player, Critter@ follower, int value)
 uint r_TellWeaponSkill(Critter& player, Critter@ follower)
 {
     switch(GetBestWeaponSkill(follower))
-    {
+    {        
     case SK_SMALL_GUNS:
         return 13;
     case SK_BIG_GUNS:
@@ -142,13 +142,13 @@ uint r_TellWeaponSkill(Critter& player, Critter@ follower)
     case SK_ENERGY_WEAPONS:
         return 15;
     case SK_UNARMED:
-        return 11;
+        return 12;
     case SK_THROWING:
         return 16;
     default:
-        return 0;
+        return 12;
     }
-    return 0;
+    return 12;
 }
 
 uint GetLoyality(Critter& follower) { return follower.FollowerVar[FV_LOYALITY]; }

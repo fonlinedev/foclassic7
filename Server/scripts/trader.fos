@@ -16,6 +16,40 @@
 
 import void InjectValue(uint x, uint y, uint amount, uint from) from "worldmap";
 
+dictionary customTraderStocks;
+dictionary customTraderMinCaps;
+dictionary customTraderMaxCaps;
+
+class CustomStockHolder
+{
+    uint[][] stock;
+    CustomStockHolder(const uint[][]& s)
+    {
+        stock = s;
+    }
+}
+
+bool TryGetCustomTraderStock(Critter@ npc, uint[][]& outStock, uint& outMinCaps, uint& outMaxCaps)
+{
+    if(!valid(npc))
+        return false;
+
+    string key = "" + npc.Id;
+    CustomStockHolder@ holder;
+    if(!customTraderStocks.get(key, @holder) || !valid(holder))
+        return false;
+
+    outStock = holder.stock;
+
+    int minC = 5000;
+    int maxC = 10000;
+    customTraderMinCaps.get(key, minC);
+    customTraderMaxCaps.get(key, maxC);
+    outMinCaps = uint(minC);
+    outMaxCaps = uint(maxC);
+    return true;
+}
+
 // Send relevant prices to client
 bool _OnBarter(Critter& cr, Critter& player, bool attach, uint barterCount)
 {
@@ -130,7 +164,7 @@ uint e_Update(array<uint>@ values)
         return 0;
 
     file f;
-    f.open("logs/traders.log", "a");
+    f.open("traders.log", "a");
     f.writeString(GetCurrentDateTimeString() + "> Updating trader: " + GetScriptName(npc.GetScriptId()) + "\n");
 
     array<Item@> npcItems;
@@ -344,486 +378,77 @@ uint e_Update(array<uint>@ values)
 
 import void SetTraderLevels(Critter@ npc, array<uint>& levels) from "economy";
 
-void _DenFlick(Critter& npc, bool firstTime)   // junkie house, general and weapons
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* DenFlick */ uint[] levels =
-    {
-        1, 1, 0, 1, 1, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 65;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _DenFrank(Critter& npc, bool firstTime)   // the hole man? drugs, general
-{
-    /* DenFrank */ uint[] levels =
-    {
-        0, 0, 0, 0, 0, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 50;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _DenMom(Critter& npc, bool firstTime)   // Mom's, general
-{
-    /* DenMom */ uint[] levels = { 0, 0, 0, 0, 0, 1, 1 };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 60;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _DenRebecca(Critter& npc, bool firstTime)   // gambling house, general
-{
-
-    /* DenRebecca */ uint[] levels =
-    {
-        1, 0, 0, 0, 1, 0, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 50;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _DenTubby(Critter& npc, bool firstTime)   // near entrance, general and weapons
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* DenTubby */ uint[] levels =
-    {
-        2, 2, 1, 0, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 80;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _KlamathBuckner(Critter& npc, bool firstTime)   // Buckner's house, general
-{
-    //                                     1  2  3  4  5  6  A  D  A  G  M  C
-    /* KlamathBuckner */ uint[] levels =
-    {
-        1, 0, 0, 0, 0, 0, 2
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 40;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _ModocGrishem(Critter& npc, bool firstTime)   // near entrance, general
-{
-    //                                   1  2  3  4  5  6  A  D  A  G  M  C
-    /* ModocGrishem */ uint[] levels =
-    {
-        1, 0, 0, 0, 1, 0, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 60;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _ModocJo(Critter& npc, bool firstTime)   // JO! general, maybe weapons
-{
-    //                              1  2  3  4  5  6  A  D  A  G  M  C
-    /* ModocJo */ uint[] levels =
-    {
-        2, 0, 1, 0, 0, 0, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 100;
-    DefaultTraderInit(npc, firstTime);
-    _CritSetMode(npc, MODE_DLG_SCRIPT_BARTER);
-}
-
-void _ModocBalthas(Critter& npc, bool firstTime)   // near well, armour
-{
-    //                                   1  2  3  4  5  6  A  D  A  G  M  C
-    /* ModocBalthas */ uint[] levels =
-    {
-        0, 0, 0, 1, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _ModocMook(Critter& npc, bool firstTime)   // maintenance center, general?
-{
-
-    /* ModocMook */ uint[] levels =
-    {
-        0, 1, 0, 0, 0, 0, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 75;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _VCAmenities(Critter& npc, bool firstTime)
-{
-    /* void_VCAmenities */ uint[] levels =
-    {
-        0, 0, 0, 0, 2, 2, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 100;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _VCSubAmenitiesA(Critter& npc, bool firstTime)
-{
-    /* void_VCSubAmenitiesA */ uint[] levels =
-    {
-        3, 0, 0, 0, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 120;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _VCSubAmenitiesB(Critter& npc, bool firstTime)
-{
-    //                                           1  2  3  4  5  6  A  D  A  G  M  C
-    /* void_VCSubAmenitiesB */ uint[] levels =
-    {
-        0, 0, 0, 2, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 140;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _VCHappyHarry(Critter& npc, bool firstTime)   // near main gate, general, weapons, ammo, armour
-{
-    //                                   1  2  3  4  5  6  A  D  A  G  M  C
-    /* VCHappyHarry */ uint[] levels =
-    {
-        1, 1, 1, 0, 0, 0, 2
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 90;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _VCMacRae(Critter& npc, bool firstTime)   // cassidy, general
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* VCMacRae */ uint[] levels =
-    {
-        2, 0, 0, 0, 1, 0, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _VCDoctorAndrew(Critter& npc, bool firstTime)   // courtyard, drugs
-{
-    //                                     1  2  3  4  5  6  A  D  A  G  M  C
-    /* VCDoctorAndrew */ uint[] levels =
-    {
-        0, 0, 0, 0, 0, 2, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _GeckoSkeeter(Critter& npc, bool firstTime)   // old reactor, general, weapons, ammo, armours, stuff
-{
-    //                                   1  2  3  4  5  6  A  D  A  G  M  C
-    /* GeckoSkeeter */ uint[] levels =
-    {
-        1, 0, 2, 0, 1, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _GeckoPercy(Critter& npc, bool firstTime)   // old reactor, general
-{
-
-    /* GeckoPercy */ uint[] levels =
-    {
-        0, 0, 0, 0, 1, 0, 2
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 50;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _GeckoWooz(Critter& npc, bool firstTime)   // The Harp, bartender
-{
-    //                             1  2  3  4  5  6  A  D  A  G  M  C
-    /* GeckoWooz */ uint[] levels =
-    {
-        0, 0, 0, 0, 0, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 80;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _ReddingAscorti(Critter& npc, bool firstTime)   // gambling house, general
-{
-    //                                     1  2  3  4  5  6  A  D  A  G  M  C
-    /* ReddingAscorti */ uint[] levels =
-    {
-        2, 0, 1, 0, 0, 0, 2
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 105;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _ReddingDocJohnson(Critter& npc, bool firstTime)   // painless at redding AND the doc in NCR! drugs
-{
-    //                                        1  2  3  4  5  6  A  D  A  G  M  C
-    /* ReddingDocJohnson */ uint[] levels =
-    {
-        0, 0, 0, 0, 2, 2, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _BrokenDocHolliday(Critter& npc, bool firstTime)   // uh, doc. drugs.
-{
-    //                                        1  2  3  4  5  6  A  D  A  G  M  C
-    /* BrokenDocHolliday */ uint[] levels =
-    {
-        0, 0, 0, 0, 2, 2, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _BrokenLiz(Critter& npc, bool firstTime)   // northern trader, general, armour, weapon
-{
-
-    /* BrokenLiz */ uint[] levels =
-    {
-        2, 1, 0, 2, 0, 0, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _BrokenPhil(Critter& npc, bool firstTime)   // ghoul bartender, general, drugs
-{
-
-    /* BrokenPhil */ uint[] levels =
-    {
-        0, 0, 0, 0, 1, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 50;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _BrokenBill(Critter& npc, bool firstTime)   // central trader, general, armour, weapon
-{
-
-    /* BrokenBill */ uint[] levels =
-    {
-        2, 1, 2, 0, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 110;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _BrokenJacob(Critter& npc, bool firstTime)   // southern trader, general, drugs
-{
-    //                                  1  2  3  4  5  6  A  D  A  G  M  C
-    /* BrokenJacob */ uint[] levels =
-    {
-        0, 0, 0, 0, 1, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 80;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _RenoJules(Critter& npc, bool firstTime)   // entrance guy, drugs
-{
-
-    /* RenoJules */ uint[] levels =
-    {
-        0, 0, 0, 0, 1, 2, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 65;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _RenoEldridge(Critter& npc, bool firstTime)   // Eldridge! weapons, ammo
-{
-    //                                   1  2  3  4  5  6  A  D  A  G  M  C
-    /* RenoEldridge */ uint[] levels =
-    {
-        3, 2, 0, 0, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 130;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _RenoRenesco(Critter& npc, bool firstTime)   // drugs, general
-{
-    //                                  1  2  3  4  5  6  A  D  A  G  M  C
-    /* RenoRenesco */ uint[] levels =
-    {
-        0, 0, 0, 0, 2, 2, 2
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 110;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _RenoBartender(Critter& npc, bool firstTime)   // several bartenders, general
-{
-    //                                    1  2  3  4  5  6  A  D  A  G  M  C
-    /* RenoBartender */ uint[] levels =
-    {
-        0, 0, 0, 0, 1, 1, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 50;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _NCRBuster(Critter& npc, bool firstTime)   // bazaar, weapons, armours, ammo
-{
-
-    /* NCRBuster */ uint[] levels =
-    {
-        2, 2, 1, 0, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 125;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _NCRDusty(Critter& npc, bool firstTime)   // cantina, bartender, general
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* NCRDusty */ uint[] levels =
-    {
-        1, 0, 0, 0, 1, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 65;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _NCRMiria(Critter& npc, bool firstTime)   // bazaar pub bartender, general
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* NCRMiria */ uint[] levels =
-    {
-        1, 0, 0, 0, 1, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 65;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _NCRShaNine(Critter& npc, bool firstTime)   // bazaar trader, general
-{
-
-    /* NCRShaNine */ uint[] levels =
-    {
-        1, 0, 0, 2, 0, 0, 2
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 90;
-    DefaultTraderInit(npc, firstTime);
-}
-
-
-void _SFChiang(Critter& npc, bool firstTime)   // two main traders. weapons, armour, drugs, ammo
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* SFChiang */ uint[] levels =
-    {
-        3, 0, 2, 0, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 160;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _SFDrFung(Critter& npc, bool firstTime)   // dr. drugs
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* SFDrFung */ uint[] levels =
-    {
-        0, 0, 0, 0, 2, 2, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 100;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _SFJenny(Critter& npc, bool firstTime)   // tanker trader. guns, general, ammo?
-{
-    //                              1  2  3  4  5  6  A  D  A  G  M  C
-    /* SFJenny */ uint[] levels =
-    {
-        1, 0, 0, 0, 1, 1, 2
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 125;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _SFKarl(Critter& npc, bool firstTime)   // tanker trader, definitely guns, ammo, armour?
-{
-    //                             1  2  3  4  5  6  A  D  A  G  M  C
-    /* SFKarl */ uint[] levels =
-    {
-        0, 2, 0, 2, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 140;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _SFSlim(Critter& npc, bool firstTime)   // tanker, bar, bartender. general.
-{
-    //                             1  2  3  4  5  6  A  D  A  G  M  C
-    /* SFSlim */ uint[] levels =
-    {
-        1, 0, 0, 0, 2, 2, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 70;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _Killian(Critter& npc, bool firstTime)   // darkwater's in junktown, general, maybe guns, ammo, armour etc.
-{
-    //                              1  2  3  4  5  6  A  D  A  G  M  C
-    /* Killian */ uint[] levels =
-    {
-        1, 1, 0, 0, 1, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 110;
-    DefaultTraderInit(npc, firstTime);
-}
 
 uint[][] falconItems =
 {
     {PID_BEER, 10},
     {PID_BOOZE, 10}
 };
+
+
+uint[][] killianItems =
+{
+    // Drugs (no PID_JET)
+    { PID_BUFFOUT,            10 },
+    { PID_MENTATS,            10 },
+    
+    // Generic / misc items (kept from misc1/misc2, no spears/molotovs/grenades)
+    { PID_KNIFE,              1 },
+    { PID_THROWING_KNIFE,     100 },
+    { PID_SLEDGEHAMMER,       5 },
+    { PID_ROPE,               10 },
+    { PID_GECKO_PELT,         50 },
+    { PID_GOLDEN_GECKO_PELT,  25 },
+    { PID_BRAHMIN_HIDE,       20 },
+    { PID_AXE,                15 },
+    { PID_WATERBAG_EMPTY,     10 },
+    { PID_LOCKPICKS,          10 },      
+    // Requested additions
+    { PID_TENT,               10 },
+    { PID_RADIO,              5 },
+    
+    // Pistols
+    { PID_ZIP_GUN,              5 },
+    { PID_9MM_MAUSER,           5 },
+    { PID_10MM_PISTOL,          10 },
+    { PID_14MM_PISTOL,          1 },
+    { PID_DESERT_EAGLE,         1 },      
+
+    // Armor
+    { PID_LEATHER_JACKET_HELMET, 5},
+    { PID_LEATHER_JACKET, 5},
+    { PID_LEATHER_ARMOR, 3},
+    { PID_SAND_ROBE, 1},
+
+    // Hunting / light rifles & shotguns
+    { PID_HUNTING_RIFLE,        5 },    
+    { PID_SPRINGER_RIFLE,       1 },
+    { PID_RED_RYDER_BB_GUN,     10 },
+    { PID_SHOTGUN,              10 },
+    { PID_SAWED_OFF_SHOTGUN,    5 },
+    
+    // Ammo for her guns
+    { PID_9MM_AMMO,             100 },
+    { PID_9MM_BALL,             100 },
+    { PID_10MM_JHP,             350 },
+    { PID_10MM_AP,              350 },
+    { PID_14MM_AP,              300 },
+    { PID_44_MAGNUM_JHP,        300 },
+    { PID_44_FMJ_MAGNUM,        300 },
+    { PID_45_CALIBER_AMMO,      50 },
+    { PID_SHOTGUN_SHELLS,       600 },
+    { PID_BBS,                  1250 },
+    { PID_223_FMJ,              100 },
+    // Knives, spears, and standard Power Fist
+    { PID_THROWING_KNIFE,       3 },
+    { PID_KNIFE,                10 },
+    { PID_COMBAT_KNIFE,         10 },
+    { PID_SPEAR,                20 },
+    { PID_SHARP_SPEAR,          30 }
+    
+};
+
+
 
 uint[][] mitchItems =
 {
@@ -854,46 +479,52 @@ uint[][] mitchItems =
 uint[][] bethItems =
 {
     // Pistols
-    { PID_ZIP_GUN,              1 },
-    { PID_9MM_MAUSER,           1 },
-    { PID_10MM_PISTOL,          1 },
+    { PID_ZIP_GUN,              5 },
+    { PID_9MM_MAUSER,           5 },
+    { PID_10MM_PISTOL,          10 },
     { PID_14MM_PISTOL,          1 },
     { PID_DESERT_EAGLE,         1 },
     { PID_44_MAGNUM_REVOLVER,   1 },
     { PID_NEEDLER_PISTOL,       1 },
 
     // Hunting / light rifles & shotguns
-    { PID_HUNTING_RIFLE,        1 },
+    { PID_HUNTING_RIFLE,        5 },
     { PID_SCOPED_HUNTING_RIFLE, 1 },
     { PID_SPRINGER_RIFLE,       1 },
-    { PID_RED_RYDER_BB_GUN,     1 },
-    { PID_SHOTGUN,              1 },
-    { PID_SAWED_OFF_SHOTGUN,    1 },
+    { PID_RED_RYDER_BB_GUN,     10 },
+    { PID_SHOTGUN,              10 },
+    { PID_SAWED_OFF_SHOTGUN,    5 },
     { PID_COMBAT_SHOTGUN,       1 },
 
-    // Ammo for her guns
-    { PID_9MM_AMMO,             10 },
-    { PID_9MM_BALL,             10 },
-    { PID_10MM_JHP,             15 },
-    { PID_10MM_AP,              10 },
-    { PID_14MM_AP,              10 },
-    { PID_44_MAGNUM_JHP,        10 },
-    { PID_44_FMJ_MAGNUM,        10 },
-    { PID_45_CALIBER_AMMO,      10 },
-    { PID_SHOTGUN_SHELLS,       15 },
-    { PID_SHOTGUN_SHELLS_SLUG,  10 },
-    { PID_SHOTGUN_SHELLS_FLECHETTE, 10 },
-    { PID_BBS,                  25 },
-    { PID_HN_NEEDLER_CARTRIDGE, 15 },
-    { PID_HN_AP_NEEDLER_CARTRIDGE, 10 },
+    // Armor
+    { PID_LEATHER_JACKET, 5},
+    { PID_LEATHER_ARMOR, 3},
+    { PID_LEATHER_JACKET_HELMET, 5},
+    { PID_LEATHER_ARMOR_HELMET, 5},
 
+    // Ammo for her guns
+    { PID_9MM_AMMO,             100 },
+    { PID_9MM_BALL,             100 },
+    { PID_10MM_JHP,             350 },
+    { PID_10MM_AP,              350 },
+    { PID_14MM_AP,              300 },
+    { PID_44_MAGNUM_JHP,        300 },
+    { PID_44_FMJ_MAGNUM,        300 },
+    { PID_45_CALIBER_AMMO,      50 },
+    { PID_SHOTGUN_SHELLS,       600 },
+    { PID_SHOTGUN_SHELLS_SLUG,  500 },
+    { PID_SHOTGUN_SHELLS_FLECHETTE, 100 },
+    { PID_BBS,                  1250 },
+    { PID_HN_NEEDLER_CARTRIDGE, 150 },
+    { PID_HN_AP_NEEDLER_CARTRIDGE, 100 },
+    { PID_223_FMJ,              100 },
     // Knives, spears, and standard Power Fist
     { PID_THROWING_KNIFE,       3 },
-    { PID_KNIFE,                1 },
-    { PID_COMBAT_KNIFE,         1 },
-    { PID_SPEAR,                1 },
-    { PID_SHARP_SPEAR,          1 },
-    { PID_POWER_FIST,           1 }
+    { PID_KNIFE,                10 },
+    { PID_COMBAT_KNIFE,         10 },
+    { PID_SPEAR,                20 },
+    { PID_SHARP_SPEAR,          30 },
+    { PID_POWER_FIST,           5 }
 };
 
 uint[][] stapletonBooks =
@@ -959,17 +590,45 @@ void StockTraderItems(Critter@ npc, const uint[][]& stock, uint minCaps = 5000, 
         npc.AddItem(PID_BOTTLE_CAPS, Random(minCaps, maxCaps));
 }
 
+void ResetTraderToInitial(Critter& npc, const uint[][]& stock, uint minCaps, uint maxCaps)
+{
+    if(!valid(npc))
+        return;
+
+    array<Item@> items;
+    uint count = npc.GetItems(SLOT_INV, items);
+    for(uint i = 0; i < count; i++)
+    {
+        if(!valid(items[i]))
+            continue;
+
+        if(items[i].GetProtoId() == PID_BOTTLE_CAPS)
+            continue;
+
+        DeleteItem(items[i]);
+    }
+
+    StockTraderItems(npc, stock, minCaps, maxCaps);
+}
+
 void InitTrader(Critter& npc, bool firstTime, const uint[][]& stock, int barterSkill, uint minCaps = 5000, uint maxCaps = 10000)
 {
+    string key = "" + npc.Id;
+    customTraderStocks.set(key, @CustomStockHolder(stock));
+    customTraderMinCaps.set(key, int(minCaps));
+    customTraderMaxCaps.set(key, int(maxCaps));
+
     uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
     SetTraderLevels(npc, levels);
     npc.SkillBase[SK_BARTER] = barterSkill;
     DefaultTraderInit(npc, firstTime);
 
-    if(firstTime)
-        StockTraderItems(npc, stock, minCaps, maxCaps);
-    else
-        FilterTraderInventory(npc, stock);
+    ResetTraderToInitial(npc, stock, minCaps, maxCaps);
+}
+
+void _Killian(Critter& npc, bool firstTime)   // darkwater's in junktown, general, maybe guns, ammo, armour etc.
+{
+    InitTrader(npc, firstTime, killianItems, 100);
 }
 
 void _Mitch(Critter& npc, bool firstTime)
@@ -1040,41 +699,6 @@ void _Gunrunner(Critter& npc, bool firstTime)   // oh the obviousness
     DefaultTraderInit(npc, firstTime);
 }
 
-void _Taylor(Critter& npc, bool firstTime)   // some audytum underground guy, general?
-{
-    //                             1  2  3  4  5  6  A  D  A  G  M  C
-    /* Taylor */ uint[] levels =
-    {
-        1, 0, 0, 0, 1, 0, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 60;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _KhansArt(Critter& npc, bool firstTime)   // caravan guy from raiders base, weapons, armour, ammo
-{
-    //                               1  2  3  4  5  6  A  D  A  G  M  C
-    /* KhansArt */ uint[] levels =
-    {
-        3, 0, 0, 1, 0, 1, 1
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 110;
-    DefaultTraderInit(npc, firstTime);
-}
-
-void _KhansAugustus(Critter& npc, bool firstTime)   // bartender guy from raiders base, general, drugs
-{
-    //                                    1  2  3  4  5  6  A  D  A  G  M  C
-    /* KhansAugustus */ uint[] levels =
-    {
-        0, 0, 0, 0, 2, 2, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 60;
-    DefaultTraderInit(npc, firstTime);
-}
 
 void _GasStationGordon(Critter& npc, bool firstTime)   // in the general store
 {
@@ -1084,15 +708,6 @@ void _GasStationGordon(Critter& npc, bool firstTime)   // in the general store
     npc.SkillBase[SK_BARTER] = 80;
     DefaultTraderInit(npc, firstTime);
 }
-
-void _TtgSandro(Critter& npc, bool firstTime) {
-    //                             1  2  3  4  5  6  A  D  A  G  M  C
-    /* TtgSandro */ uint[] levels = {0, 0, 0, 0, 0, 0, 3};
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 100;
-    DefaultTraderInit(npc, firstTime);
-}
-
 
 void DefaultTraderInit(Critter& npc, bool firstTime)
 {

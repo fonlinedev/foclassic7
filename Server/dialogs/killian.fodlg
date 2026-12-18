@@ -130,13 +130,13 @@ lang=engl
 11 42000 None 0 #
 25 42010 @
 25 43000 None 0 #
-0 43010 #
-32 43020 #
-33 43030 #
-34 43040 #
+0 43010 D _param p ST_INTELLECT } 3 #
+32 43020 D _param p ST_INTELLECT < 3 #
+33 43030 D _param p ST_INTELLECT } 3 #
+34 43040 D _param p ST_INTELLECT } 3 #
 35 43050 #
-36 43060 #
-37 43070 #
+65506 43060 #
+37 43070 D _param p ST_INTELLECT } 3 #
 38 43080 D _var p q_jt_gizmo_state = 1 #
 39 43090 D _var p q_jt_gizmo_state = 0 @
 32 44000 None 0 #
@@ -194,7 +194,7 @@ lang=engl
 0 64010 @
 39 65000 None 0 #
 0 65010 #
-0 65020 #
+65507 65020 D _var p q_jt_killian_state = 1 #
 19 65030 D _var p q_jt_killian_state = 1 @
 12 66000 None 0 #
 25 66010 @
@@ -418,7 +418,7 @@ place. Gizmo's is near there. And if you're hurtin', Doc Morbid's your man.}
 {64010}{}{[Done.]}
 {65000}{}{Gizmo owns the casino. Named it after himself. Be very careful around him.}
 {65010}{}{Okay.}
-{65020}{}{Yeah, he's dangerous. I'm here to kill you for him.}
+{65020}{}{[Attack]Yeah, he's dangerous. I'm here to kill you for him.}
 {65030}{}{I'll say . . . that fat slob just tried to hire me to kill you. Why don't you do 
 something about him?}
 {66000}{}{You again. What do you want now?}
