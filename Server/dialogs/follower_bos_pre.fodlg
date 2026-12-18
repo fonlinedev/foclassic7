@@ -1,0 +1,73 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 0 #
+2 1010 @
+2 2000 None 0 #
+4 2010 D _param p ST_INTELLECT > 3 #
+5 2020 D _param p ST_INTELLECT < 4 #
+0 2030 D _param p ST_INTELLECT > 3 #
+0 2040 D _param p ST_INTELLECT < 4 @
+3 3000 None 0 @
+4 4000 companion@dlg_ShowPreInfo 0 #
+4 4010 R _script follower@r_TellWeaponSkill 0  #
+3 4020 D _script follower@d_CanHaveMoreFollowers 1 1 D _param p REPUTATION_BOS } 1000 R _script companion@r_BefriendCompanion 0  #
+17 4030 D _param p REPUTATION_BOS < 1000 #
+0 4040 @
+5 5000 None 0 #
+0 5010 @
+11 6000 follower@dlg_ShowStats 0 #
+0 6010 @
+12 7000 follower@dlg_ShowStats 0 #
+0 7010 @
+13 8000 follower@dlg_ShowStats 0 #
+0 8010 @
+14 9000 follower@dlg_ShowStats 0 #
+0 9010 @
+15 10000 follower@dlg_ShowStats 0 #
+0 10010 @
+16 11000 follower@dlg_ShowStats 0 #
+0 11010 @
+17 12000 None 0 #
+0 12010 &
+
+[engl]
+{100}{}{Paladin}
+{200}{}{You see a BOS Paladin}
+{210}{}{They seem to have been on the road a long time.}
+{1000}{}{Predialogue installations}
+{1010}{}{Answer text}
+{2000}{}{Hey, are you looking for trouble or what?@@What are you looking for?@@Don't bother me. I've got enough of scattered thoughts already.}
+{2010}{}{My name's @pname@@@I go by the name of @pname@.@@Pleased to meet you, my name is @pname@. Hi there, who are you?@@You look like someone familiar.@@Who might you be?@@Are you new around here?}
+{2020}{}{Me name @pname@.@@Ugh... ugh @pname@@@I haved name off... @pname@@@Me name no know@@Name?@@Me like name}
+{2030}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{2040}{}{Ugh.}
+{3000}{}{Let's get out of this place.@@I'm ready to rock!@@Fine, let's go!}
+{4000}{}{Pleased to meet you, my name is @lex name@. I just arrived from @lex place@ a while ago, not sure if I want to go back there anytime soon.}
+{4010}{}{By your look I can tell you have been in combat already. What kind of weapons are you most proficient with?}
+{4020}{}{Why don't we join together?@@Band up with me!@@I think you and I could achieve a lot of great things together!}
+{4030}{}{Why don't we join together?@@Band up with me!@@I think you and I could achieve a lot of great things together!}
+{4040}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{5000}{}{Are you some kind of retard?@@I'm sorry for your parents, I really am.@@Not interested.@@No retards allowed here!@@Bugger off.@@Why do I always have to deal with these idiots...@@Go somewhere else pal.}
+{5010}{}{Me no stoopid!@@Me smart!@@Me no like yoo@@Yoo stoopid!}
+{6000}{}{I prefer using my knuckles to beat the shit out of folks. Current statistics: @lex stats@}
+{6010}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{7000}{}{Give me a spear or a sledgehammer and I'm happy. Current statistics: @lex stats@}
+{7010}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{8000}{}{I like using shotguns, pistols and assault rifles. That sort of stuff. Current statistics: @lex stats@}
+{8010}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{9000}{}{There's nothing better than seeing burning foes dance! Give me flamethrower or rocket launcher and I'm sold. Current statistics: @lex stats@}
+{9010}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{10000}{}{If I could, I'd rather zap my enemies with a laser pistol or something similar. Current statistics: @lex stats@}
+{10010}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{11000}{}{Do I need to tell you that I love the smell of frag granades in the morning? Current statistics: @lex stats@}
+{11010}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+{12000}{}{The Brotherhood of steel doesn't know you. . . leave me alone.
+}
+{12010}{}{See you later.@@Nevermind.@@Sorry to disturb you.@@Didn't mean to bother you.@@[Walk away]@@Wrong person, sorry.@@Nevermind, I thought you looked a bit like a friend@@Gotta go.@@You sound terribly uninteresting, bye.}
+

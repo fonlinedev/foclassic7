@@ -1,0 +1,687 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+27 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 @
+4 4000 None 0 #
+0 4010 @
+5 5000 None 0 #
+27 5010 @
+27 6000 None 0 #
+47 6010 #
+48 6020 #
+49 6030 #
+50 6040 #
+51 6050 @
+47 7000 None 0 #
+74 7010 #
+75 7020 #
+76 7030 #
+77 7040 @
+74 8000 None 0 #
+0 8010 @
+64 9000 None 0 #
+0 9010 @
+75 10000 None 0 #
+52 10010 @
+52 11000 None 0 #
+0 11010 @
+76 12000 None 0 #
+50 12010 #
+75 12020 #
+64 12030 @
+50 13000 None 0 #
+0 13010 @
+77 14000 None 0 #
+50 14010 #
+74 14020 #
+75 14030 @
+48 15000 None 0 #
+47 15010 #
+78 15020 @
+78 16000 None 0 #
+47 16010 #
+44 16020 #
+52 16030 @
+44 17000 None 0 #
+0 17010 @
+49 18000 None 0 #
+52 18010 @
+51 19000 None 0 #
+63 19010 @
+63 20000 None 0 #
+0 20010 @
+6 21000 None 0 #
+28 21010 @
+28 22000 None 0 #
+51 22010 D _param p ST_INTELLECT < 3 #
+51 22020 D _param p ST_INTELLECT < 3 #
+52 22030 D _param p ST_INTELLECT } 3 #
+53 22040 D _param p ST_INTELLECT } 3 #
+54 22050 D _param p ST_INTELLECT } 3 #
+55 22060 D _param p ST_INTELLECT } 3 #
+56 22070 D _param p ST_INTELLECT } 3 @
+53 23000 None 0 #
+52 23010 #
+28 23020 #
+79 23030 #
+80 23040 @
+79 24000 None 0 #
+0 24010 @
+80 25000 None 0 #
+0 25010 @
+54 26000 None 0 #
+81 26010 #
+82 26020 #
+83 26030 @
+81 27000 None 0 #
+89 27010 #
+90 27020 #
+91 27030 #
+92 27040 #
+93 27050 @
+89 28000 None 0 #
+98 28010 #
+99 28020 @
+98 29000 None 0 #
+104 29010 @
+104 30000 None 0 #
+0 30010 @
+99 31000 None 0 #
+104 31010 @
+90 32000 None 0 #
+40 32010 #
+40 32020 #
+100 32030 @
+40 33000 None 0 #
+64 33010 @
+100 34000 None 0 #
+63 34010 @
+91 35000 None 0 #
+63 35010 #
+101 35020 #
+102 35030 #
+103 35040 @
+101 36000 None 0 #
+105 36010 #
+106 36020 @
+105 37000 None 0 #
+107 37010 #
+108 37020 @
+107 38000 None 0 #
+63 38010 @
+108 39000 None 0 #
+64 39010 @
+106 40000 None 0 #
+109 40010 #
+110 40020 #
+110 40030 #
+111 40040 @
+109 41000 None 0 #
+104 41010 @
+110 42000 None 0 #
+104 42010 @
+111 43000 None 0 #
+64 43010 @
+102 44000 None 0 #
+64 44010 @
+103 45000 None 0 #
+63 45010 @
+92 46000 None 0 #
+44 46010 @
+93 47000 None 0 #
+104 47010 @
+82 48000 None 0 #
+81 48010 #
+94 48020 @
+94 49000 None 0 #
+104 49010 @
+83 50000 None 0 #
+95 50010 #
+96 50020 @
+95 51000 None 0 #
+64 51010 @
+96 52000 None 0 #
+65 52010 @
+65 53000 None 0 #
+0 53010 @
+55 54000 None 0 #
+84 54010 #
+85 54020 @
+84 55000 None 0 #
+85 55010 #
+97 55020 @
+85 56000 None 0 #
+28 56010 @
+97 57000 None 0 #
+44 57010 @
+56 58000 None 0 #
+86 58010 #
+87 58020 #
+88 58030 @
+86 59000 None 0 #
+52 59010 @
+87 60000 None 0 #
+63 60010 @
+88 61000 None 0 #
+28 61010 @
+7 62000 None 0 #
+28 62010 @
+8 63000 None 0 #
+27 63010 @
+9 64000 None 0 #
+27 64010 @
+10 65000 None 0 #
+27 65010 @
+11 66000 None 0 #
+29 66010 @
+29 67000 None 0 #
+0 67010 @
+12 68000 None 0 #
+30 68010 #
+31 68020 #
+32 68030 #
+33 68040 #
+34 68050 #
+34 68060 @
+30 69000 None 0 #
+57 69010 #
+57 69020 #
+58 69030 #
+59 69040 #
+60 69050 @
+57 70000 None 0 #
+63 70010 @
+58 71000 None 0 #
+44 71010 @
+59 72000 None 0 #
+63 72010 @
+60 73000 None 0 #
+44 73010 @
+31 74000 None 0 #
+44 74010 @
+32 75000 None 0 #
+61 75010 #
+62 75020 @
+61 76000 None 0 #
+64 76010 @
+62 77000 None 0 #
+63 77010 @
+33 78000 None 0 #
+44 78010 @
+34 79000 None 0 #
+63 79010 @
+13 80000 None 0 #
+35 80010 #
+36 80020 #
+37 80030 #
+38 80040 #
+39 80050 @
+35 81000 None 0 #
+44 81010 @
+36 82000 None 0 #
+64 82010 @
+37 83000 None 0 #
+44 83010 @
+38 84000 None 0 #
+44 84010 @
+39 85000 None 0 #
+0 85010 @
+14 86000 None 0 #
+40 86010 #
+39 86020 #
+0 86030 #
+41 86040 @
+41 87000 None 0 #
+65 87010 @
+15 88000 None 0 #
+42 88010 #
+42 88020 @
+42 89000 None 0 #
+66 89010 #
+66 89020 @
+66 90000 None 0 #
+44 90010 @
+16 91000 None 0 #
+0 91010 @
+17 92000 None 0 #
+0 92010 @
+18 93000 None 0 #
+43 93010 @
+43 94000 None 0 #
+67 94010 #
+68 94020 #
+69 94030 @
+67 95000 None 0 #
+44 95010 @
+68 96000 None 0 #
+44 96010 @
+69 97000 None 0 #
+44 97010 @
+19 98000 None 0 #
+44 98010 @
+20 99000 None 0 #
+0 99010 @
+21 100000 None 0 #
+0 100010 @
+22 101000 None 0 #
+45 101010 @
+45 102000 None 0 #
+39 102010 #
+0 102020 #
+70 102030 @
+70 103000 None 0 #
+64 103010 @
+23 104000 None 0 #
+0 104010 @
+24 105000 None 0 #
+46 105010 @
+46 106000 None 0 #
+71 106010 #
+72 106020 #
+73 106030 @
+71 107000 None 0 #
+63 107010 @
+72 108000 None 0 #
+63 108010 @
+73 109000 None 0 #
+63 109010 @
+25 110000 None 0 #
+0 110010 @
+26 111000 None 0 #
+0 111010 &
+
+[engl]
+{100}{}{Kane}
+{200}{}{You see Kane.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Kane11]}
+{2000}{}{If you want to talk to me you better put your weapon away.}
+{2010}{}{[Done.]}
+{3000}{}{Do you have a memory problem? Put your weapon up if you're going to talk to me.}
+{3010}{}{[Done.]}
+{4000}{}{Your weapon?}
+{4010}{}{[Done.]}
+{5000}{}{I've heard of you. They say you're one mean son of a bitch. If you're looking for some work, I might be able to set you up with someone. Are you interested?}
+{5010}{}{[MANUAL: add player response/transition -> Kane00]}
+{6000}{}{I've heard of you. They say you're one mean son of a bitch. If you're looking for some work, I might be able to set you up with someone. Are you interested?}
+{6010}{}{What's the job and what's it pay?}
+{6020}{}{Work for this dump? You've got to be joking.}
+{6030}{}{Sorry, maybe later.}
+{6040}{}{No thanks.}
+{6050}{}{Tuk?}
+{7000}{}{It's not skag work. You'll need to do 'it' quick and clean. The boss'll give you details, but it's more money than you'll make in a month working for the caravans, but only if you're good enough. We don't take kindly to failures, if you know what I mean.}
+{7010}{}{Sounds good.}
+{7020}{}{I can't right now. Let me get back to you.}
+{7030}{}{Who do I have to kill?}
+{7040}{}{No thanks. I don't need the money.}
+{8000}{}{I'm sure you're familiar with our sort of business, so let me just say it would be in your best interest to keep this to yourself. Shall we?}
+{8010}{}{[Done.]}
+{9000}{}{[MANUAL: add NPC dialogue for diagram node 'KaneTravel']}
+{9010}{}{[Done.]}
+{10000}{}{Oh, please do. We'll be holding our breath.}
+{10010}{}{[Done.]}
+{11000}{}{[MANUAL: add NPC dialogue for diagram node 'KaneEndNotAcceptedOrDeclined']}
+{11010}{}{[Done.]}
+{12000}{}{It's... Would you like to accompany me down stairs? There are too many ears around.}
+{12010}{}{Not interested.}
+{12020}{}{Not right now, I'll get back to you.}
+{12030}{}{Sure.}
+{13000}{}{[MANUAL: add NPC dialogue for diagram node 'KaneEndDeclined']}
+{13010}{}{[Done.]}
+{14000}{}{Don't need the money? Surely you're jesting, but from what I've heard about you, you might enjoy the work I had in mind for you.}
+{14010}{}{No thanks.}
+{14020}{}{Really? I might be interested, lead on.}
+{14030}{}{I'll get back to you.}
+{15000}{}{I hope for your sake that that was an attempt at humor. Do not cross us, you will regret
+it.}
+{15010}{}{Sure. Now what does this 'work' involve?}
+{15020}{}{Yeah, whatever, tough guy.}
+{16000}{}{I don't think you understood me. Let me clarify. If you don't watch your manners, you
+will find yourself dead, tough guy.
+---
+I don't think you understood me. Let me clarify. If you don't watch your manners, you
+will find yourself dead, tough gal.}
+{16010}{}{Okay. I get the picture. Now what is it you want me to do?}
+{16020}{}{No, let me clarify--if you don't watch it, I'll be wearing your ass for a shoe.}
+{16030}{}{I'll talk to you later. I've got to go.}
+{17000}{}{[MANUAL: add NPC dialogue for diagram node 'KaneEndHostile']}
+{17010}{}{[Done.]}
+{18000}{}{But of course, good day.}
+{18010}{}{[MANUAL: add player response/transition -> KaneEndNotAcceptedOrDeclined]}
+{19000}{}{I guess the reports must have been wrong, beat it. We don't hire skags.}
+{19010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{20000}{}{[MANUAL: add NPC dialogue for diagram node 'KaneEndRefuses']}
+{20010}{}{[Done.]}
+{21000}{}{I've heard of you. You're making quite a name for yourself. What brings you to the Hub?}
+{21010}{}{[MANUAL: add player response/transition -> Kane16]}
+{22000}{}{I've heard of you. You're making quite a name for yourself. What brings you to the Hub?}
+{22010}{}{Tuk?}
+{22020}{}{Barooka!}
+{22030}{}{I've got to go, bye.}
+{22040}{}{I'm looking for a water chip.}
+{22050}{}{I need to talk to Decker.}
+{22060}{}{Do you run this joint?}
+{22070}{}{I'm cleansing the world of all that is evil!}
+{23000}{}{A water chip? Never heard of it, we only sell drinks. Go see Bob's Iguana Bits, if
+you're hungry.}
+{23010}{}{Okay thanks. Bye.}
+{23020}{}{Another question for you...}
+{23030}{}{It's an electronic device that regulates the filtering system of a water purifier and 
+monitors the output for any contamination. Mine's broken and I'm looking for a
+replacement.}
+{23040}{}{No, it's a small piece of machinery that runs a water purifier.}
+{24000}{}{Do I look like a merchant? Stop wasting my time.}
+{24010}{}{Okay thanks. Bye.}
+{25000}{}{You might want to check with the Water Merchants. They're south of the Merchant Market.
+You can't miss them. They surround a big water tower.}
+{25010}{}{Okay thanks. Bye.}
+{26000}{}{In regards to what?}
+{26010}{}{A job.}
+{26020}{}{It's a secret.}
+{26030}{}{That doesn't concern you. Now show me to him.}
+{27000}{}{Who sent you?}
+{27010}{}{Beth sent me.}
+{27020}{}{Lorenzo sent me.}
+{27030}{}{Loxley sent me.}
+{27040}{}{The Sheriff sent me.}
+{27050}{}{No one.}
+{28000}{}{Beth who?}
+{28010}{}{You know.}
+{28020}{}{She didn't say. She runs the weapon shop.}
+{29000}{}{Get out of my face. I don't have time for your games.}
+{29010}{}{Okay thanks. Bye.}
+{30000}{}{[MANUAL: add NPC dialogue for diagram node 'KaneEndAnnoyed']}
+{30010}{}{[Done.]}
+{31000}{}{I don't think she sent you here. Please leave.}
+{31010}{}{[MANUAL: add player response/transition -> KaneEndAnnoyed]}
+{32000}{}{[MANUAL: add NPC dialogue for diagram node 'Kane41a']}
+{32010}{}{[MANUAL: add player response/transition -> Kane57]}
+{32020}{}{[MANUAL: add player response/transition -> Kane57]}
+{32030}{}{[MANUAL: add player response/transition -> Kane58]}
+{33000}{}{Good. Follow me, but keep in mind that it would be in your best interest to keep
+anything that is said to you, to yourself.}
+{33010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{34000}{}{Sure he did, goodbye... Oh, and by the way. Don't ever lie to me again, I don't like it
+when people lie to me. Not many people live to hear this advise.}
+{34010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{35000}{}{Did he now? Are they ready to come under our protection? Are you one of them?}
+{35010}{}{You protect us? NEVER!}
+{35020}{}{I don't know what you're talking about. He just mentioned that Decker might have some
+work for me.}
+{35030}{}{Me? Work for those thieves, never. I'd rather have to watch my back than my purse.}
+{35040}{}{Look, buddy. I'm just looking for some good, clean, honest, work.}
+{36000}{}{[MANUAL: add NPC dialogue for diagram node 'Kane47a']}
+{36010}{}{[MANUAL: add player response/transition -> Kane50]}
+{36020}{}{[MANUAL: add player response/transition -> Kane53]}
+{37000}{}{That might be. Are you a member of their 'Thieves Circle?'}
+{37010}{}{Yes.}
+{37020}{}{No.}
+{38000}{}{Well, I'm sorry, but we don't work with your little friends. We barely tolerate their
+existence and we would never work with them.}
+{38010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{39000}{}{Well then. You might be useful after all. Just keep in mind that it would be in your
+best interest to keep anything that is said to you, to yourself}
+{39010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{40000}{}{He might. What kind of work were you looking for?}
+{40010}{}{Do you need another guard?}
+{40020}{}{Oh, nothing in particular. I was just wondering.}
+{40030}{}{Anything that won't get me in trouble with the law.}
+{40040}{}{Anything. If it pays well, I'll do it.}
+{41000}{}{No, I think we're fine. Have a nice day.}
+{41010}{}{[MANUAL: add player response/transition -> KaneEndAnnoyed]}
+{42000}{}{Why don't you try the merchants. I hear they pay reasonably well.}
+{42010}{}{[MANUAL: add player response/transition -> KaneEndAnnoyed]}
+{43000}{}{Now, that's what I like to hear. I think we might be friends after all. Let me show you
+down. Just keep in mind that it would be in your best interest to keep anything that is
+said to you, to yourself}
+{43010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{44000}{}{I agree. Well then, follow me and we'll see how useful you are to us. Just keep in mind
+that it would be in your best interest to keep anything that is said to you to yourself.}
+{44010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{45000}{}{Are you? Well you came to the wrong place then, the Hub is anything but honest. Go back
+to whatever hole you crawled out of. You'll be happier there.}
+{45010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{46000}{}{Tell our friendly Sheriff Greene that Decker's schedule is looking a bit busy and that he should try back in a few months. I'm sorry, but I think you should leave... for good.}
+{46010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{47000}{}{Then you'll see no one.}
+{47010}{}{[MANUAL: add player response/transition -> KaneEndAnnoyed]}
+{48000}{}{Sorry, but anything you have to tell Decker can be told to me. I'm his right hand man
+and there's nothing that goes on here that we both aren't fully aware of.}
+{48010}{}{It's about a job.}
+{48020}{}{Sorry, I was sworn to secrecy. I can only tell Decker.}
+{49000}{}{Well, then you're not going to see him.}
+{49010}{}{[MANUAL: add player response/transition -> KaneEndAnnoyed]}
+{50000}{}{[MANUAL: add NPC dialogue for diagram node 'Kane36a']}
+{50010}{}{[MANUAL: add player response/transition -> Kane37]}
+{50020}{}{[MANUAL: add player response/transition -> Kane38]}
+{51000}{}{Don't push your luck, buddy, or you'll meet Decker in a bag. This way, and watch
+yourself. I'll be watching.
+---
+Don't push your luck, lady, or you'll meet Decker in a bag. This way, and watch
+yourself. I'll be watching}
+{51010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{52000}{}{I think it 'does' concern me and I don't think I'll be showing you anything... that's if
+you're lucky. Now get lost.}
+{52010}{}{[MANUAL: add player response/transition -> KaneEndTakeHike]}
+{53000}{}{[MANUAL: add NPC dialogue for diagram node 'KaneEndTakeHike']}
+{53010}{}{[Done.]}
+{54000}{}{No.}
+{54010}{}{Nice answer moron. Who's in charge?}
+{54020}{}{Who does?}
+{55000}{}{Moron? Do you have any idea who you are talking to? For your sake I hope not. I don't 'run' the Maltese Falcon but I AM the one in charge. What do you want before I lose my
+temper.}
+{55010}{}{Oh, I'm sorry. Who runs this place?}
+{55020}{}{I know who you are and trust me, you 'are' a moron.}
+{56000}{}{If you don't know, you shouldn't ask. It can be bad for your health.}
+{56010}{}{[MANUAL: add player response/transition -> Kane16]}
+{57000}{}{We'll see. Have 'nice' day.}
+{57010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{58000}{}{Cleansing? That's quite nice of you, but 'evil' is very subjective. What or who you might consider to be evil could very well be the opposite to someone else.}
+{58010}{}{Yes I agree, but does that mean that we sit around and do nothing just because we aren't
+sure?}
+{58020}{}{That's ridiculous. What's evil is evil. Anyone who says otherwise is just stupid.}
+{58030}{}{Whatever. I was just joking.}
+{59000}{}{A man of action. I like that, even if you are screwed up in the head.
+---
+A woman of action. I like that. Even if you are screwed up in the head.}
+{59010}{}{[MANUAL: add player response/transition -> KaneEndNotAcceptedOrDeclined]}
+{60000}{}{A pity. A blind fanatic is a dangerous person indeed. I hope your stay here in the Hub
+is not long. We don't take kindly to murders that aren't auth... to murders of any sort.
+Good day.}
+{60010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{61000}{}{I certainly hope so. We have enough problems in the world without having a blind fanatic
+running around killing everyone.}
+{61010}{}{[MANUAL: add player response/transition -> Kane16]}
+{62000}{}{Yeah, what do you want? It better be good.}
+{62010}{}{[MANUAL: add player response/transition -> Kane16]}
+{63000}{}{I've heard of you. You're the one that took out Killian in Junktown, nice going. Gizmo
+must have paid you well for that one. What brings you to the Hub, looking for some work?}
+{63010}{}{[MANUAL: add player response/transition -> Kane00]}
+{64000}{}{I've heard of you. You're the one that took out Gizmo over in Junktown. Killian must
+have paid you a good sum for that job. Are you here for some work, maybe?}
+{64010}{}{[MANUAL: add player response/transition -> Kane00]}
+{65000}{}{I've heard of you. You're the bastard that took out Killian and Gizmo. Now that's the
+way to solve a problem... So, what brings you to the Maltese Falcon? Looking for some
+work?
+---
+I've heard of you. You're the bitch that took out Killian and Gizmo. Now that's the way
+to solve a problem... So, what brings you to the Maltese Falcon? Looking for some work?}
+{65010}{}{[MANUAL: add player response/transition -> Kane00]}
+{66000}{}{You just don't learn do you? You'll soon learn some respect.}
+{66010}{}{[MANUAL: add player response/transition -> combat]}
+{67000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{67010}{}{[Done.]}
+{68000}{}{What the hell do you want? I thought you didn't want to meet with Decker.}
+{68010}{}{No I didn't, but can you give him a message for me?}
+{68020}{}{Yeah, I want to meet him, so I can blow a hole through his head!}
+{68030}{}{I'm sorry, I misunderstood you.}
+{68040}{}{Damn straight, why would I ever want to meet with an idiot like him!}
+{68050}{}{Grug.}
+{68060}{}{Taa?}
+{69000}{}{That depends on the message.}
+{69010}{}{Tell him that he's a cowardly bastard for hiding in his little cave. If he wants to be a
+man he should try coming out into the real world.}
+{69020}{}{Tell him that he's my idol, and I admire his work.}
+{69030}{}{Tell him to start praying for a miracle, because he's going to need it when I get
+through with him.}
+{69040}{}{I forgot.}
+{69050}{}{Tell him that I'm going to do to him what he did to the last guy who ran this place!}
+{70000}{}{What are you some kind of freak? Get the hell out of here!}
+{70010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{71000}{}{Oh, I'll be sure to tell him. I'm sure he will be very interested to hear that...
+praying did you say? You have my 'word', he'll get the message.}
+{71010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{72000}{}{You're an idiot.}
+{72010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{73000}{}{Are you now? That should prove to be quite amusing.}
+{73010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{74000}{}{(Kane gives you a deadly look.) Well then... I'll try to get you in to see him sometime soon. I'll be sure to show you to him 'piece' by 'piece'.}
+{74010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{75000}{}{[MANUAL: add NPC dialogue for diagram node 'Kane93a']}
+{75010}{}{[MANUAL: add player response/transition -> Kane151]}
+{75020}{}{[MANUAL: add player response/transition -> Kane152]}
+{76000}{}{(Kane stares at you for a few seconds) All right. I'll give you one last chance to see him. Follow me.}
+{76010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{77000}{}{(Kane stares at you for a few seconds) You missed your chance. Beat it.}
+{77010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{78000}{}{I'm sorry you feel that way. I hope you 'enjoy' the rest of your stay here in our wonderful city.}
+{78010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{79000}{}{We don't hire skags. Now leave before I become annoyed with you.}
+{79010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{80000}{}{I thought I told you to get lost! My patience is wearing thin! Are you going to tell me why you wanted to see Decker or not?}
+{80010}{}{I don't have to tell you anything.}
+{80020}{}{I'm sorry, I just wanted a job.}
+{80030}{}{I told you, it's a secret!}
+{80040}{}{Nope!}
+{80050}{}{Ru?}
+{81000}{}{No you don't. Goodbye.}
+{81010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{82000}{}{I'll let you see him, but you better watch your mouth... after you?}
+{82010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{83000}{}{That's a secret you'll be taking to the grave. Decker will never talk to a skag like
+you.}
+{83010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{84000}{}{Then I suggest you leave.}
+{84010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{85000}{}{When you're off the chems come and see me.}
+{85010}{}{[MANUAL: add player response/transition -> KaneEnd]}
+{86000}{}{Yes?}
+{86010}{}{Lorenzo sent me for a job.}
+{86020}{}{Kru.}
+{86030}{}{Nothing, bye.}
+{86040}{}{I want a job.}
+{87000}{}{You can want all you like, now take a hike.}
+{87010}{}{[MANUAL: add player response/transition -> KaneEndTakeHike]}
+{88000}{}{What the hell are you doing back here?!?! You must be an even bigger idiot than I thought. I knew Decker shouldn't have hired an unknown.}
+{88010}{}{What are you talking about?}
+{88020}{}{Huh?}
+{89000}{}{[Kane lowers his voice] You cocked up the mission, you moron! You were supposed to kill both of the Hightowers, not wound them for Christ sake! The second you left the Heights they ran off with their guards. Believe me, they didn't waste time packing either. God knows where they are now!}
+{89010}{}{Well, what can I say? I'm sorry.}
+{89020}{}{Ug. SOrrY.}
+{90000}{}{Sorry doesn't cut it. You've put Decker at an unacceptable risk. You can consider yourself an enemy of the Underground from now on. I don't ever want to see your face in
+here again.}
+{90010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{91000}{}{The merchant and his wife live over to the west from here. They're on the corner of Barter Street and Thunder Ave. in the Heights, he'll probably have guards. Try to be quiet about it and be sure you aren't seen, but if anyone does happen to see you make sure they don't live to tell anyone about it. Once you've finished your little errand come back here. One more thing. Don't even think about going to the police, that's the worst mistake you could ever make. If you can, try not attract their attention when doing your work, they can be quite a pain sometimes. [Kane gives you 500 caps]}
+{91010}{}{[Done.]}
+{92000}{}{Why isn't 'it' done yet. You better get it done. I don't want to see you again until you
+have some good news, otherwise we'll have a problem. You better not disappoint us.}
+{92010}{}{[Done.]}
+{93000}{}{I understand that you are responsible for the death of a merchant and his wife. I don't
+know what quarrels you had with them and I don't care.}
+{93010}{}{[MANUAL: add player response/transition -> Kane72]}
+{94000}{}{[MANUAL: add NPC dialogue for diagram node 'Kane72']}
+{94010}{}{Who told you?}
+{94020}{}{I don't know what you're talking about.}
+{94030}{}{Wak?}
+{95000}{}{That is not what you should be concerned about. No one makes a hit one anyone without
+our okay. I think it would be best if you left our city, while you still can.}
+{95010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{96000}{}{I'm afraid you do and if you know what's best for you, you should leave this city while
+you still can.}
+{96010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{97000}{}{I don't know what game you're playing but if you know what's best for you, you should leave this city while you still can.}
+{97010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{98000}{}{You said you didn't want the job. I'm surprised you came back here. You made a bad
+mistake to do it on your own. I suggest you get out of town while you still can.}
+{98010}{}{[MANUAL: add player response/transition -> KaneEndHostile]}
+{99000}{}{Damn straight, and it looks like I'm going to have to kick your ass, just because.
+---
+Sorry, maybe later.
+---
+Were you in a hurry to get out of here? You didn't get your scripts. Here's your money,
+initial payment and the completion bonus for the first job. (Kane hands you 3000
+Hubbucks)}
+{99010}{}{[Done.]}
+{100000}{}{Damn straight, and it looks like I'm going to have to kick your ass, just because.
+---
+Sorry, maybe later.
+---
+Good work. Here're your scripts for the completion of the first job. [Kane hands you
+2500 hubbucks].}
+{100010}{}{[Done.]}
+{101000}{}{Hello again.}
+{101010}{}{[MANUAL: add player response/transition -> Kane133]}
+{102000}{}{Hello again.}
+{102010}{}{Acru!}
+{102020}{}{Nothing, bye.}
+{102030}{}{Do you have any more jobs?}
+{103000}{}{[MANUAL: add NPC dialogue for diagram node 'Kane131']}
+{103010}{}{[MANUAL: add player response/transition -> KaneTravel]}
+{104000}{}{Here's your starting pay. (Kane hands you 1000 Hubbucks) I'm sure you already know, but the Children of the Cathedral are south, just north of the water merchants. Again, no
+'live' witnesses.}
+{104010}{}{[Done.]}
+{105000}{}{I understand that you are responsible for the death of Jain, the High Priestess. I don't
+know what quarrels you had with her and I don't care, but we're very grateful
+nevertheless. (Kane gives you 1000 hubbucks)
+---
+Damn straight, and it looks like I'm going to have to kick your ass, just because.
+---
+Sorry, maybe later.}
+{105010}{}{[MANUAL: add player response/transition -> Kane81]}
+{106000}{}{[MANUAL: add NPC dialogue for diagram node 'Kane81']}
+{106010}{}{Who told you?}
+{106020}{}{I don't know what you're talking about.}
+{106030}{}{Wah?}
+{107000}{}{That is none of your concern and I'm afraid we can not deal with you. You've violated
+our laws but because of the problem you eliminated for us we will not kill you, but I
+think you should leave.}
+{107010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{108000}{}{I'm afraid you do, lying can be a very unhealthy habit. You've violated our laws but
+because of the problem you eliminated for us we will not kill you, but I think you
+should leave.}
+{108010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{109000}{}{I don't know what game you're playing, but I'm not amused. You've violated our laws but
+because of the problem you eliminated for us we will not kill you, but I think you
+should leave.}
+{109010}{}{[MANUAL: add player response/transition -> KaneEndRefuses]}
+{110000}{}{Damn straight, and it looks like I'm going to have to kick your ass, just because.
+---
+Sorry, maybe later.
+---
+Hey, good work! You forgot to pick up your initial payment for the job, so here it is
+with the completion fee. You've proven yourself to be quite useful.
+---
+(Kane hands you 5000 hubbucks)}
+{110010}{}{[Done.]}
+{111000}{}{Damn straight, and it looks like I'm going to have to kick your ass, just because.
+---
+Sorry, maybe later.
+---
+Damn, this is a lot of cash. Decker really wanted that bitch dead, here're your scripts.
+(Kane gives you 4000 Hubbucks) You've proven yourself to be quite useful.}
+{111010}{}{[Done.]}
+{100000001}{}{What are you some kind of freak? Get the hell out of here!}
+{100000002}{}{Yeah, what do you want? It better be good.}
+{100000003}{}{Get out of my face. I don't have time for your games.}
+

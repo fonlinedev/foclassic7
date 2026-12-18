@@ -1,0 +1,97 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+3 1010 @
+2 2000 None 0 #
+3 2010 @
+3 3000 None 0 #
+4 3010 D _param p ST_INTELLECT } 3 #
+5 3020 D _param p ST_INTELLECT } 3 #
+6 3030 D _param p ST_INTELLECT } 3 #
+7 3040 D _param p ST_INTELLECT } 3 #
+0 3050 D _param p ST_INTELLECT } 3 #
+8 3060 D _param p ST_INTELLECT < 3 @
+4 4000 None 0 #
+0 4010 #
+65505 4020 #
+10 4030 #
+11 4040 @
+9 5000 None 0 #
+0 5010 @
+10 6000 None 0 #
+0 6010 #
+11 6020 @
+11 7000 None 0 #
+0 7010 #
+10 7020 @
+5 8000 None 0 #
+0 8010 #
+12 8020 #
+13 8030 @
+12 9000 None 0 #
+0 9010 #
+9 9020 @
+13 10000 None 0 #
+0 10010 #
+9 10020 #
+12 10030 @
+6 11000 None 0 #
+0 11010 @
+7 12000 None 0 #
+0 12010 @
+8 13000 None 0 #
+0 13010 &
+
+[engl]
+{100}{}{Gunther}
+{200}{}{You see Gunther.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Gunther00]}
+{2000}{}{Welcome to my humble house. What can I do for you?}
+{2010}{}{[MANUAL: add player response/transition -> Gunther01]}
+{3000}{}{Welcome to my humble house. What can I do for you?}
+{3010}{}{Could you tell me a little about the Hub?}
+{3020}{}{Where can I find some ammo and weapons around here?}
+{3030}{}{What do you do around here?}
+{3040}{}{Who's the law around here?}
+{3050}{}{Thanks for the info. Goodbye.}
+{3060}{}{Coookkiieee!}
+{4000}{}{It is a sprawling city, the largest I have seen in my life. The center of the town lies to the south, with the other areas branching off in each direction from there.}
+{4010}{}{Thanks for the info. Goodbye.}
+{4020}{}{Can I ask you another question?}
+{4030}{}{Where can I find supplies?}
+{4040}{}{If I was looking for a job, where would be a good place to start?}
+{5000}{}{Sure, what else would you like to know?}
+{5010}{}{Thanks for the info. Goodbye.}
+{6000}{}{I get everything that I need from Mitch down by the Maltese Falcon. Just head on south
+from here.}
+{6010}{}{Thanks for the info. Goodbye.}
+{6020}{}{If I was looking for a job, where would be a good place to start?}
+{7000}{}{I occasionaly do a stint on one of the caravans that head out from here. If you're looking for that kind of work, just talk to one of the trading houses. I'm partial to the Far Go Traders, but I've worked with all of them.}
+{7010}{}{Thanks for the info. Goodbye.}
+{7020}{}{Where can I find supplies?}
+{8000}{}{Well, I buy most of my stuff from Beth over in the Weapon Store. Got a pretty good selection.}
+{8010}{}{Thanks for the info. Goodbye.}
+{8020}{}{What would I do if I was looking for something a little more 'exotic'.}
+{8030}{}{Will mentioning your name help with the price?}
+{9000}{}{I've heard there is some guy over in Old Town that deals in stuff with a little more punch.}
+{9010}{}{Thanks for the info. Goodbye.}
+{9020}{}{Can I ask you another question?}
+{10000}{}{Probably not, she's sweet on her bodyguard Sid. But, you might want to try Butch, he runs the Far Go Traders - which owns her store.}
+{10010}{}{Thanks for the info. Goodbye.}
+{10020}{}{Can I ask you another question?}
+{10030}{}{What would I do if I was looking for something a little more 'exotic'.}
+{11000}{}{I get by. I hire on with the caravans when I'm a little short on cash, and work for the farmers down south a bit.}
+{11010}{}{Thanks for the info. Goodbye.}
+{12000}{}{Well, you probably passed Deputy Fry on your way down here. His boss is Sheriff Greene, and you'll find him in the Police Station most of the time.}
+{12010}{}{Thanks for the info. Goodbye.}
+{13000}{}{I'm sorry, but you're not making any sense. Maybe Dr. Thorndyke with the Children can help you.}
+{13010}{}{[Done.]}
+

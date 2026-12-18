@@ -1,0 +1,29 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _script dialog@d_IsBetweenTime 4 7 0 19 0 #
+3 1020 @
+2 2000 None 0 @
+3 3000 None 0 #
+0 3010 R _script dialog@r_TeleportToMap 2 12 20 &
+
+[engl]
+{100}{}{Far Go Traders guard}
+{200}{}{You see a guard for the Far Go Traders.}
+{1000}{}{Predialogue installations}
+{1010}{}{open}
+{1020}{}{closed}
+{2000}{}{Those damn Water Merchants are ripp'n us all off.@@Be sure to pay the FLC on time, they're a deadly lot.@@You'll want to talk to Rutger.}
+{3000}{}{We're only open during the day.}
+{3010}{}{Bye.}
+{100000001}{}{Far Go Traders are the best.}
+{100000002}{}{The Crimson Caravan are a bunch of idiots and lunatics.}
+{100000003}{}{Hmm, I've a craving for some iguana on a stick.}
+{100000004}{}{We're only open during the day.}
+

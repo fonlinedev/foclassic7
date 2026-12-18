@@ -1,0 +1,19 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 &
+
+[engl]
+{100}{}{Bar patron}
+{200}{}{You see a scruffy bar patron nursing a drink.}
+{1000}{}{Predialogue installations}
+{1010}{}{begin}
+{2000}{}{Keep your head down and your caps closer.@@House always wins in the end, pal.@@Need a drink to wash the dust out?@@Don't stare too long—people get touchy in here.@@I'm just here to finish my glass.}
+
