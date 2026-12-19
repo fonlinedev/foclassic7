@@ -1,0 +1,83 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+3 1010 D _var p q_hub_irwin = 0 #
+4 1020 D _var p q_hub_irwin } 1 D _var p q_hub_irwin < 3 #
+2 1030 D _var p q_hub_irwin = 3 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 D _param p ST_INTELLECT } 3 #
+5 3020 D _param p ST_INTELLECT } 3 D _param p ST_LEVEL < 5 #
+9 3030 D _param p ST_INTELLECT } 3 D _param p ST_LEVEL } 5 #
+6 3040 D _param p ST_INTELLECT } 3 #
+7 3050 D _param p ST_INTELLECT < 3 @
+5 4000 None 0 #
+0 4010 @
+9 5000 None 0 #
+10 5010 #
+11 5020 @
+10 6000 None 0 #
+0 6010 R _script quest_irwin_farm@r_StartIrwinFarmQuest 0  @
+11 7000 None 0 #
+0 7010 @
+6 8000 None 0 #
+0 8010 @
+7 9000 None 0 #
+0 9010 @
+4 10000 None 0 #
+0 10010 D _param p ST_INTELLECT } 3 #
+0 10020 D _param p ST_INTELLECT < 3 #
+8 10030 D _var p q_hub_irwin = 2 D _param p ST_INTELLECT } 3 #
+12 10040 D _var p q_hub_irwin = 1 D _param p ST_INTELLECT } 3 #
+8 10050 D _param p ST_INTELLECT < 3 D _var p q_hub_irwin = 2 @
+8 11000 None 0 #
+0 11010 R _script quest_irwin_farm@r_DeleteLocation 0  R _var p q_hub_irwin = 3 R _item p PID_223_PISTOL + 1 R _param p ST_EXPERIENCE + 500 R _param p REPUTATION_HUB + 100 @
+12 12000 None 0 #
+0 12010 &
+
+[engl]
+{100}{}{Irwin}
+{200}{}{You see Irwin.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{not started}
+{1020}{}{quest ongoing}
+{1030}{}{quest finished}
+{2000}{}{Thank you so much for helping me.}
+{2010}{}{[Done.]}
+{3000}{}{Oh boy, can't you leave me alone? I have enough problems on my hands already.}
+{3010}{}{Okay, okay. No reason to yell at me.}
+{3020}{}{Problems? Maybe I can help you.}
+{3030}{}{Problems? Maybe I can help you.}
+{3040}{}{Like you are the only one with problems.}
+{3050}{}{Grunk?}
+{4000}{}{Hmm... I don't know. It takes a different caliber of hero than you. Listen, why don't you come back when you have a little more experience under your belt?}
+{4010}{}{[Done.]}
+{5000}{}{This is a tragedy, believe me. Nothing is the way it used to be. I have a small farm outside town and a few days ago a bunch of Raiders appeared out of nowhere and now use my home as their camp. They killed Pugsley, my donkey and they threatened to kill me if I ever dare to come back.}
+{5010}{}{Just tell me where and I'll take care of the rest.}
+{5020}{}{Sorry Irwin, but I have more important things to do.}
+{6000}{}{Really, you would do that? You know, I don't dare to go there any more. Why don't you come back and let me know when it is safe to go back home again?}
+{6010}{}{[Done.]}
+{7000}{}{I knew you would chicken out. Everyone does when it comes to the Raiders.}
+{7010}{}{[Done.]}
+{8000}{}{Listen freak, I told you to let me alone in the first place. Now beat it!}
+{8010}{}{[Done.]}
+{9000}{}{Look, I don't have time for idiots. Come back when you've got some smarts.}
+{9010}{}{[Done.]}
+{10000}{}{So, have you been able to teach those Raiders a lesson? Is my home safe again?}
+{10010}{}{I didn't have the time yet to take care of it.}
+{10020}{}{Me no fix yet.}
+{10030}{}{It sure is, buddy.}
+{10040}{}{It sure is, buddy.}
+{10050}{}{Uh Huh, Uh Huh, Uh Huh. I dood it.}
+{11000}{}{Oh, thank you so much. I am sorry I don't have any riches to give to you, but here, take this rifle for saving my home.}
+{11010}{}{[Done.]}
+{12000}{}{You're trying to fool me, right? Please don't play with me. Come back and let me know when it is really safe to get back into my home, will you?}
+{12010}{}{[Done.]}
+

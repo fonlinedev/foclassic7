@@ -168,6 +168,11 @@
 {315}{}{08vats}
 {316}{}{electri1:15, electric:15, elevator:20, elevato1:15, steam:20, steam:15}
 
+# Map 31, base 320
+{320}{}{Irwins Farm}
+{325}{}{01hub}
+{326}{}{}
+
 # Map 33, base 340
 {340}{}{Q Cathedral Basement 2}
 {345}{}{08vats}
@@ -1686,6 +1691,11 @@
 {113000}{}{Gizmo Casino raid}
 {113005}{}{}
 {113010}{}{6}
+
+# Irwin's Farm, pid 14, base 114000
+{114000}{}{Irwin's Farm}
+{114005}{}{Irwin's farm is a small farm outside the Hub owned by Irwin, which was forcefully overtaken by raiders.}
+{114010}{}{24}
 
 # Navarro, pid 15, base 115000
 {115000}{}{Navarro}

@@ -94,6 +94,10 @@
 #define MAP_DATA_GIZMO_RAID_GUARDS              (21)
 #define MAP_DATA_GIZMO_RAID_OWNER               (22)
 
+// Irwin farm
+#define MAP_DATA_FARM_OWNER                     (20)
+#define MAP_DATA_RAIDERS                        (21)
+
 // railgang quest
 #define MAP_DATA_RAILGANG_OWNER                 (20)
 #define MAP_DATA_RAILGANG_THUGS                 (21)

@@ -537,6 +537,23 @@ The mutants are using some heavy weaponry- our group should prepare for that.}
 {6826101}{}{Boneyard: Gun Runners Caravans}
 {6826102}{}{JOB:Gun Runners caravans}
 
+#=======================================
+# 6827 / q_hub_irwin
+# Help Irwin quest
+#=======================================
+{6827001}{}{Raiders took over Irwin's farm on the outskirts of the Hub, killed his pet donkey Pugsley, and forced him to flee. Travel to the farm and clear out the raiders.
+
+:: New Quest Available ::}
+{6827002}{}{You have cleared the raiders out of Irwin's farmhouse. Return to Irwin near Bob's iguana stand and let him know it is safe to go back.}
+{6827003}{}{HARD_COMPLETED: You cleared the raiders from Irwin's farm and let him know it is safe to return.  
+
+:: Quest Completed ::}
+{6827004}{}{HARD_FAILED: You failed to help Irwin reclaim his farm. 
+
+:: Quest Failed ::}
+{6827101}{}{Help Irwin}
+{6827102}{}{QUEST:Help Irwin}
+
 #########################
 #		JUNKTOWN		#
 #########################

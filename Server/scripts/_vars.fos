@@ -230,7 +230,8 @@
 #define LVAR_q_hub_jkelly_rats                  (6824)
 #define LVAR_q_hub_fargotraders_caravan_job     (6825)
 #define LVAR_q_hub_gunrunners_caravan_job       (6826)
-
+#define LVAR_q_hub_irwin                        (6827)
+#define LVAR_q_hub_irwin_loc_id                 (6828)
 
 //	JUNKTOWN									#7200
 #define LVAR_q_jt_generators_flags              (7201)
@@ -1659,6 +1660,23 @@
     3 == completed
     4 == failed
 **********
+
+   $	6827	1	q_hub_irwin	0	0	0	5
+**********
+   State of the Irwin Farm quest.
+   0: Quest not started
+   1: Farm location spawned (quest started)   
+   2: Raiders in farmhouse killed
+   3: Quest finished
+   4: Quest failed (family tent garbaged)
+**********
+
+   $	6828	1	q_hub_irwin_loc_id	0	0	0	5
+**********
+   Id of the farmhouse location for the First Tent quest.
+**********
+
+
 //
 //	JUNKTOWN									#7200
 //
