@@ -539,6 +539,52 @@ uint[][] stapletonBooks =
     { PID_BARTER_BOOK,         1 }
 };
 
+uint[][] jacobItems =
+{
+    // Weapons
+    { PID_10MM_SMG,             2 },
+    { PID_14MM_PISTOL,          2 },
+    { PID_ASSAULT_RIFLE,        3 },
+    { PID_COMBAT_KNIFE,         2 },
+    { PID_COMBAT_SHOTGUN,       1 },
+    { PID_DESERT_EAGLE,         2 },
+    { PID_FLAMER,               1 },
+    { PID_HUNTING_RIFLE,        2 },
+    { PID_ROCKET_LAUNCHER,      1 },
+    { PID_SHOTGUN,              1 },
+    { PID_SNIPER_RIFLE,         2 },
+    { PID_SUPER_SLEDGE,         1 },
+
+    // Explosives
+    { PID_FRAG_GRENADE,         6 },
+    { PID_PULSE_GRENADE,        6 },
+
+    // Ammo
+    { PID_10MM_AP,              144 },
+    { PID_10MM_JHP,             144 },
+    { PID_SHOTGUN_SHELLS,       280 },
+    { PID_14MM_AP,              270 },
+    { PID_223_FMJ,              800 },
+    { PID_44_MAGNUM_JHP,        140 },
+    { PID_5MM_AP,               500 },
+    { PID_5MM_JHP,              350 },
+    { PID_EXPLOSIVE_ROCKET,     5 },
+    { PID_FLAMETHROWER_FUEL,    50 },
+    { PID_ROCKET_AP,            10 },
+    { PID_SMALL_ENERGY_CELL,    160 },
+
+    // Armor
+    { PID_COMBAT_ARMOR,         1 },
+    { PID_LEATHER_ARMOR,        1 },
+    { PID_METAL_ARMOR,          1 },
+
+    // Medical & Misc
+    { PID_GEIGER_COUNTER,       1 },
+    { PID_STIMPAK,              4 }
+
+};
+
+
 bool IsAllowedTraderItem(const uint[][]& stock, uint pid)
 {
     for(uint i = 0, j = stock.length(); i < j; i++)
@@ -653,14 +699,7 @@ void _Falcon(Critter& npc, bool firstTime)
 
 void _Jacob(Critter& npc, bool firstTime)   // old town hub, weapons, ammo
 {
-    //                            1  2  3  4  5  6  A  D  A  G  M  C
-    /* Jacob */ uint[] levels =
-    {
-        0, 2, 1, 2, 0, 0, 0
-    };
-    SetTraderLevels(npc, levels);
-    npc.SkillBase[SK_BARTER] = 145;
-    DefaultTraderInit(npc, firstTime);
+    InitTrader(npc, firstTime, jacobItems, 150);
 }
 
 void _CathShop(Critter& npc, bool firstTime)   // cathedral, general. maybe guns and armour, drugs?

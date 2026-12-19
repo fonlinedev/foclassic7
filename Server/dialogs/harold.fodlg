@@ -1,0 +1,367 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
+4 1020 D _var p name_mem_npc_player = 1 @
+2 2000 None 0 #
+18 2010 D _item p PID_BOTTLE_CAPS } 25 R _item p PID_BOTTLE_CAPS - 25 #
+11 2020 D _item p PID_BOTTLE_CAPS } 5 #
+8 2030 #
+9 2040 #
+10 2050 #
+11 2060 @
+6 3000 None 0 #
+11 3010 #
+18 3020 @
+11 4000 None 0 #
+0 4010 @
+18 5000 None 0 #
+9 5010 #
+24 5020 #
+0 5030 @
+9 6000 None 0 #
+19 6010 #
+19 6020 @
+19 7000 None 0 #
+25 7010 @
+25 8000 None 0 #
+30 8010 @
+30 9000 None 0 #
+33 9010 @
+33 10000 None 0 #
+0 10010 @
+24 11000 None 0 #
+0 11010 #
+28 11020 #
+29 11030 @
+28 12000 None 0 #
+31 12010 #
+32 12020 @
+31 13000 None 0 #
+34 13010 #
+35 13020 #
+36 13030 @
+34 14000 None 0 #
+38 14010 @
+38 15000 None 0 #
+42 15010 #
+43 15020 @
+42 16000 None 0 #
+46 16010 @
+46 17000 None 0 #
+37 17010 @
+37 18000 None 0 #
+40 18010 #
+41 18020 @
+40 19000 None 0 #
+44 19010 @
+44 20000 None 0 #
+49 20010 #
+50 20020 @
+49 21000 None 0 #
+52 21010 @
+52 22000 None 0 #
+54 22010 @
+54 23000 None 0 #
+57 23010 #
+58 23020 @
+57 24000 None 0 #
+58 24010 @
+58 25000 None 0 #
+59 25010 @
+59 26000 None 0 #
+60 26010 #
+61 26020 @
+60 27000 None 0 #
+62 27010 @
+62 28000 None 0 #
+63 28010 #
+64 28020 @
+63 29000 None 0 #
+64 29010 #
+65 29020 @
+64 30000 None 0 #
+66 30010 @
+66 31000 None 0 #
+0 31010 @
+65 32000 None 0 #
+64 32010 @
+61 33000 None 0 #
+62 33010 @
+50 34000 None 0 #
+52 34010 @
+41 35000 None 0 #
+40 35010 #
+45 35020 @
+45 36000 None 0 #
+0 36010 #
+40 36020 #
+40 36030 R _script dialog@r_NodeChancePercent 3 50 40 53 @
+51 37000 None 0 #
+40 37010 #
+53 37020 @
+53 38000 None 0 #
+55 38010 R _script dialog@r_NodeChancePercent 3 20 55 56 @
+55 39000 None 0 #
+40 39010 @
+56 40000 None 0 #
+0 40010 #
+40 40020 @
+43 41000 None 0 #
+37 41010 #
+47 41020 #
+48 41030 @
+47 42000 None 0 #
+37 42010 @
+48 43000 None 0 #
+37 43010 @
+35 44000 None 0 #
+34 44010 @
+36 45000 None 0 #
+39 45010 @
+39 46000 None 0 #
+34 46010 @
+32 47000 None 0 #
+37 47010 @
+29 48000 None 0 #
+0 48010 @
+7 49000 None 0 #
+11 49010 #
+18 49020 @
+8 50000 None 0 #
+0 50010 @
+10 51000 None 0 #
+0 51010 @
+20 52000 None 0 #
+0 52010 @
+3 53000 None 0 #
+8 53010 #
+9 53020 #
+11 53030 #
+12 53040 #
+13 53050 @
+12 54000 None 0 #
+11 54010 #
+21 54020 @
+21 55000 None 0 #
+24 55010 #
+0 55020 @
+13 56000 None 0 #
+11 56010 #
+21 56020 @
+4 57000 None 0 #
+0 57010 #
+15 57020 D _item p PID_BOTTLE_CAPS } 20 #
+15 57030 @
+14 58000 None 0 #
+11 58010 #
+15 58020 @
+15 59000 None 0 #
+9 59010 #
+0 59020 #
+26 59030 R _script dialog@r_NodeChancePercent 3 30 26 27 #
+23 59040 @
+22 60000 None 0 #
+26 60010 #
+27 60020 @
+26 61000 None 0 #
+0 61010 @
+27 62000 None 0 #
+0 62010 @
+23 63000 None 0 #
+28 63010 @
+5 64000 None 0 #
+16 64010 #
+17 64020 @
+16 65000 None 0 #
+0 65010 @
+17 66000 None 0 #
+0 66010 &
+
+[engl]
+{100}{}{Harold}
+{200}{}{You see Harold.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Harold39]}
+{1020}{}{[MANUAL: initial branch condition/greeting -> Harold41]}
+{2000}{}{Spare change, old friend, old pal? Can you help a poor mutant down on his luck? [Cough]@@Spare change, old friend, old pal? Can you help a poor mutant down on his luck? [Cough]}
+{2010}{}{Yeah, here's $25. Good luck to you.}
+{2020}{}{How about $5.}
+{2030}{}{Sorry, don't have any money on me.}
+{2040}{}{I need info on the Deathclaw, and I hear you're the man.}
+{2050}{}{Keep away from me!}
+{2060}{}{Uhhh?}
+{3000}{}{[MANUAL: add NPC dialogue for diagram node 'Harold00a']}
+{3010}{}{[MANUAL: add player response/transition -> Harold01]}
+{3020}{}{[MANUAL: add player response/transition -> Harold02]}
+{4000}{}{Geez. You're worse off than I am, friend. Luck to you.}
+{4010}{}{[Done.]}
+{5000}{}{Oh, kind of ya, friend. Very kind. You know, if I could clear the gunk out of there, you, just might find a tear in Old Harold's eye. --- Oh, kind of ya, friend. Very kind. You know, if I could clear the gunk out of there, you, just might find a tear in Old Harold's eye.}
+{5010}{}{I need info on the Deathclaw, and I hear you're the man.}
+{5020}{}{Why is that?}
+{5030}{}{You're welcome.}
+{6000}{}{Oooh, that thing. Friend, that is nightmare city. Why the hell you asking about that?}
+{6010}{}{Gonna kill it.}
+{6020}{}{If it catches up with me, I want to know what to do.}
+{7000}{}{Okay. Well, it's like a damn big man, is what it is. Got spikes and claws that can cut through the heaviest armor. But don't let the size fool ya, it's quick.}
+{7010}{}{Any weaknesses?}
+{8000}{}{Well, from what I've heard, maybe whack it in the head? I'd try the eyes. 'Course, there's a problem there.}
+{8010}{}{What kind of problem?}
+{9000}{}{You can't look at 'em! It is said the Death Claw can hypnotize just by lookin'. Then it walks up and "boom", you're et!}
+{9010}{}{Great, thanks.}
+{10000}{}{Good luck to you...you're gonna need it.}
+{10010}{}{Could be.}
+{11000}{}{[Cough] Rest of the Hubbers' been picking on me like a bad booger since I came back to town. I can't leave, though. When the deals are done [wheez] it's still my home.}
+{11010}{}{Hope things get better. See you around.}
+{11020}{}{What happened to you?}
+{11030}{}{Who are the Hubbers?}
+{12000}{}{Well, after the Great War, my Vault was one of the first to open. [Takes a deep breath] Whew. Long time.}
+{12010}{}{Tell me more about those days.}
+{12020}{}{No, no. I meant what happened to change you?}
+{13000}{}{All started with the sirens. I was young, but ohh, I do remember that. Lotta terrible years followed. And I remember walking outta the Vault late one morning.}
+{13010}{}{What did you do then?}
+{13020}{}{Where was your Vault located?}
+{13030}{}{Do you realize how old that makes you?}
+{14000}{}{Well, I was a trader. Did pretty good making a circuit between survivors. Lost a lotta good people, though. [Coughs]}
+{14010}{}{How?}
+{15000}{}{Gangers got'em. Scavengers attacking the caravans. And mutants, son of a dog, if they weren't springing up like rabbits with a mission. [cough] Had to have an army of guards with, just to do a deal.}
+{15010}{}{Didn't the guards help?}
+{15020}{}{Where were the mutants coming from?}
+{16000}{}{Course they helped, ya bonehead! Just too damn many to handle!}
+{16010}{}{How did you survive the mutant attacks?}
+{17000}{}{Didn't. Got killed. [Laughing cough] Love that joke.}
+{17010}{}{Uh, yeah.}
+{18000}{}{We mounted an expedition. God, Richard. Richard Grey. Led a small group of us up there.}
+{18010}{}{Richard Grey?}
+{18020}{}{Where exactly did you go?}
+{19000}{}{Richard Grey was a doctor. Little older than me, and friend was he smart. He found the source.}
+{19010}{}{And what was that?}
+{20000}{}{Some sort of old military base. We lost a lotta folks getting in there.}
+{20010}{}{How did you know this base was the cause?}
+{20020}{}{What were you running up against?}
+{21000}{}{Because it was like someone went bargain shopping at mutantland! Geez! Cheaper by the dozens! Can't figure any other reason except that being the factory.}
+{21010}{}{Did you examine the base closely?}
+{22000}{}{We got pretty far inside. Wasn't a lot of us left by then. Grey, me and couple of others.}
+{22010}{}{And then?}
+{23000}{}{One of them robots got Francine. Mark was wounded, sent him back to the surface. Then it was just me and Grey.}
+{23010}{}{What ever happened to Mark?}
+{23020}{}{What happened then?}
+{24000}{}{To this day, I don't know. He never made it back here, and...well I...couldn't face the wasteland again, so I...I never looked.}
+{24010}{}{What about you and Grey?}
+{25000}{}{We made it to some sort of central core, like a plant of some sort. That's when it happened.}
+{25010}{}{What?}
+{26000}{}{A robot crane crashed into us. Last I saw of Grey, he was flying through the air in-into some sort of acid bath. I was in bad shape and...well I passed out.}
+{26010}{}{How did you survive?}
+{26020}{}{And you never saw Grey again?}
+{27000}{}{Didn't. Got killed...[Laughs then coughs] God, I love that joke.}
+{27010}{}{Yeah, I can tell.}
+{28000}{}{Well, I have no idea. Woke up in the wasteland, barely hanging on. Got lucky and some traders I knew found me days later. Good thing, since I was already changing. They brought me here, and here I've been since.}
+{28010}{}{How did you mutate?}
+{28020}{}{Quite a great story. Thanks.}
+{29000}{}{All's I know, is it was something inside that base.}
+{29010}{}{Sorry, tough break. Thanks for the story.}
+{29020}{}{Do you think it could have been radiation?}
+{30000}{}{Well...Thanks for letting me tell it.}
+{30010}{}{So that was the short version?}
+{31000}{}{For me it was.}
+{31010}{}{[Done.]}
+{32000}{}{How the hell should I know? Grey would've known if anybody could. [sigh] Anyway, that's how the deal went down.}
+{32010}{}{Thanks for the story.}
+{33000}{}{No, you idiot! I just said I never saw him again, didn't I?}
+{33010}{}{How did you survive?}
+{34000}{}{Robots and such. Lot of'em. Damn surprised they was still running after all this time, what with the war and all. Whooa boy they tore us a good one.}
+{34010}{}{What did you do once you got past the robots?}
+{35000}{}{I can't remember the route or anything. But I am damn sure it was northwest, though...I think.}
+{35010}{}{What about your leader?}
+{35020}{}{Is there a shorter version of this story?}
+{36000}{}{I like telling it my way. Short version will cost you 25 extra, friend. Which will it be?}
+{36010}{}{How about neither, you old fart?}
+{36020}{}{Ok, long it is.}
+{36030}{}{Short.}
+{37000}{}{[MANUAL: add NPC dialogue for diagram node 'Harold15a']}
+{37010}{}{[MANUAL: add player response/transition -> Harold14]}
+{37020}{}{[MANUAL: add player response/transition -> Harold17]}
+{38000}{}{Little light on funds, huh?}
+{38010}{}{[. . .]}
+{39000}{}{Well, you seem like an okay sort. I'll speed it up a bit.}
+{39010}{}{Thanks.}
+{40000}{}{My way or walk away. Your choice, friend.}
+{40010}{}{Walking.}
+{40020}{}{OK. Long it is.}
+{41000}{}{Everywhere! Hell, seemed like you couldn't fart without hitting one. But mostly in the northwest.}
+{41010}{}{Did you explore that area?}
+{41020}{}{Why didn't you just avoid the area?}
+{41030}{}{You farted northwest?}
+{42000}{}{Needed to see what was there. Maybe stop whatever was churnin them boogers out. We thought we were prepared. Were we wrong.}
+{42010}{}{What did you do?}
+{43000}{}{[Laughs] Pretty good...Noo...}
+{43010}{}{[MANUAL: add player response/transition -> Harold11]}
+{44000}{}{You know, [cough] I'm not real sure anymore. West, I think. Uh wait - east? Ooh I don't know. [Hacking cough]}
+{44010}{}{What did you do then?}
+{45000}{}{Yeah, about a century or two in dog years.}
+{45010}{}{What?}
+{46000}{}{Nevermind, that was from my time. I'm cranky, old and I've been that way ever since I changed.}
+{46010}{}{What did you do before this happened to you?}
+{47000}{}{Well, I got mutated. Sure wasn't born this ugly. Happened when we tried to find out where all the mutants were coming from.}
+{47010}{}{What happened?}
+{48000}{}{You're in the Hub, right? People who live in the Hub? Hubbers. Get it? [cough] Sheesh! Thanks for the help and good luck...think you're gonna need it.}
+{48010}{}{[Done.]}
+{49000}{}{[MANUAL: add NPC dialogue for diagram node 'Harold00b']}
+{49010}{}{[MANUAL: add player response/transition -> Harold01]}
+{49020}{}{[MANUAL: add player response/transition -> Harold02]}
+{50000}{}{Oh well, thanks anyway. [cough]}
+{50010}{}{[Done.]}
+{51000}{}{You're as bad as the rest of them. [Wheezing cough]}
+{51010}{}{[Done.]}
+{52000}{}{[MANUAL: add NPC dialogue for diagram node 'BigDownReact']}
+{52010}{}{[Done.]}
+{53000}{}{Hey, can you help me out, friend?@@Hey, can you help me out, friend?}
+{53010}{}{Don't bug me.}
+{53020}{}{I need info on the Deathclaw, and I hear you're the man.}
+{53030}{}{Uhhh?}
+{53040}{}{Yeah, here's $25.}
+{53050}{}{Take $5.}
+{54000}{}{[MANUAL: add NPC dialogue for diagram node 'Harold39a']}
+{54010}{}{[MANUAL: add player response/transition -> Harold01]}
+{54020}{}{[MANUAL: add player response/transition -> Harold40]}
+{55000}{}{Hey, 'preciate it! Gotta admit, when I first saw you, [cough] I figured you might hassle me.}
+{55010}{}{Why do you say that?}
+{55020}{}{Nah, not me! Have a good one.}
+{56000}{}{[MANUAL: add NPC dialogue for diagram node 'Harold39b']}
+{56010}{}{[MANUAL: add player response/transition -> Harold01]}
+{56020}{}{[MANUAL: add player response/transition -> Harold40]}
+{57000}{}{Oh, hey, it's you again.}
+{57010}{}{Uhh?}
+{57020}{}{Here's $20, if you need it.}
+{57030}{}{Hi.}
+{58000}{}{[MANUAL: add NPC dialogue for diagram node 'Harold41a']}
+{58010}{}{[MANUAL: add player response/transition -> Harold01]}
+{58020}{}{[MANUAL: add player response/transition -> Harold43]}
+{59000}{}{Anything I can do for you?}
+{59010}{}{I need info on the Deathclaw, and I hear you're the man.}
+{59020}{}{Nothing, thanks.}
+{59030}{}{Heard any good words recently?}
+{59040}{}{What's your story?}
+{60000}{}{[MANUAL: add NPC dialogue for diagram node 'Harold43b']}
+{60010}{}{[MANUAL: add player response/transition -> Harold53]}
+{60020}{}{[MANUAL: add player response/transition -> Harold54]}
+{61000}{}{Well, heard one of Decker's men has somebody from the Brotherhood of Steel trapped in Old Town.}
+{61010}{}{Thanks.}
+{62000}{}{I don't believe this one, but some say an army of mutants is on the way. [cough]}
+{62010}{}{Thanks.}
+{63000}{}{The whole thing? Well...}
+{63010}{}{[. . .]}
+{64000}{}{Leave me alone. [cough]}
+{64010}{}{I want to talk to you.}
+{64020}{}{Here's some cash.}
+{65000}{}{Well, I don't wanta talk to you. Go away!}
+{65010}{}{[Done.]}
+{66000}{}{Don't want your money. Go away. [cough]}
+{66010}{}{[Done.]}
+

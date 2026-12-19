@@ -1,213 +1,167 @@
 [comment]
 
+
 [data]
 lang=engl
 
 [dialog]
 &
-1 1019 None 1 #
-2 1020 #
-3 1021 #
-4 1022 #
-5 1023 #
-6 1024 #
-7 1025 @
-2 1000 None 0 #
-0 1026 @
-3 1001 None 0 #
-0 1027 @
-4 1002 None 0 #
-8 1028 #
-8 1029 #
-9 1030 #
-9 1031 #
-10 1032 #
-11 1033 @
-8 1006 None 0 #
-0 1047 #
-0 1048 @
-9 1007 None 0 #
-0 1049 @
-10 1008 None 0 #
-0 1050 @
-11 1009 None 0 #
-2 1051 @
-5 1003 None 0 #
-8 1034 #
-8 1035 #
-12 1036 #
-13 1037 #
-14 1038 #
-9 1039 #
-9 1040 @
-12 1010 None 0 #
-8 1052 #
-9 1053 #
-15 1054 #
-16 1055 @
-15 1013 None 0 #
-8 1063 #
-9 1064 #
-16 1065 @
-16 1014 None 0 #
-8 1066 #
-17 1067 #
-18 1068 #
-19 1069 @
-17 1015 None 0 #
-8 1070 #
-14 1071 #
-9 1072 #
-18 1073 #
-20 1074 @
-14 1012 None 0 #
-8 1059 #
-12 1060 #
-13 1061 #
-9 1062 @
-13 1011 None 0 #
-8 1056 #
-12 1057 #
-14 1058 @
-18 1016 None 0 #
-8 1075 #
-9 1076 #
-17 1077 #
-19 1078 @
-19 1017 None 0 #
-0 1079 @
-20 1018 None 0 #
-9 1080 #
-18 1081 @
-6 1004 None 0 #
-8 1041 #
-8 1042 #
-9 1043 #
-9 1044 #
-10 1045 @
-7 1005 None 0 #
-0 1046 @
+1 1000 None 1 #
+5 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 @
+4 4000 None 0 #
+8 4010 #
+8 4020 #
+9 4030 #
+9 4040 #
+10 4050 #
+11 4060 @
+8 5000 None 0 #
+65506 5010 #
+0 5020 @
+9 6000 None 0 #
+0 6010 @
+10 7000 None 0 #
+0 7010 @
+11 8000 None 0 #
+2 8010 @
+5 9000 None 0 #
+65506 9010 D _param p ST_INTELLECT } 3 #
+8 9020 D _param p ST_INTELLECT < 3 #
+12 9030 D _param p ST_INTELLECT } 3 #
+13 9040 D _param p ST_INTELLECT } 3 #
+14 9050 D _param p ST_INTELLECT } 3 #
+9 9060 D _param p ST_INTELLECT } 3 #
+9 9070 D _param p ST_INTELLECT < 3 @
+12 10000 None 0 #
+65506 10010 #
+0 10020 #
+15 10030 #
+16 10040 @
+15 11000 None 0 #
+65506 11010 #
+9 11020 #
+16 11030 @
+16 12000 None 0 #
+65506 12010 #
+17 12020 #
+18 12030 #
+0 12040 @
+17 13000 None 0 #
+65506 13010 #
+14 13020 #
+0 13030 #
+18 13040 #
+20 13050 @
+14 14000 None 0 #
+65506 14010 #
+12 14020 #
+13 14030 #
+0 14040 @
+13 15000 None 0 #
+65506 15010 #
+12 15020 #
+14 15030 @
+18 16000 None 0 #
+65506 16010 #
+0 16020 #
+17 16030 #
+19 16040 @
+19 17000 None 0 #
+0 17010 @
+20 18000 None 0 #
+0 18010 #
+18 18020 @
+6 19000 None 0 #
+8 19010 #
+8 19020 #
+9 19030 #
+9 19040 #
+10 19050 @
+7 20000 None 0 #
+0 20010 &
 
 [engl]
 {100}{}{Hubjake}
 {200}{}{You see Jacob, the arms dealer.}
-{1000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
-{1001}{}{[MANUAL: add NPC dialogue for diagram node 'Get_Stuff']}
-{1002}{}{I don't want any trouble. If you want to do business then let's do it. If not, get out.}
-{1003}{}{Hi! Welcome to Jake's. I've got some great merchandise in stock. Feel free to look
-around.}
-{1004}{}{Hey, how's it going my friend? Lookin' to buy somethin'?
----
-Hey, how's it going my friend? Lookin' to buy somethin'?}
-{1005}{}{[MANUAL: add NPC dialogue for diagram node 'Put_Stuff']}
-{1006}{}{Bye.
----
-Here's what I've got.}
-{1007}{}{[MANUAL: add NPC dialogue for diagram node 'Jake13']}
-{1008}{}{Well, you might try the Gun Runners over in the Boneyard. They'll probably have
-something to suit your needs. I've heard the guys at the Brotherhood of Steel pack some
-pretty powerful hardware too, so you might check them out.}
-{1009}{}{[MANUAL: add NPC dialogue for diagram node 'Jake15']}
-{1010}{}{I deal with high end arms. The best stuff you can find this side of the Brotherhood, and
-since the Brotherhood doesn't deal with outsiders, I've gotta' say I'm the best. I have
-a Sniper Rifle, and you would be hard pressed to find Flame Thrower fuel anywhere else
-in the wastes. On yeah... I've got a Geiger counter, too. Very rare.}
-{1011}{}{Man, you do like the rare stuff! Where were you when I was selling some depleted uranium
-rounds a few years back? I don't do chips, though. Ain't a market in it. Anything else?}
-{1012}{}{The mutants wiped 'em out about ten years ago, so I guess I made the right decision. I
-eventually settled down here. The cops don't like my trade and I've been rousted more
-than once, but I'm a helluva lot more honest than most of the merchants here.
----
-Well, I've been around. Used to be with the Union of Atomic Workers. Sort of like the
-Brotherhood, but less friendly. They wanted to keep to themselves, and I... well, I
-wanted to see the world and be my own boss, so I left.}
-{1013}{}{Ahh, the DKS is a fine long range weapon. It was originally .308, but we rechambered it
-for the more common .223 round. We tuned the barrel, too. Most importantly, check out
-this trigger. Smooth, huh? The trigger breaks perfectly now. Overall, this is a good
-choice for hunting any type of animal...}
-{1014}{}{What do you need a Gieger counter for!? [Laughs] Though it's been 80 years or so since
-the bombs fell, there's still radiation around, you goof. You can't see it, never could,
-but it's there. Heck I'm willin' to bet you got some counts on you now. Everyone that
-lives in the wastes has a few RAD counts.}
-{1015}{}{Well, some call it the Phantom Death, 'cause that's what it is. You can't see it, you
-can't hear it, you can't even smell it. It basically builds up in your system. You never
-feel it until it's too late. The more trips you make to Hot Spots, the more it builds up
-and it will never leave your system. Ever. The Rads just keep building up. Well...
-unless you can get a hold of some Rad-Away.}
-{1016}{}{It's pretty simple, actually. You use it and it tells you how many Rads you have. As
-long as you keep your Rad count under 100, you should be fine. Go above 100 and you're
-in some trouble. The worst part is you won't even know you've been sucking up Rads until
-a few days later. Get over 1000 and you're cooked - unless you get a hold of a whole lot
-of Rad-Away.}
-{1017}{}{[MANUAL: add NPC dialogue for diagram node 'Jake14']}
-{1018}{}{I don't carry it. Any I find I keep for myself. Right up the street here, there's a guy
-that may be able to help you. His name is Vance. Don't ask too many questions of him.
-Let's just say this is his area of expertise. Just tell him Jacob sent you and he should
-do you up just fine.}
-{1019}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
-conditions.]}
-{1020}{}{[MANUAL: initial branch condition/greeting -> combat]}
-{1021}{}{[MANUAL: initial branch condition/greeting -> Get_Stuff]}
-{1022}{}{[MANUAL: initial branch condition/greeting -> Jake10]}
-{1023}{}{[MANUAL: initial branch condition/greeting -> Jake01]}
-{1024}{}{[MANUAL: initial branch condition/greeting -> Jake09]}
-{1025}{}{[MANUAL: initial branch condition/greeting -> Put_Stuff]}
-{1026}{}{[Done.]}
-{1027}{}{[Done.]}
-{1028}{}{gEt.}
-{1029}{}{Let's see what you've got.}
-{1030}{}{Me go.}
-{1031}{}{I'm leaving.}
-{1032}{}{Your selection is good, but I'm looking for something with a bit more punch. Any idea
-where I could go?}
-{1033}{}{You can go to Hell. I go where I want, when I want!}
-{1034}{}{I would like to make a deal with you.}
-{1035}{}{wahnt.}
-{1036}{}{What are you selling here?}
-{1037}{}{What can you tell me about a water chip?}
-{1038}{}{Tell me about yourself.}
-{1039}{}{Nevermind. Bye.}
-{1040}{}{nO wahnt.}
-{1041}{}{gEt.}
-{1042}{}{Yes.}
-{1043}{}{Me go.}
-{1044}{}{No. Just looking around.}
-{1045}{}{Your selection is good, but I'm looking for something with a bit more punch. Any idea
-where I could go?}
-{1046}{}{[Done.]}
-{1047}{}{Thanks.}
-{1048}{}{Ook.}
-{1049}{}{[Done.]}
-{1050}{}{[Done.]}
-{1051}{}{[MANUAL: add player response/transition -> combat]}
-{1052}{}{Show me what ya' got.}
-{1053}{}{Maybe I'll check with you later. Bye.}
-{1054}{}{Tell me more about the Sniper Rifle.}
-{1055}{}{What would I need a Geiger counter for?}
-{1056}{}{Show me what ya' got.}
-{1057}{}{Then tell me what you DO have.}
-{1058}{}{Tell me about yourself.}
-{1059}{}{Let's see what you have.}
-{1060}{}{Tell me what you've got.}
-{1061}{}{What can you tell me about a water chip?}
-{1062}{}{Good meeting you, friend. I may stop by later. Bye.}
-{1063}{}{Sounds good. Let's see if we can make a deal.}
-{1064}{}{Maybe I'll check with you later. Bye.}
-{1065}{}{What would I need a Geiger counter for?}
-{1066}{}{Show me what you have to sell.}
-{1067}{}{Tell me more about radiation.}
-{1068}{}{How does a Geiger counter work?}
-{1069}{}{Goof!?! Do you always insult your customers? If you think I'm going to buy something
-from you now you're sadly mistaken.}
-{1070}{}{Let's see if we can make a deal.}
-{1071}{}{Wow. You know a lot. It sounds like you've been around.}
-{1072}{}{Thanks for the info. Bye.}
-{1073}{}{How does a Geiger counter work?}
-{1074}{}{Where can I find Rad-Away? I haven't seen it being sold many places.}
-{1075}{}{Let's see if we can make a deal.}
-{1076}{}{Nevermind.}
-{1077}{}{What can you tell me about radiation?}
-{1078}{}{I don't go for this hard sell crap. See you later.}
-{1079}{}{[Done.]}
-{1080}{}{Thanks for the info. Bye.}
-{1081}{}{How does a Geiger counter work?}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Jake01]}
+{2000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{2010}{}{[Done.]}
+{3000}{}{[MANUAL: add NPC dialogue for diagram node 'Get_Stuff']}
+{3010}{}{[Done.]}
+{4000}{}{I don't want any trouble. If you want to do business then let's do it. If not, get out.}
+{4010}{}{gEt.}
+{4020}{}{Let's see what you've got.}
+{4030}{}{Me go.}
+{4040}{}{I'm leaving.}
+{4050}{}{Your selection is good, but I'm looking for something with a bit more punch. Any idea where I could go?}
+{4060}{}{You can go to Hell. I go where I want, when I want!}
+{5000}{}{Here's what I've got.}
+{5010}{}{Thanks.}
+{5020}{}{Ook.}
+{6000}{}{[MANUAL: add NPC dialogue for diagram node 'Jake13']}
+{6010}{}{[Done.]}
+{7000}{}{Well, you might try the Gun Runners over in the Boneyard. They'll probably have something to suit your needs. I've heard the guys at the Brotherhood of Steel pack some pretty powerful hardware too, so you might check them out.}
+{7010}{}{[Done.]}
+{8000}{}{[MANUAL: add NPC dialogue for diagram node 'Jake15']}
+{8010}{}{[MANUAL: add player response/transition -> combat]}
+{9000}{}{Hi! Welcome to Jake's. I've got some great merchandise in stock. Feel free to look around.}
+{9010}{}{I would like to make a deal with you.}
+{9020}{}{wahnt.}
+{9030}{}{What are you selling here?}
+{9040}{}{What can you tell me about a water chip?}
+{9050}{}{Tell me about yourself.}
+{9060}{}{Nevermind. Bye.}
+{9070}{}{nO wahnt.}
+{10000}{}{I deal with high end arms. The best stuff you can find this side of the Brotherhood, and since the Brotherhood doesn't deal with outsiders, I've gotta' say I'm the best. I have a Sniper Rifle, and you would be hard pressed to find Flame Thrower fuel anywhere else in the wastes. On yeah... I've got a Geiger counter, too. Very rare.}
+{10010}{}{Show me what ya' got.}
+{10020}{}{Maybe I'll check with you later. Bye.}
+{10030}{}{Tell me more about the Sniper Rifle.}
+{10040}{}{What would I need a Geiger counter for?}
+{11000}{}{Ahh, the DKS is a fine long range weapon. It was originally .308, but we rechambered it for the more common .223 round. We tuned the barrel, too. Most importantly, check out this trigger. Smooth, huh? The trigger breaks perfectly now. Overall, this is a good choice for hunting any type of animal...}
+{11010}{}{Sounds good. Let's see if we can make a deal.}
+{11020}{}{Maybe I'll check with you later. Bye.}
+{11030}{}{What would I need a Geiger counter for?}
+{12000}{}{What do you need a Gieger counter for!? [Laughs] Though it's been 80 years or so since the bombs fell, there's still radiation around, you goof. You can't see it, never could, but it's there. Heck I'm willin' to bet you got some counts on you now. Everyone that lives in the wastes has a few RAD counts.}
+{12010}{}{Show me what you have to sell.}
+{12020}{}{Tell me more about radiation.}
+{12030}{}{How does a Geiger counter work?}
+{12040}{}{Goof!?! Do you always insult your customers? If you think I'm going to buy something from you now you're sadly mistaken.}
+{13000}{}{Well, some call it the Phantom Death, 'cause that's what it is. You can't see it, you can't hear it, you can't even smell it. It basically builds up in your system. You never feel it until it's too late. The more trips you make to Hot Spots, the more it builds up and it will never leave your system. Ever. The Rads just keep building up. Well... unless you can get a hold of some Rad-Away.}
+{13010}{}{Let's see if we can make a deal.}
+{13020}{}{Wow. You know a lot. It sounds like you've been around.}
+{13030}{}{Thanks for the info. Bye.}
+{13040}{}{How does a Geiger counter work?}
+{13050}{}{Where can I find Rad-Away? I haven't seen it being sold many places.}
+{14000}{}{The mutants wiped 'em out about ten years ago, so I guess I made the right decision. I eventually settled down here. The cops don't like my trade and I've been rousted more than once, but I'm a helluva lot more honest than most of the merchants here. --- Well, I've been around. Used to be with the Union of Atomic Workers. Sort of like the Brotherhood, but less friendly. They wanted to keep to themselves, and I... well, I wanted to see the world and be my own boss, so I left.}
+{14010}{}{Let's see what you have.}
+{14020}{}{Tell me what you've got.}
+{14030}{}{What can you tell me about a water chip?}
+{14040}{}{Good meeting you, friend. I may stop by later. Bye.}
+{15000}{}{Man, you do like the rare stuff! Where were you when I was selling some depleted uranium rounds a few years back? I don't do chips, though. Ain't a market in it. Anything else?}
+{15010}{}{Show me what ya' got.}
+{15020}{}{Then tell me what you DO have.}
+{15030}{}{Tell me about yourself.}
+{16000}{}{It's pretty simple, actually. You use it and it tells you how many Rads you have. As long as you keep your Rad count under 100, you should be fine. Go above 100 and you're in some trouble. The worst part is you won't even know you've been sucking up Rads until a few days later. Get over 1000 and you're cooked - unless you get a hold of a whole lot of Rad-Away.}
+{16010}{}{Let's see if we can make a deal.}
+{16020}{}{Nevermind.}
+{16030}{}{What can you tell me about radiation?}
+{16040}{}{I don't go for this hard sell crap. See you later.}
+{17000}{}{[MANUAL: add NPC dialogue for diagram node 'Jake14']}
+{17010}{}{[Done.]}
+{18000}{}{I don't carry it. Any I find I keep for myself. Right up the street here, there's a guy that may be able to help you. His name is Vance. Don't ask too many questions of him. Let's just say this is his area of expertise. Just tell him Jacob sent you and he should do you up just fine.}
+{18010}{}{Thanks for the info. Bye.}
+{18020}{}{How does a Geiger counter work?}
+{19000}{}{Hey, how's it going my friend? Lookin' to buy somethin'? --- Hey, how's it going my friend? Lookin' to buy somethin'?}
+{19010}{}{gEt.}
+{19020}{}{Yes.}
+{19030}{}{Me go.}
+{19040}{}{No. Just looking around.}
+{19050}{}{Your selection is good, but I'm looking for something with a bit more punch. Any idea where I could go?}
+{20000}{}{[MANUAL: add NPC dialogue for diagram node 'Put_Stuff']}
+{20010}{}{[Done.]}
+
