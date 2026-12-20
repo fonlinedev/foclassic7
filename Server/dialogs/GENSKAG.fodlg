@@ -1,0 +1,22 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 &
+
+[engl]
+{100}{}{Skag}
+{200}{}{You see a Skag.}
+{1000}{}{Predialogue installations}
+{1010}{}{default}
+{2000}{}{This place is neat! It's much better than my old place.@@I like it here!@@There's so much space. If I had any stuff, I would have plenty of room.}
+{100000001}{}{I'm thirsty.@@Is it my bed time yet?@@I'm tired, why are you here?}
+{100000002}{}{I'm sleepy.@@Where's my dog?}
+{100000003}{}{Where's my pillow?}
+

@@ -1,0 +1,15 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 &
+
+[engl]
+{100}{}{Justin}
+{200}{}{Vance's body guard}
+{1000}{}{Predialogue installations}
+

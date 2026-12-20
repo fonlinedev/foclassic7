@@ -584,6 +584,17 @@ uint[][] jacobItems =
 
 };
 
+uint[][] vanceItems = {
+
+    { PID_STIMPAK,              30 },
+    { PID_SUPER_STIMPAK,         10 },
+    { PID_FIRST_AID_BOOK,        10 },
+    { PID_ANTIDOTE,             20 },
+    { PID_MENTATS,              15 },
+    { PID_BUFFOUT,              25},
+    { PID_RAD_X,                5 },
+    { PID_RADAWAY,              12 }
+};
 
 bool IsAllowedTraderItem(const uint[][]& stock, uint pid)
 {
@@ -675,6 +686,11 @@ void InitTrader(Critter& npc, bool firstTime, const uint[][]& stock, int barterS
 void _Killian(Critter& npc, bool firstTime)   // darkwater's in junktown, general, maybe guns, ammo, armour etc.
 {
     InitTrader(npc, firstTime, killianItems, 100);
+}
+
+void _Vance(Critter& npc, bool firstTime)
+{
+    InitTrader(npc, firstTime, vanceItems, 100);
 }
 
 void _Mitch(Critter& npc, bool firstTime)

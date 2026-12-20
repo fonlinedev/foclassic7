@@ -1,0 +1,161 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+4 1010 D _var p name_mem_npc_player = 0 D _script dialog@d_QuestTimeoutReady 0  #
+6 1020 D _var p name_mem_npc_player = 1 D _script dialog@d_QuestTimeoutReady 0  #
+23 1030 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 #
+0 3020 #
+0 3030 #
+0 3040 @
+8 4000 None 0 #
+20 4010 @
+20 5000 None 0 #
+0 5010 @
+9 6000 None 0 #
+0 6010 @
+4 7000 None 0 #
+0 7010 #
+0 7020 #
+18 7030 D _param p ST_INTELLECT } 4 R _script dialog@r_SkillRoll 2 215 12 @
+10 8000 None 0 #
+12 8010 #
+8 8020 @
+12 9000 None 0 #
+13 9010 #
+14 9020 #
+13 9030 R _script dialog@r_SkillRoll 2 215 12 @
+13 10000 None 0 #
+0 10010 #
+0 10020 @
+14 11000 None 0 #
+8 11010 #
+9 11020 @
+21 12000 None 0 #
+11 12010 #
+13 12020 @
+11 13000 None 0 #
+15 13010 @
+15 14000 None 0 #
+65506 14010 #
+0 14020 @
+5 15000 None 0 #
+11 15010 #
+11 15020 #
+12 15030 #
+13 15040 #
+14 15050 @
+6 16000 None 0 #
+15 16010 #
+15 16020 #
+16 16030 #
+17 16040 #
+18 16050 #
+19 16060 @
+16 17000 None 0 #
+0 17010 #
+0 17020 @
+17 18000 None 0 #
+0 18010 #
+0 18020 #
+22 18030 @
+19 19000 None 0 #
+0 19010 @
+22 20000 None 0 #
+15 20010 #
+19 20020 @
+18 21000 None 0 #
+15 21010 R _var p name_mem_npc_player = 1 #
+16 21020 #
+0 21030 @
+7 22000 None 0 #
+0 22010 @
+23 23000 None 0 &
+
+[engl]
+{100}{}{Vance}
+{200}{}{You see Vance.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Vance12]}
+{1020}{}{[MANUAL: initial branch condition/greeting -> Vance06]}
+{1030}{}{time out}
+{2000}{}{[MANUAL: add NPC dialogue for diagram node 'Get_Stuff']}
+{2010}{}{[Done.]}
+{3000}{}{I don't want any trouble, so I think it would be best if you leave before I do something you'll regret.}
+{3010}{}{noooooooo!}
+{3020}{}{I don't care what you think.}
+{3030}{}{OhhKaay. I go.}
+{3040}{}{Nevermind. Bye.}
+{4000}{}{[MANUAL: add NPC dialogue for diagram node 'Vance13']}
+{4010}{}{[MANUAL: add player response/transition -> combat]}
+{5000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{5010}{}{[Done.]}
+{6000}{}{[MANUAL: add NPC dialogue for diagram node 'Vance14']}
+{6010}{}{[Done.]}
+{7000}{}{You're not welcome here. Now get outta' here!}
+{7010}{}{I'm going to send you to Hell where your kind belongs.}
+{7020}{}{Sorry. Excuse me.}
+{7030}{}{Hey, calm down. We just had a misunderstanding. Let's talk.}
+{8000}{}{[MANUAL: add NPC dialogue for diagram node 'Vance11a']}
+{8010}{}{[MANUAL: add player response/transition -> Vance02]}
+{8020}{}{[MANUAL: add player response/transition -> Vance13]}
+{9000}{}{The name's Vance, and that's all you need to know. Can I get you anything?}
+{9010}{}{How should I know, if you don't tell me what you're selling?}
+{9020}{}{Nevermind. Bye.}
+{9030}{}{Good to meet you Vance. What do you have to sell?}
+{10000}{}{If you don't already know, you shouldn't be here. Now leave.}
+{10010}{}{I GO WHEREVER I DAMN WELL PLEASE! GO TO HELL!}
+{10020}{}{OK. I'll leave.}
+{11000}{}{Nevermind is right! Now get out of here!}
+{11010}{}{Make me... if you can, freak!}
+{11020}{}{OK OK... I'm leavin'.}
+{12000}{}{[MANUAL: add NPC dialogue for diagram node 'Vance02a']}
+{12010}{}{[MANUAL: add player response/transition -> Vance05]}
+{12020}{}{[MANUAL: add player response/transition -> Vance03]}
+{13000}{}{[MANUAL: add NPC dialogue for diagram node 'Vance05']}
+{13010}{}{[MANUAL: add player response/transition -> Barter]}
+{14000}{}{Don't use it all in one place.@@You seem OK. Here's what I've got.}
+{14010}{}{Thanks.}
+{14020}{}{I changed my mind.}
+{15000}{}{What can I do for you?}
+{15010}{}{I buY stufF.}
+{15020}{}{I've heard you've got what I need. Can I score some?}
+{15030}{}{Who are you?}
+{15040}{}{What goes on in this building?}
+{15050}{}{Nevermind. Bye.}
+{16000}{}{What can I do for you?}
+{16010}{}{want morE.}
+{16020}{}{I would like to buy some more stuff.}
+{16030}{}{I don't like your kind.}
+{16040}{}{Who are your friends over there?}
+{16050}{}{Who are your firends in the back room?}
+{16060}{}{Just hangin' out.}
+{17000}{}{Sorry to hear that. Now leave.}
+{17010}{}{NO!}
+{17020}{}{I'm leaving.}
+{18000}{}{That's Justin and Chad. They're here to make sure nobody causes any trouble.}
+{18010}{}{They look like a couple of pansies.}
+{18020}{}{I'm just going to hang out for a while, if it's all right with you guys.}
+{18030}{}{Nice to meet you guys.}
+{19000}{}{[MANUAL: add NPC dialogue for diagram node 'Vance15']}
+{19010}{}{[Done.]}
+{20000}{}{Let's get down to business.}
+{20010}{}{OK, whadda' you got?}
+{20020}{}{I think I'll just hang out for a while.}
+{21000}{}{Just some friends of mine. That's all you need to know. Don't ask too many questions.}
+{21010}{}{Very well. What do you have to sell?}
+{21020}{}{I know what you're doing here and I don't like it.}
+{21030}{}{I'm just going to hang out for a while, if it's all right with you guys.}
+{22000}{}{[MANUAL: add NPC dialogue for diagram node 'Put_Stuff']}
+{22010}{}{[Done.]}
+{23000}{}{I dont have time to deal with you now, come back later. . .}
+

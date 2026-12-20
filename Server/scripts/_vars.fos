@@ -232,6 +232,7 @@
 #define LVAR_q_hub_gunrunners_caravan_job       (6826)
 #define LVAR_q_hub_irwin                        (6827)
 #define LVAR_q_hub_irwin_loc_id                 (6828)
+#define LVAR_q_hub_vance                        (6829)
 
 //	JUNKTOWN									#7200
 #define LVAR_q_jt_generators_flags              (7201)
@@ -1676,6 +1677,10 @@
    Id of the farmhouse location for the First Tent quest.
 **********
 
+   $	6829	1	q_hub_vance	0	0	1	0
+**********
+   Vance recomendation.
+**********
 
 //
 //	JUNKTOWN									#7200

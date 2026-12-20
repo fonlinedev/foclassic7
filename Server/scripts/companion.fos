@@ -16,6 +16,8 @@
 #include "serializator.fos"
 #include "utils_h.fos"
 #include "logging_h.fos"
+#include "groups_h.fos"
+#include "dialog_reputations.fos"
 
 /**
  * \~english @defgroup FollowerGroup Follower
@@ -120,25 +122,26 @@ void CreateCompanion()
     cr.SkillBase[SK_UNARMED] = 0;
     cr.SkillBase[SK_THROWING] = 0;
     cr.SkillBase[SK_FIRST_AID] = 0;
-    
+    // first the special companions
     if (pid == BOS1_PID || pid == GUN1_PID)
         cr.SkillBase[SK_ENERGY_WEAPONS] = Random(150, 250);
     else if (pid == BOS2_PID || pid == GUN2_PID) {
         cr.SkillBase[SK_BIG_GUNS] = Random(150, 250);
     } else {
+        // all generic companions
         switch(type)
         {
         case COMPANION_TYPE_MELEE:
-            cr.SkillBase[SK_UNARMED] = Random(150, 250);
+            cr.SkillBase[SK_UNARMED] = Random(150, 250);            
             break;
         case COMPANION_TYPE_SG:
             cr.SkillBase[SK_SMALL_GUNS] = Random(150, 250);
             break;
         case COMPANION_TYPE_BG:
-            cr.SkillBase[SK_BIG_GUNS] = Random(150, 250);
+            cr.SkillBase[SK_UNARMED] = Random(150, 250);
             break;
         case COMPANION_TYPE_ENERGY:
-            cr.SkillBase[SK_ENERGY_WEAPONS] = Random(150, 250);
+            cr.SkillBase[SK_SMALL_GUNS] = Random(150, 250);
             break;    
         default:
             cr.SkillBase[SK_UNARMED] = Random(150, 250);
@@ -497,6 +500,8 @@ void r_BefriendCompanion(Critter& player, Critter@ npc)
             true
         );
     } else if (npcId == BOS1_PID || npcId == BOS2_PID) {
+        // reduce reputation
+        r_SubReputation(player, npc, FACTION_BOS, 250, 0);
         MakeFollower(
             npc,
             FOLLOWER_TYPE_COMPANION,
@@ -506,6 +511,8 @@ void r_BefriendCompanion(Critter& player, Critter@ npc)
             true
         );
     } else if (npcId == GUN1_PID || npcId == GUN2_PID) {
+        // reduce reputation
+        r_SubReputation(player, npc, FACTION_GUNRUNNERS, 250, 0);
         MakeFollower(
             npc,
             FOLLOWER_TYPE_COMPANION,
@@ -519,12 +526,12 @@ void r_BefriendCompanion(Critter& player, Critter@ npc)
         for(uint i = 0; i <= ST_LUCK; i++)
             npc.StatBase[i] = Random(6, 10);
         npc.StatBase[ST_LEVEL] = player.StatBase[ST_LEVEL];
-        npc.SkillBase[SK_SMALL_GUNS] = Random(90, 150);
-        npc.SkillBase[SK_BIG_GUNS] = Random(50, 90);
-        npc.SkillBase[SK_ENERGY_WEAPONS] = Random(60, 80);
-        npc.SkillBase[SK_UNARMED] = Random(80, 120);
-        npc.StatBase[ST_AI_ID] = AIPACKET_FO1_GENERIC_FOLLOWER;
-        npc.StatBase[ST_BAG_ID] = random_from_array(companion_bags_sg);
+        //npc.SkillBase[SK_SMALL_GUNS] = Random(90, 150);
+        //DISABLED npc.SkillBase[SK_BIG_GUNS] = Random(50, 90);
+        //DISABLED npc.SkillBase[SK_ENERGY_WEAPONS] = Random(60, 80);
+        //npc.SkillBase[SK_UNARMED] = Random(80, 120);
+        //npc.StatBase[ST_AI_ID] = AIPACKET_FO1_GENERIC_FOLLOWER;
+        //npc.StatBase[ST_BAG_ID] = random_from_array(companion_bags_sg);
         r_BefriendGenericCompanion(player, npc);
     }
 

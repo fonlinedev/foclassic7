@@ -28,6 +28,12 @@ import void FollowerBaseInit(Critter& follower, bool firstTime) from "follower";
  */
 /*@{*/
 
+#define BOS1_PID            (122)
+#define BOS2_PID            (486)
+#define GUN1_PID            (134)
+#define GUN2_PID            (370)
+
+
 bool IsMerc(Critter& follower)
 {
     uint type = GetFollowerType(follower);
@@ -520,6 +526,12 @@ bool MakeFollower(Critter& critter, uint type, string& script, uint dialogid, Cr
     bool assigned = AddToFollowerlist(owner, critter);
     if(!assigned)
         Log("Failed to assign NPC's id to master(" + owner.Id + ") followerlist");
+    // SPECIAL COMPAnions DISABLED LOOT OR DROP
+    uint npcId = critter.GetProtoId();
+    if (npcId == BOS1_PID || npcId == BOS2_PID || npcId == GUN1_PID || npcId == GUN2_PID) {
+        _CritSetMode(critter, MODE_NO_LOOT);
+        _CritSetMode(critter, MODE_UNLIMITED_AMMO);
+    }
 
     critter.RefreshVisible();
 

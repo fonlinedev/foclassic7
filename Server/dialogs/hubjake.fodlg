@@ -55,7 +55,7 @@ lang=engl
 14 13020 #
 0 13030 #
 18 13040 #
-20 13050 @
+20 13050 D _var p q_hub_vance = 0 @
 14 14000 None 0 #
 65506 14010 #
 12 14020 #
@@ -73,8 +73,8 @@ lang=engl
 19 17000 None 0 #
 0 17010 @
 20 18000 None 0 #
-0 18010 #
-18 18020 @
+0 18010 R _var p q_hub_vance = 1 #
+18 18020 R _var p q_hub_vance = 1 @
 6 19000 None 0 #
 8 19010 #
 8 19020 #
@@ -85,7 +85,7 @@ lang=engl
 0 20010 &
 
 [engl]
-{100}{}{Hubjake}
+{100}{}{Jacob}
 {200}{}{You see Jacob, the arms dealer.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
 {1010}{}{[MANUAL: initial branch condition/greeting -> Jake01]}

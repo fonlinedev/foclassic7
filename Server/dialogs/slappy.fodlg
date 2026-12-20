@@ -1,0 +1,83 @@
+[comment]
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1012 None 1 #
+2 1013 #
+3 1014 @
+2 1000 None 0 #
+0 1015 @
+3 1001 None 0 #
+4 1016 #
+5 1017 #
+6 1018 #
+7 1019 #
+8 1020 @
+4 1002 None 0 #
+7 1021 #
+9 1022 #
+10 1023 @
+7 1005 None 0 #
+0 1027 @
+9 1007 None 0 #
+0 1029 #
+12 1030 @
+12 1010 None 0 #
+0 1033 #
+13 1034 @
+13 1011 None 0 #
+0 1035 @
+10 1008 None 0 #
+0 1031 @
+5 1003 None 0 #
+0 1024 @
+6 1004 None 0 #
+0 1025 #
+11 1026 @
+11 1009 None 0 #
+0 1032 @
+8 1006 None 0 #
+0 1028 @
+
+[engl]
+{100}{}{Slappy}
+{200}{}{You see Slappy.}
+{1000}{}{Why is the wind? Why why why why why.}
+{1001}{}{Oooh, pretty, pretty stuff. Why is the moon?}
+{1002}{}{Deathclaw, Deathclaw, Dah Dah Deathclaw.}
+{1003}{}{Beth, Beth, shoo sha Beth. Like Harold, you talk Harold. Harold tell you story. Slappy help then.}
+{1004}{}{Do, I, do, then you do, then we all do.}
+{1005}{}{Problems are like Soup Bowls, wide and shallow.}
+{1006}{}{All bright, it's all bright, the bright comes down, and then we are doomed.}
+{1007}{}{Deathclaw scary, really scary. Looks neat though. Wanna' see it?}
+{1008}{}{Pound and Pound, and Pound and Pound.}
+{1009}{}{I do this, then I do that. You see Harold? Harold's fun, his hair falls out, falls in the wind. There it goes... wind, wind.}
+{1010}{}{Yeah, Deathclaw, Deathclaw, going to see the Deathclaw.}
+{1011}{}{Let's play Global Thermo-Nuclear War. --- Where's my blankie!?!}
+{1012}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1013}{}{[MANUAL: initial branch condition/greeting -> Slappy10]}
+{1014}{}{[MANUAL: initial branch condition/greeting -> Slappy01]}
+{1015}{}{[Done.]}
+{1016}{}{Uh, I talked with Harold. The Deathclaw sounds pretty nasty. What can you tell me about it?}
+{1017}{}{Beth told me to talk to you about the Deathclaw.}
+{1018}{}{What do you do around here?}
+{1019}{}{What's your problem?}
+{1020}{}{Moon Big, me like Moon!}
+{1021}{}{What's your problem?}
+{1022}{}{Come on, what do you know about the Deathclaw?}
+{1023}{}{Don't make me pound it out of you!}
+{1024}{}{OK, I'll go talk to Harold first.}
+{1025}{}{You're a loony.}
+{1026}{}{No really, what do you do.}
+{1027}{}{That's more like your mind.}
+{1028}{}{Ahh.}
+{1029}{}{Hell no!}
+{1030}{}{You can take me to the Deathclaw?}
+{1031}{}{[Done.]}
+{1032}{}{Whatever.}
+{1033}{}{Ah, nevermind. You take care, now.}
+{1034}{}{Just shut up and take me there.}
+{1035}{}{[Done.]}
