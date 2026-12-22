@@ -379,7 +379,7 @@ void r_BefriendGenericCompanion(Critter& player, Critter@ npc)
     Log("companion id "+npc.Id);
     #endif
     uint index = FindInArray(Companions, npc.Id);    
-    MakeFollower(npc, FOLLOWER_TYPE_COMPANION, "follower@FollowerBaseInit", COMPANION_DIALOG_ID, player, true);
+    MakeFollower(npc, FOLLOWER_TYPE_COMPANION, "follower@FollowerBaseInit", COMPANION_DIALOG_ID, player, false);
     npc.SetEvent(CRITTER_EVENT_FINISH, "_FinishCompanionOff");
 }
 
@@ -411,7 +411,7 @@ void r_BefriendCompanion(Critter& player, Critter@ npc)
         "follower@FollowerBaseInit",
         IAN_DIALOGID,
         player,
-        true
+        false
     );
     // TANDI 68
     } else if (npcId == TANDI_PID) {
