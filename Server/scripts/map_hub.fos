@@ -25,6 +25,7 @@ import bool LockerClose(Item& item) from "lockers";
 
 
 #define DIALOG_FGTGARD             (2264)
+#define DIALOG_HUBCAPTR            (2284)
 
 void map_init(Map& map, bool firstTime)
 {
@@ -60,8 +61,10 @@ void t_NearBeth(Critter& player, Scenery& trigger, bool entered, uint8 dir)
     }
     if (IsBetweenTime(7,0,19,0))
         return;
+    player.Wait(1000);
    	RunDialog(player, DIALOG_FGTGARD, trigger.HexX, trigger.HexY, true);
 }
+
 // door to undeground
 void door_init(Item& item, bool firstTime)
 {
@@ -74,4 +77,22 @@ bool _deckerDoorSkill(Item& item, Critter& cr, int skill)
     cr.SendMessage(MSG_DECKER_DOOR_UNLOCK, 0, MESSAGE_TO_ALL_ON_MAP);
     LockerClose(item);
     return true;
+}
+
+// OLD TOWN missing initiate room
+void t_MissBro(Critter& player, Scenery& trigger, bool entered, uint8 dir)
+{
+    if(!player.IsPlayer())
+    {    
+        return;
+    }
+    
+    if(!entered)
+    {        
+        return;
+    }
+    if (dir == 0 || dir == 1 || dir == 2)
+        return;
+    player.Wait(1000);
+    RunDialog(player, DIALOG_HUBCAPTR, trigger.HexX, trigger.HexY, true);
 }

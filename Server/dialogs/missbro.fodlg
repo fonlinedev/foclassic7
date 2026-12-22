@@ -1,0 +1,101 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
+4 1020 D _var p name_mem_npc_player = 1 @
+2 2000 None 0 #
+7 2010 D _param p REPUTATION_BOS < 0 #
+4 2020 #
+4 2030 #
+5 2040 #
+6 2050 D _param p REPUTATION_BOS > 0 #
+0 2060 @
+3 3000 None 0 #
+7 3010 @
+7 4000 None 0 #
+4 4010 #
+5 4020 @
+4 5000 None 0 #
+0 5010 @
+5 6000 None 0 #
+0 6010 @
+6 7000 None 0 #
+8 7010 #
+9 7020 #
+10 7030 @
+8 8000 None 0 #
+11 8010 #
+12 8020 #
+13 8030 #
+14 8040 @
+11 9000 None 0 #
+0 9010 @
+12 10000 None 0 #
+0 10010 @
+13 11000 None 0 #
+0 11010 @
+14 12000 None 0 #
+0 12010 @
+9 13000 None 0 #
+4 13010 #
+5 13020 #
+8 13030 @
+10 14000 None 0 #
+4 14010 #
+5 14020 #
+8 14030 &
+
+[engl]
+{100}{}{Jonathan}
+{200}{}{You see a battered man.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{close raid, finish quest}
+{1020}{}{Already done}
+{2000}{}{Thank you stranger! I don't know how many weeks, perhaps months, those thugs have had me here. I'm very grateful for your help, and I'm sure the Brotherhood of Steel is also.}
+{2010}{}{Brotherhood of Steel?}
+{2020}{}{Well, I'm glad that I could help.}
+{2030}{}{You're welcome. Bye.}
+{2040}{}{Are you going to be okay?}
+{2050}{}{I'm from the Brotherhood. I've been looking for you.}
+{2060}{}{Uh.}
+{3000}{}{You haven't heard of us? I'm really surprised. You must not leave the Hub very often. You should get out more. We're northwest of here, on the west side of the mountain range.}
+{3010}{}{[MANUAL: add player response/transition -> Brother08]}
+{4000}{}{You haven't heard of us? I'm really surprised. You must not leave the Hub very often. You should get out more. We're northwest of here, on the west side of the mountain range.}
+{4010}{}{Well, I'm glad I could help.}
+{4020}{}{Are you going to be okay?}
+{5000}{}{Thanks again! If you stop by the Brotherhood, I'd appreciate it if you could let Talus know I'm okay. I'm sure he's worried. Bye, and take care.}
+{5010}{}{[Done.]}
+{6000}{}{Oh, I'll be fine now, thanks. I have some friends here that I can stay with while I regain my strength. I'll try to send word to the Brotherhood to let them know that I am safe now, thanks to you. Bye}
+{6010}{}{[Done.]}
+{7000}{}{I really appreciate you helping me, but why are you trying to lie to me? Do you not think I know every member of our order?}
+{7010}{}{Talus sent me.}
+{7020}{}{Well, you don't know me, because I just joined.}
+{7030}{}{You obviously don't know what you're talking about.}
+{8000}{}{How… Oh, I'm sorry. You must have passed that "test" the Elders made up. I completely forgot about that. Well, my thanks goes even deeper. I'm glad you never gave up. My life could have been in jeopardy at any moment. It must have taken you a while to hunt me down. This city is huge. The obstacles you must have overcome.}
+{8010}{}{Well, you know… I'm just that good.}
+{8020}{}{Actually, it was quite easy. Talus knew where you went.}
+{8030}{}{Just lucky I guess.}
+{8040}{}{Well, you're welcome. I'm just glad I found you.}
+{9000}{}{I guess so. that was some fine handy work you did.}
+{9010}{}{[Done.]}
+{10000}{}{Oh… Well, I'm still very grateful.}
+{10010}{}{[Done.]}
+{11000}{}{Well, I'm glad your luck held out. I've heard some bad things about Old Town. The skags are creepy, I think it's something else.}
+{11010}{}{[Done.]}
+{12000}{}{Well, thanks again. I am going to stay with some friend of mine until I regain my strength. By the way, I'd watch it around here. I heard my hosts talking about some Thieves' Circle. I guess we're close to their territory or something. I think that might be why they were talking about moving to a different location. Bye.}
+{12010}{}{[Done.]}
+{13000}{}{Whatever you say. I'm just grateful to be free again. I don't take well to torture.}
+{13010}{}{Well, I'm glad i could help.}
+{13020}{}{Are you going to be okay?}
+{13030}{}{No, really, Talus sent me.}
+{14000}{}{Maybe not. I've been having trouble remembering things. I think it was something they fed me.}
+{14010}{}{Well, I'm glad I could help.}
+{14020}{}{Are you going to be okay?}
+{14030}{}{No, really, Talus sent me.}
+

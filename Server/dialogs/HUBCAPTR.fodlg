@@ -1,0 +1,45 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _var p q_hub_missbro < 2 #
+6 1020 @
+2 2000 None 0 #
+3 2010 #
+0 2020 R _script dialog@r_TeleportToMap 2 222 2 @
+3 3000 None 0 #
+4 3010 #
+0 3020 R _script dialog@r_TeleportToMap 2 222 2 @
+4 4000 None 0 #
+5 4010 R _script map_hub_oldtown_raid@r_StartMissBroRaid 0  #
+0 4020 R _script dialog@r_TeleportToMap 2 222 2 @
+5 5000 None 0 #
+0 5010 R _script map_hub_oldtown_raid@r_TeleportRaid 0  @
+6 6000 None 0 #
+0 6010 &
+
+[engl]
+{100}{}{Hub Thug}
+{200}{}{You see a seedy looking person.}
+{1000}{}{Predialogue installations}
+{1010}{}{Begin}
+{1020}{}{already finished}
+{2000}{}{What do you want?}
+{2010}{}{What are you doing?}
+{2020}{}{I'm leaving. . .}
+{3000}{}{Get out of here!}
+{3010}{}{Who's behind that door?}
+{3020}{}{I'm leaving. . .}
+{4000}{}{You want a bullet through that thick skull of yours?}
+{4010}{}{[Begin instance] Lets do it!}
+{4020}{}{I'm leaving. . .}
+{5000}{}{Have you ever danced with the devil in the pale moonlight?}
+{5010}{}{[You will be transported into the instance, get ready] I told you, I'm ready!}
+{6000}{}{[You already done this event, now report at Brotherhood of Steel for your reward]}
+{6010}{}{[Done.]}
+

@@ -554,6 +554,23 @@ The mutants are using some heavy weaponry- our group should prepare for that.}
 {6827101}{}{Help Irwin}
 {6827102}{}{QUEST:Help Irwin}
 
+#=======================================
+# 6830 / LVAR_q_hub_missbro
+# Missing Initiate Quest
+#=======================================
+{6830001}{}{Talus at Lost Hills reports that a Brotherhood initiate named Jonathan has been captured by Decker in the Hub. He is being held in a guarded building in Old Town, directly to the right of the entry point.
+
+:: New Quest Available ::}
+{6830002}{}{You defeated the thugs holding Initiate Jonathan captive in Old Town. Find him behind the locked door in the rear of the building, speak with him, and return to Talus at Lost Hills for your reward.}
+{6830003}{}{HARD_COMPLETED: You rescued Initiate Jonathan from Decker's guards in Old Town and reported back to Talus at Lost Hills.
+
+:: Quest Completed ::}
+{6830004}{}{HARD_FAILED: You failed to rescue the missing initiated. 
+
+:: Quest Failed ::}
+{6830101}{}{Rescue Initiate from the Hub}
+{6830102}{}{QUEST:Rescue Initiate from the Hub}
+
 #########################
 #		JUNKTOWN		#
 #########################

@@ -233,6 +233,9 @@
 #define LVAR_q_hub_irwin                        (6827)
 #define LVAR_q_hub_irwin_loc_id                 (6828)
 #define LVAR_q_hub_vance                        (6829)
+#define LVAR_q_hub_missbro                      (6830)
+#define LVAR_q_hub_missbro_loc_id               (6831)
+
 
 //	JUNKTOWN									#7200
 #define LVAR_q_jt_generators_flags              (7201)
@@ -1669,17 +1672,32 @@
    1: Farm location spawned (quest started)   
    2: Raiders in farmhouse killed
    3: Quest finished
-   4: Quest failed (family tent garbaged)
+   4: Quest failed
 **********
 
    $	6828	1	q_hub_irwin_loc_id	0	0	0	5
 **********
-   Id of the farmhouse location for the First Tent quest.
+   Id of the farmhouse location for the Irwin quest.
 **********
 
    $	6829	1	q_hub_vance	0	0	1	0
 **********
    Vance recomendation.
+**********
+
+   $	6830	1	q_hub_missbro	0	0	0	5
+**********
+   State of the Irwin Farm quest.
+   0: Quest not started
+   1: Raid spawned
+   2: Thugs killed
+   3: Quest finished
+   4: Quest failed
+**********
+
+   $	6831	1	q_hub_missbro_loc_id	0	0	0	5
+**********
+   Id of the hub oldtown missbro quest
 **********
 
 //

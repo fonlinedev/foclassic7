@@ -1,0 +1,175 @@
+//
+// FOnline: 2238
+// Rotators
+//
+// map_oldtown_raid.fos
+//
+
+#include "_colors.fos"
+#include "_macros.fos"
+#include "_npc_pids.fos"
+#include "mapdata_h.fos"
+#include "utils_h.fos"
+#include "lockers_utils.fos"
+#include "ITEMPID.H"
+
+import void critter_init_aggr(Critter& mob, bool firstTime) from "mob";
+import void NpcSetLevel(Critter& npc, int level) from "parameters";
+
+#define Q_MISSBRO_NOT_STARTED    (0)
+#define Q_MISSBRO_STARTED        (1)
+#define Q_MISSBRO_RAIDERS_KILLED (2)
+#define Q_MISSBRO_FINISHED       (3)
+#define Q_MISSBRO_FAILED         (4)
+
+void r_StartMissBroRaid(Critter& player, Critter@ npc)
+{
+    StartMissBroRaid(player);
+}
+
+void StartMissBroRaid(Critter& player)
+{
+    GameVar@ qMissBro = GetLocalVar(LVAR_q_hub_missbro, player.Id);
+    if(qMissBro > Q_MISSBRO_NOT_STARTED)
+    {
+        return;
+    }
+ 
+    uint16 worldX = 1575;
+    uint16 worldY = 2025;
+   
+    array<Critter@> critters = { player };
+    uint            locId = CreateLocation(LOCATION_HubOldTownRaid, worldX, worldY, critters);
+    SetRootMapData(GetLocation(locId), MAP_DATA_OWNER, player.Id);
+    
+    SetTurnBasedAvailability(GetLocation(locId));
+    
+    GameVar@ qMissBroLoc1Id = GetLocalVar(LVAR_q_hub_missbro_loc_id, player.Id);
+    qMissBroLoc1Id = locId;
+
+    qMissBro = Q_MISSBRO_STARTED;
+
+    SetQuestGarbager(0, player.Id, locId, LVAR_q_hub_missbro, Q_MISSBRO_FAILED);
+}
+
+void r_TeleportRaid(Critter& player, Critter@ npc)
+{
+    GameVar@ var = GetLocalVar(LVAR_q_hub_missbro_loc_id, player.Id);
+    if(!valid(var)) {
+        Log("error finding the location id variable!");
+        return;
+    }
+
+    Location@ loc = (var.GetValue() != 0) ? GetLocation(var.GetValue()) : null;
+    if(!valid(loc)) {
+        var = 0;
+
+        GameVar@ qMissBro = GetLocalVar(LVAR_q_hub_missbro, player.Id);
+        if(valid(qMissBro) && (qMissBro == Q_MISSBRO_FINISHED || qMissBro == Q_MISSBRO_FAILED)) {
+            Log("Raid location expired after quest end for critter " + player.Id);
+            return;
+        }
+
+        uint16 worldX = 1575;
+        uint16 worldY = 2025;
+        array<Critter@> critters = { player };
+        uint locId = CreateLocation(LOCATION_HubOldTownRaid, worldX, worldY, critters);
+        if(locId == 0) {
+            Log("Raid error, failed to recreate location.");
+            return;
+        }
+
+        @loc = GetLocation(locId);
+        SetRootMapData(loc, MAP_DATA_OWNER, player.Id);
+        SetTurnBasedAvailability(loc);
+        var = locId;
+        SetQuestGarbager(0, player.Id, locId, LVAR_q_hub_missbro, Q_MISSBRO_FAILED);
+    }
+
+    Map@ map = loc.GetMapByIndex(0);
+    if(valid(map)) {
+        player.TransitToMap(map.Id, 0);
+    } else {
+        Log("Map index 0 not found!");
+    }
+}
+
+void map_init(Map& map, bool firstTime)
+{    
+    _MapSetMode(map, MAP_MODE_NO_PVP);    
+}
+
+void r_DeleteLocation(Critter& critter, Critter@ npc)
+{
+    GameVar@ var = GetLocalVar(LVAR_q_hub_missbro_loc_id, critter.Id);
+    if(!valid(var)) {
+        Log("WARN: LVAR_q_hub_missbro_loc_id not found!!!");
+        return;
+    }
+    uint locId = var.GetValue();
+    if(locId != 0)
+        DeleteLocation(locId);
+    var = 0;
+}
+
+
+Critter@ GetOwner(Map& map)
+{
+    Location@ loc = map.GetLocation();
+    if(!valid(loc))
+        return null;
+    Map@ root = loc.GetMapByIndex(0);
+    if(!valid(root))
+        return null;
+    return GetCritter(root.GetData(MAP_DATA_OWNER));
+}
+
+uint GetOwnerId(Map& map)
+{
+    Location@ loc = map.GetLocation();
+    if(!valid(loc))
+        return 0;
+    Map@ root = loc.GetMapByIndex(0);
+    if(!valid(root))
+        return 0;
+    return root.GetData(MAP_DATA_OWNER);
+}
+
+void _Thug(Critter& cr, bool firstTime)
+{
+    critter_init_aggr(cr, firstTime);
+    cr.SetEvent(CRITTER_EVENT_DEAD, "_ThugDead");
+    if(firstTime)
+    {
+        NpcSetLevel(cr, 5);
+
+        Map@ map = cr.GetMap();
+        if(valid(map))
+            map.SetData(MAP_DATA_THUGS, map.GetData(MAP_DATA_THUGS) + 1);
+    }
+}
+
+void _ThugDead(Critter& cr, Critter@ killer)
+{
+    Map@ map = cr.GetMap();
+    if(!valid(map))
+        return;
+
+    int count = map.GetData(MAP_DATA_THUGS);
+    count--;
+    map.SetData(MAP_DATA_THUGS, count);
+
+    if(count == 0)
+    {
+        uint ownerId = GetOwnerId(map);
+        if(ownerId == 0)
+        {
+            Log("WARN: quest_missbro owner id is 0 on map " + map.Id);
+            return;
+        }
+
+        GameVar@ var = GetLocalVar(LVAR_q_hub_missbro, ownerId);
+        if(valid(var))
+            var = Q_MISSBRO_RAIDERS_KILLED;
+    }
+}

@@ -173,6 +173,11 @@
 {325}{}{01hub}
 {326}{}{}
 
+# Map 32, base 330
+{330}{}{Old town Raid}
+{335}{}{01hub}
+{336}{}{}
+
 # Map 33, base 340
 {340}{}{Q Cathedral Basement 2}
 {345}{}{08vats}
@@ -1695,7 +1700,7 @@
 # Irwin's Farm, pid 14, base 114000
 {114000}{}{Irwin's Farm}
 {114005}{}{Irwin's farm is a small farm outside the Hub owned by Irwin, which was forcefully overtaken by raiders.}
-{114010}{}{24}
+{114010}{}{6}
 
 # Navarro, pid 15, base 115000
 {115000}{}{Navarro}
@@ -1754,6 +1759,11 @@
 {119101}{}{Exterior}
 {119102}{}{352}
 {119103}{}{155}
+
+# Hub Old Town Raid, pid 20, base 120000
+{120000}{}{Hub Old Town Raid}
+{120005}{}{}
+{120010}{}{6}
 
 # Ghost Farm, pid 22, base 122000
 {122000}{}{Ghost Farm}

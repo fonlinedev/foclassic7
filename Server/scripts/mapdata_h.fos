@@ -98,6 +98,10 @@
 #define MAP_DATA_FARM_OWNER                     (20)
 #define MAP_DATA_RAIDERS                        (21)
 
+//MISSBRO raid
+#define MAP_DATA_MISSBRO_OWNER                     (20)
+#define MAP_DATA_THUGS                             (21)
+
 // railgang quest
 #define MAP_DATA_RAILGANG_OWNER                 (20)
 #define MAP_DATA_RAILGANG_THUGS                 (21)
