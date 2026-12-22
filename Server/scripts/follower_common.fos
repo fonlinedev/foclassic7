@@ -501,8 +501,8 @@ bool MakeFollower(Critter& critter, uint type, string& script, uint dialogid, Cr
     critter.FollowerVarBase[FV_MASTER] = owner.Id;
     critter.FollowerVarBase[FV_TYPE] = type;
     critter.StatBase[ST_REPLICATION_TIME] = REPLICATION_DELETE; // yes
-    //if(FreeBarter)
-    critter.StatBase[ST_FREE_BARTER_PLAYER] = owner.Id;
+    if(FreeBarter)
+        critter.StatBase[ST_FREE_BARTER_PLAYER] = owner.Id;
 
     if(type == FOLLOWER_TYPE_COMPANION)
     {

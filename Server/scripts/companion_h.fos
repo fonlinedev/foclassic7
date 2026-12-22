@@ -42,10 +42,10 @@
 uint[] companion_map_pids = { MAP_ShadySandsEast, MAP_JunktownSouth, MAP_HubMarket }; // Add any new maps here, they should contain at least one entire of each type, see _entires.fos
 //122 BOS, 134 GUN, 486 BOS, 370 GUN
 uint[] companion_pids = { 23, 24, 36, 37, 40, 41, 122, 134, 486, 370 };                                      // Critter pids used when spawning new companions
-uint[] companion_bags_melee = { 153 };                                        // Bags for melee type
-uint[] companion_bags_sg = { 166, 167 };             				 // Bags for small guns type
-uint[] companion_bags_bg = { 165 };                                                        // Bags for big guns type
-uint[] companion_bags_energy = { 173 };                                                    // Bags for energy weapon type
+uint[] companion_bags_melee = { 153, 182, 183 };                                        // Bags for melee type
+uint[] companion_bags_sg = { 166, 167, 168, 157 };             				 // Bags for small guns type
+uint[] companion_bags_bg = { 165, 185, 186 };                                                        // Bags for big guns type
+uint[] companion_bags_energy = { 174, 179, 184 };                                                    // Bags for energy weapon type
 
-//uint[] companion_bags_throw = { 210 };                                                   // Bags for throw type
-uint[] companion_bags_throw = { 1 };                                                   // Bags for throw type
+uint[] companion_bags_throw = { 181, 210 };                                                   // Bags for throw type
+

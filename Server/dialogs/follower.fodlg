@@ -16,15 +16,12 @@ lang=engl
 7 2040 R _script npc_common@r_MoveRandom 1 0 #
 3 2050 #
 4 2060 #
-18 2070 #
-2 2080 R _script follower@r_TellWeaponSkill 0  #
-7 2090 R _script follower@r_ArmBestWeapon 0  #
-7 2100 R _script follower@r_PutDownWeapon 0  #
-65506 2110 #
-23 2120 #
-110 2130 #
-0 2140 R _script follower@r_DropAllItems 0  #
-0 2150 @
+7 2070 R _script follower@r_ArmBestWeapon 0  #
+7 2080 R _script follower@r_PutDownWeapon 0  #
+65506 2090 #
+110 2100 #
+0 2110 R _script follower@r_DropAllItems 0  #
+0 2120 @
 3 3000 None 0 #
 2 3010 R _script follower@r_Distance 1 0 #
 2 3020 R _script follower@r_Distance 1 1 #
@@ -32,12 +29,7 @@ lang=engl
 4 4000 None 0 #
 2 4010 R _script follower@r_AttackPolicy 1 0 #
 2 4020 R _script follower@r_AttackPolicy 1 7 #
-2 4030 R _script follower@r_AttackPolicy 1 6 #
-2 4040 D _param p ST_STRENGTH > 99 R _script follower@r_AttackPolicy 1 1 #
-2 4050 D _param p ST_STRENGTH > 99 R _script follower@r_AttackPolicy 1 2 #
-2 4060 D _param p ST_STRENGTH > 99 R _script follower@r_AttackPolicy 1 3 #
-2 4070 D _param p ST_STRENGTH > 99 R _script follower@r_AttackPolicy 1 4 #
-2 4080 D _param p ST_STRENGTH > 99 R _script follower@r_AttackPolicy 1 5 @
+2 4030 R _script follower@r_AttackPolicy 1 6 @
 5 5000 None 0 #
 0 5010 @
 6 6000 None 0 #
@@ -69,7 +61,7 @@ lang=engl
 2 20010 &
 
 [engl]
-{100}{}{Mercenary}
+{100}{}{Companion}
 {200}{}{You see @lex name@.}
 {210}{}{You see a Mercenary.}
 {240}{}{You see a dead @lex name@.}
@@ -89,15 +81,12 @@ lang=engl
 {2040}{}{I need you to move, you're blocking my way.}
 {2050}{}{I want to talk to you about distance.}
 {2060}{}{I want to talk about combat.}
-{2070}{}{I want to talk about your payment.}
-{2080}{}{What kind of weapons are you most proficient with?}
-{2090}{}{Arm yourself.}
-{2100}{}{Put down your weapon.}
-{2110}{}{Here, I've got something for ya.}
-{2120}{}{I want someone else to command you.}
-{2130}{}{[Check stats]}
-{2140}{}{Drop all items you carry.}
-{2150}{}{Nevermind.}
+{2070}{}{Arm yourself.}
+{2080}{}{Put down your weapon.}
+{2090}{}{Here, I've got something for ya.}
+{2100}{}{[Check stats]}
+{2110}{}{Drop all items you carry.}
+{2120}{}{Nevermind.}
 {3000}{}{Sure, how far do you want me to be?}
 {3010}{}{Stay close to me.}
 {3020}{}{Stick at medium range.}
@@ -106,17 +95,12 @@ lang=engl
 {4010}{}{Protect me. Attack anyone who attacks us, unless it's our friend.}
 {4020}{}{Protect me and my land. We don't take kindly to strangers lurking 'bout.}
 {4030}{}{Stay out of combat. Flee if hostile contacts are spotted.}
-{4040}{}{Kill any wastelander you stumble across.  (disabled)}
-{4050}{}{Kill any NPC you see.  (disabled)}
-{4060}{}{Kill anyone, but don't touch me or my friends.  (disabled)}
-{4070}{}{Attack enemies of our faction. (disabled)}
-{4080}{}{Attack anyone who isn't a member of our faction (disabled)}
 {5000}{}{Goddamn it, finally. Let's get going.}
 {5010}{}{Alright.}
 {6000}{}{You're shittin' me, right? Fine. I guess I'll just wait here, then.}
 {6010}{}{See you later.}
 {7000}{}{Oh, well, if you really need me to...@@Damn, not again}
-{8000}{}{Talk to the boss@@You couldn't afford me, honey@@This is all just business@@Can you believe they pay me to do this?@@No sudden moves!}
+{8000}{}{Talk to my friend@@No sudden moves!}
 {9000}{}{Don't touch me and you'll be alright.@@Yeah, yeah. Move along.@@I've heard of you. Watch it.@@I'll be keeping an eye on you.}
 {10000}{}{Give me a spear or a sledgehammer and I'm happy. I can also use my knuckles to beat the shit out of folks.}
 {10010}{}{Alright}
