@@ -37,7 +37,7 @@ Quest guide for **Get Gizmo's Confession** in Junktown.
 
 ## Screenshots
 
-![Gizmo's Casino]({{ '/assets/images/junktown-gizmo.JPG' | relative_url }})
+![Gizmo's Casino]({{ '/assets/images/junktown-gizmo.jpg' | relative_url }})
 
 ---
 
