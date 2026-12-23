@@ -8,13 +8,13 @@ title: Fonline Revival Docs
 Classic locations recreated and adapted for FOnline.
 
 ## Maps
-* [Shady Sands](maps/shady-sands.html)
-* [Junktown](maps/junktown.html)
-* [The Hub](maps/the-hub.html)
+* [Shady Sands](maps/shady-sands)
+* [Junktown](maps/junktown)
+* [The Hub](maps/the-hub)
 
 ## Features
-* [Companions](features/companions.html)
-* [Instances](features/instances.html)
+* [Companions](features/companions)
+* [Instances](features/instances)
 
 ## Quests
 * [All quests](quests/index.html)
