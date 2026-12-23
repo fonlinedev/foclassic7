@@ -1,0 +1,8 @@
+title: FOnline Revival Docs
+description: Documentation and guides
+baseurl: "/foclassic7"
+url: "https://fonlinedev.github.io"
+theme: minima
+header_pages:
+  - maps/index.md
+  - features/index.md
