@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Quests
-
+permalink: /quests/
 ---
 
 Implemented quests in FOClassic7.

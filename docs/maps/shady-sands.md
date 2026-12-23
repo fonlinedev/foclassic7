@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Shady Sands
-
+permalink: /maps/shady-sands/
 ---
 
 Shady Sands is a small settlement in New California in 2161, led by Aradesh, located five squares east of Vault 13. The town would eventually rise to become the most powerful faction on the West Coast: the New California Republic.

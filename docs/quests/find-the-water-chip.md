@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Find the Water Chip
-
+permalink: /quests/find-the-water-chip/
 ---
 
 > **Status:** Under development — not finished yet.

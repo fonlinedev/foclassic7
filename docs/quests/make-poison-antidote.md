@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Make Poison Antidote
-
+permalink: /quests/make-poison-antidote/
 ---
 
 Quest guide for **Make Poison Antidote** in Shady Sands.
@@ -36,4 +36,4 @@ Quest guide for **Make Poison Antidote** in Shady Sands.
 
 ---
 
-[← Back to Shady Sands]({{ '/maps/shady-sands/' | relative_url }}) · [All Quests]({{ '/quests/' | relative_url }})
+[← Back to Shady Sands]({{ '/maps/shady-sands.html' | relative_url }}) · [All Quests]({{ '/quests/' | relative_url }})
