@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Calm Rebel Faction
-
+permalink: /quests/calm-rebel-faction/
 ---
 
 Quest guide for **Calm Rebel Faction** in Vault 13.

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Cure Jarvis of Radscorpion Poison
-
+permalink: /quests/cure-jarvis-of-radscorpion-poison/
 ---
 
 Quest guide for **Cure Jarvis of Radscorpion Poison** in Shady Sands.
@@ -32,4 +32,4 @@ Quest guide for **Cure Jarvis of Radscorpion Poison** in Shady Sands.
 
 ---
 
-[← Back to Shady Sands]({{ '/maps/shady-sands/' | relative_url }}) · [All Quests]({{ '/quests/' | relative_url }})
+[← Back to Shady Sands]({{ '/maps/shady-sands.html' | relative_url }}) · [All Quests]({{ '/quests/' | relative_url }})
