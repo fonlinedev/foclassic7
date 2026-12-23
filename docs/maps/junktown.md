@@ -54,7 +54,7 @@ Gizmo
 ## Screenshots
 
 <!-- Put images inside docs/assets/images/ and link them with ../assets/images/ -->
-![Description](../assets/images/junktown-entrance.JPG)
+![Description](../assets/images/junktown-entrance.jpg)
 
 ---
 

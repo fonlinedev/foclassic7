@@ -34,7 +34,7 @@ Quest guide for **Stop Gizmo** in Junktown.
 
 ## Screenshots
 
-![Gizmo's Office]({{ '/assets/images/junktown-stopgizmo.JPG' | relative_url }})
+![Gizmo's Office]({{ '/assets/images/junktown-stopgizmo.jpg' | relative_url }})
 
 ---
 
