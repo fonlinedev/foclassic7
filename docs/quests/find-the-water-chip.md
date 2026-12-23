@@ -30,7 +30,7 @@ Main quest guide for **Find the Water Chip**.
 
 ## Screenshots
 
-![Vault 13]({{ '/assets/images/findwaterchip.PNG' | relative_url }})
+![Vault 13]({{ '/assets/images/findwaterchip.jpg' | relative_url }})
 
 ---
 

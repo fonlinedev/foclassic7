@@ -29,7 +29,7 @@ Quest guide for **Calm Rebel Faction** in Vault 13.
 
 ## Screenshots
 
-![Theresa]({{ '/assets/images/stop-rebellion.PNG' | relative_url }})
+![Theresa]({{ '/assets/images/stop-rebellion.jpg' | relative_url }})
 
 ---
 

@@ -13,7 +13,7 @@ Short overview of the location or feature.
 ## Screenshots
 
 <!-- Put images inside docs/assets/images/ and link them with ../assets/images/ -->
-<!-- ![Description](../assets/images/shady-sands.png) -->
+<!-- ![Description](../assets/images/shady-sands.jpg) -->
 
 ---
 

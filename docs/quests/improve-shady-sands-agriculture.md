@@ -24,7 +24,7 @@ Quest guide for **Improve Shady Sands' Agriculture**.
 
 ## Screenshots
 
-<!-- ![Curtis]({{ '/assets/images/curtis.png' | relative_url }}) -->
+<!-- ![Curtis]({{ '/assets/images/curtis.jpg' | relative_url }}) -->
 
 ---
 

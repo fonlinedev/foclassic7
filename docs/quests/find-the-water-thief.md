@@ -33,7 +33,7 @@ Speak to any of the following NPCs inside Vault 13:
 
 ## Screenshots
 
-![Water Thief]({{ '/assets/images/waterthief.PNG' | relative_url }})
+![Water Thief]({{ '/assets/images/waterthief.jpg' | relative_url }})
 
 ---
 

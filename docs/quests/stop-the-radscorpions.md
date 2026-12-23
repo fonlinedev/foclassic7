@@ -24,7 +24,7 @@ Quest guide for **Stop the Radscorpions** in Shady Sands.
 
 ## Screenshots
 
-![Radscorpion Cave]({{ '/assets/images/shadysands-radscorpion-cave.PNG' | relative_url }})
+![Radscorpion Cave]({{ '/assets/images/shadysands-radscorpion-cave.jpg' | relative_url }})
 
 ---
 

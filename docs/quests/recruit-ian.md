@@ -34,7 +34,7 @@ Quest guide for **Recruit Ian** in Shady Sands.
 
 ## Screenshots
 
-![Ian]({{ '/assets/images/shadysands1-ian.PNG' | relative_url }})
+![Ian]({{ '/assets/images/shadysands1-ian.jpg' | relative_url }})
 
 ---
 
