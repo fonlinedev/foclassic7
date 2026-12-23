@@ -6,3 +6,4 @@ theme: minima
 header_pages:
   - maps/index.md
   - features/index.md
+  - mechanics/index.md
