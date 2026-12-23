@@ -5883,7 +5883,7 @@ void ExecCriticalChance(array<string@>@ command, Critter@ player, Critter@ targe
     StrToInt(GetParameterString(command, "-l"), level);
     target.StatBase[ST_CRITICAL_CHANCE] = level;
 }
-
+//'setreputation <faction id> -i -v -d value
 void ExecSetReputationCommand(array<string@>@ command, Critter@ player, Critter@ target)
 {
     player.Say(SAY_NETMSG, "Adjusting reputation for " + target.Name);
@@ -11523,7 +11523,7 @@ void set_special(Critter& player, int p0, int p1, int p2)
 
     player.Say(SAY_NETMSG, "Stat " + statStr + " set to " + p1);
 }
-
+// use: ~runscript cheats set_skill <skill> <value> 0
 void set_skill(Critter& player, int p0, int p1, int p2)
 {
     // p0 = skill index (e.g. 200 for Small Guns), p1 = value (e.g. 300)
