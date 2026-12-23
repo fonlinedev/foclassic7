@@ -49,3 +49,4 @@ Tools/WorldEditor/Cache.dat
 /Server/scripts/client/*.fosp
 Server/Server.cfg
 Tools/EncounterEditor/EncounterEditor.cfg
+docs/_site/

@@ -1,0 +1,85 @@
+---
+---
+
+@import "minima";
+
+// --- Dark / retro tweaks (adjust colors as needed) ---
+$bg-color: #161816;
+$surface-color: #1f231f;
+$text-color: #e4e8e2;
+$muted-color: #9aa396;
+$accent-color: #6fbf4a;
+$border-color: #31382f;
+
+body {
+  background-color: $bg-color;
+  color: $text-color;
+  line-height: 1.6;
+}
+
+.site-header {
+  background-color: $surface-color;
+  border-top: 4px solid $accent-color;
+  border-bottom: 1px solid $border-color;
+}
+
+.site-title,
+.site-title:visited,
+.site-nav .page-link {
+  color: $text-color;
+}
+
+a {
+  color: $accent-color;
+
+  &:visited {
+    color: darken($accent-color, 10%);
+  }
+
+  &:hover {
+    color: lighten($accent-color, 12%);
+    text-decoration: underline;
+  }
+}
+
+.site-footer {
+  background-color: $surface-color;
+  border-top: 1px solid $border-color;
+  color: $muted-color;
+}
+
+// --- Code blocks & inline code ---
+pre,
+code {
+  background-color: #0e100e;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  color: #d6e6cf;
+}
+
+// --- Tables ---
+table {
+  border-collapse: collapse;
+  color: $text-color;
+
+  th {
+    background-color: $surface-color;
+    border-color: $border-color;
+  }
+
+  td {
+    border-color: $border-color;
+  }
+
+  tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.03);
+  }
+}
+
+// --- Responsive images ---
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid $border-color;
+}
