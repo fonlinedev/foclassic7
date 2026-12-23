@@ -58,8 +58,6 @@ Available in lockers that are **not** marked as requiring reputation:
 
 ## Screenshots
 
-<!-- Drop screenshots into docs/assets/images/ and uncomment below -->
-<!-- ![Shady Sands](../assets/images/shady-sands.jpg) -->
 ![Shady Sands]({{ '/assets/images/shadysands1.jpg' | relative_url }})
 
 ---

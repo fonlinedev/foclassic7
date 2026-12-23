@@ -1,0 +1,56 @@
+---
+layout: page
+title: Vault 15
+permalink: /maps/vault-15/
+---
+
+Vault 15 is the first location to explore for a clue about the water chip. This abandoned vault is packed with enemies—mostly rats—with difficulty scaling down through the levels. To mark the vault as explored and no longer needed, reach **Level 3** and push until the completion message triggers.
+
+## Combat & Prep Advice
+
+* **Bring backup:** Taking at least one companion is strongly recommended.
+* **Build check:** Solid **Unarmed** skills or plenty of ammo for **Small Guns**—going in under-equipped is futile against the enemy volume.
+
+## Sections
+
+* Level 1 (`MAP_Vault15Level1`)
+* Level 2 (`MAP_Vault15Level2`)
+* Level 3 (`MAP_Vault15Level3` — exploration completion trigger)
+
+## Related Quests
+
+* [Find the Water Chip]({{ '/quests/find-the-water-chip/' | relative_url }}) *(In Development)*
+
+## Available Loot
+
+### Level 1 (`PID_WALL_LOCKER_RUSTY_RIGHT`)
+* 6x Flare *(60, 60)*
+* 4x Stimpak *(46, 42)*
+* 1x First Aid Kit *(46, 42)*
+
+### Level 2 (`PID_LOCKER_8`)
+* 1x Dean's Electronics *(87, 75)*
+* 1x First Aid Book *(87, 75)*
+* 1x Multi-Tool *(87, 75)*
+* 1x Leather Jacket *(63, 75)*
+* 1x Rope *(63, 75)*
+* 1x Doctor's Bag *(51, 76)*
+* 1x Lockpicks *(51, 76)*
+* 1x Big Book of Science *(51, 76)*
+
+### Level 3 (`PID_LOCKER_7`)
+* 2x Frag Grenade *(54, 66)*
+* 1x Dynamite *(54, 66)*
+* 1x 10mm SMG *(52, 66)*
+* 50x 10mm JHP *(52, 66)*
+* 1x Desert Eagle *(77, 50)*
+* 50x 5mm JHP *(77, 50)*
+* 3x RadAway *(77, 50)*
+
+## Screenshots
+
+<!-- ![Vault 15]({{ '/assets/images/vault15.jpg' | relative_url }}) -->
+
+---
+
+[← All Maps]({{ '/maps/' | relative_url }})

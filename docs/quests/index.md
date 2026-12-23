@@ -21,14 +21,17 @@ Implemented quests in FOClassic7.
 * [Rescue Tandi from the Raiders]({{ '/quests/rescue-tandi-from-the-raiders/' | relative_url }})
 
 # Junktown
-* Rescue Sinthia
-* Get Gizmo's Confession
-* Bust the Skulz Gang
-* Solve Phil's Canine Conundrum
-* Steal Neal's Urn
-* Stop Gizmo
+* [Bust the Skulz Gang]({{ '/quests/bust-the-skulz-gang/' | relative_url }})
+* [Rescue Sinthia]({{ '/quests/rescue-sinthia/' | relative_url }})
+* [Steal Neal's Urn]({{ '/quests/steal-neals-urn/' | relative_url }})
+* [Get Gizmo's Confession]({{ '/quests/get-gizmos-confession/' | relative_url }})
+* [Stop Gizmo]({{ '/quests/stop-gizmo/' | relative_url }})
+* [Blackmail Iguana Bob]({{ '/quests/blackmail-iguana-bob/' | relative_url }})
+* [Recruit Dogmeat]({{ '/quests/recruit-dogmeat/' | relative_url }})
 
 # The Hub
-* Help Irwin
-* Rescue Initiate from the Hub
-* Blackmail Iguana Bob
+* [Help Irwin]({{ '/quests/help-irwin/' | relative_url }})
+* [Rescue Initiate from the Hub]({{ '/quests/rescue-initiate-from-the-hub/' | relative_url }})
+* [Blackmail Iguana Bob]({{ '/quests/blackmail-iguana-bob/' | relative_url }})
+
+
