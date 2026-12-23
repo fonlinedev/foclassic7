@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Junktown
+permalink: /maps/junktown/
+
 ---
 
 Short overview of the location or feature.
