@@ -49,11 +49,20 @@ void map_init(Map& map, bool firstTime)
 void _CritterOut(Map& map, Critter& critter)
 {
     GameVar@ var = GetLocalVar(LVAR_q_gizmo_raid_locid, critter.Id);
-    if(valid(var) && var.GetValue() != 0)
+    if(!valid(var))
+        return;
+
+    uint locId = uint(var.GetValue());
+    var = 0;
+
+    if(locId == 0 || locId == 1)
+        return;
+
+    Location@ loc = GetLocation(locId);
+    if(valid(loc) && loc.GetProtoId() == LOCATION_GizmoCasinoraid && map.GetData(MAP_DATA_GIZMO_RAID_OWNER) == critter.Id)
     {
-        DeleteLocation(var.GetValue());
-        var = 0;
-    } 
+        DeleteLocation(locId);
+    }
 }
 
 uint StartLocation(Critter& player)
@@ -121,50 +130,56 @@ uint StartLocation(Critter& player)
     return uint(locId);
 }
 
+bool IsValidRaidLocation(Location@ loc, uint expectedOwnerId)
+{
+    if(!valid(loc))
+        return false;
+    if(loc.GetProtoId() != LOCATION_GizmoCasinoraid)
+        return false;
+    Map@ map = loc.GetMapByIndex(0);
+    if(!valid(map) || map.Id == 1)
+        return false;
+    if(map.GetData(MAP_DATA_GIZMO_RAID_OWNER) != expectedOwnerId)
+        return false;
+    return true;
+}
+
 void r_TeleportToRaid(Critter& player, Critter@ npc)
 {
     GameVar@ locidv = GetLocalVar(LVAR_q_gizmo_raid_locid, player.Id);
     uint locId = (valid(locidv) ? uint(locidv.GetValue()) : 0);
 
-    Log("GIZMO RAID: Player=" + player.Id + " Saved Location ID=" + locId);
-
     Location@ loc = (locId != 0 ? GetLocation(locId) : null);
+    Map@ map = (valid(loc) ? loc.GetMapByIndex(0) : null);
 
-    if(!valid(loc))
+    bool validInstance =
+        valid(loc) &&
+        valid(map) &&
+        loc.GetProtoId() == LOCATION_GizmoCasinoraid &&
+        map.Id != 1 &&
+        map.GetData(MAP_DATA_GIZMO_RAID_OWNER) == player.Id;
+
+    if(!validInstance)
     {
-        Log("GIZMO RAID: Saved location invalid. Creating new instance.");
+        if(valid(locidv))
+            locidv = 0;
 
         locId = StartLocation(player);
-
         if(locId == 0)
         {
-            Log("GIZMO RAID ERROR: StartLocation failed.");
+            Log("GIZMO RAID ERROR: StartLocation failed for player " + player.Id);
             return;
         }
 
         @loc = GetLocation(locId);
+        @map = (valid(loc) ? loc.GetMapByIndex(0) : null);
     }
 
-    if(!valid(loc))
+    if(!valid(loc) || !valid(map) || map.Id == 1)
     {
-        Log("GIZMO RAID ERROR: Location not found. ID=" + locId);
-        return;
-    }
-
-    Map@ map = loc.GetMapByIndex(0);
-
-    if(!valid(map))
-    {
-        Log("GIZMO RAID ERROR: Map index 0 invalid. Location=" + locId);
-        return;
-    }
-    Log("RETURN DEBUG: Saved Location ID = " + locId);
-    Log("RETURN DEBUG: Runtime Map ID = " + map.Id);
-    Log("GIZMO RAID: Location=" + locId + " Map=" + map.Id);
-
-    if(map.Id == 1)
-    {
-        Log("GIZMO RAID ERROR: Refusing to teleport player to map 1!");
+        Log("GIZMO RAID ERROR: Invalid raid map on return. locId=" + locId);
+        if(valid(locidv))
+            locidv = 0;
         return;
     }
 
