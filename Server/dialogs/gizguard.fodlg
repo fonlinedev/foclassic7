@@ -22,7 +22,7 @@ lang=engl
 0 5010 &
 
 [engl]
-{100}{}{Gizguard}
+{100}{}{Gizmo Guard}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
 {1010}{}{[MANUAL: initial branch condition/greeting -> GizGuard02]}

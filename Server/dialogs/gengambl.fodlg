@@ -14,18 +14,13 @@ lang=engl
 0 3010 &
 
 [engl]
-{100}{}{Gengambl}
+{100}{}{Gambler}
 {200}{}{You see a gambler.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
 {1010}{}{[MANUAL: initial branch condition/greeting -> gambler1]}
-{2000}{}{Ack! It's a stick up!
----
-I don't want any trouble with you.
----
-He's got a gun!
----
-She's got a gun!}
+{2000}{}{Ack! It's a stick up!@@I don't want any trouble with you.
+@sex@|He's got a gun!||She's got a gun!|}
 {2010}{}{[Done.]}
 {3000}{}{Hey, how are you doing today? I'm doing OK.
 ---
@@ -33,4 +28,7 @@ Hey, how are you doing tonight? I'm doing OK.
 ---
 Hey, how are you doing today? I'm doing OK.}
 {3010}{}{[Done.]}
+{100000001}{}{Ack! It's a stick up!}
+{100000002}{}{I don't want any trouble with you.}
+{100000003}{}{He's got a gun!}
 

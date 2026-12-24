@@ -7,19 +7,20 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-25 1010 D _var p q_jt_killian_assassin_state = 0 D _var p q_jt_stop_gizmo = 0 #
-9 1020 D _var p q_jt_killian_assassin_state = 1 D _var p q_jt_stop_gizmo = 0 #
+9 1010 D _var p q_jt_killian_assassin_state = 1 D _var p q_jt_stop_gizmo = 0 #
+10 1020 D _var p q_jt_gizmo_confession = 1 D or D _var p q_jt_gizmo_confession = 2 D _var p q_jt_stop_gizmo = 0 #
 10 1030 D _var p q_jt_stop_gizmo = 1 #
 61 1040 D _var p q_jt_stop_gizmo = 3 #
-25 1050 D _var p q_jt_stop_gizmo = 5 @
+25 1050 D _var p q_jt_stop_gizmo = 5 #
+25 1060 @
 2 2000 None 0 #
 0 2010 @
 3 3000 None 0 #
 15 3010 @
 15 4000 None 0 #
-0 4010 #
-0 4020 #
-0 4030 @
+0 4010 R _script map_junktown@r_SendPlayerToJail 0  #
+0 4020 R _script map_junktown@r_SendPlayerToJail 0  #
+0 4030 R _script map_junktown@r_SendPlayerToJail 0  @
 4 5000 None 0 #
 16 5010 #
 17 5020 #
@@ -73,27 +74,27 @@ lang=engl
 21 22000 None 0 #
 29 22010 @
 10 23000 None 0 #
-23 23010 D _var p q_jt_gizmo_confession = 1 D _param p ST_INTELLECT } 5 #
-23 23020 D _param p ST_INTELLECT < 5 #
-24 23030 D _var p q_jt_gizmo_confession = 2 D _param p ST_INTELLECT } 5 #
-24 23040 D _param p ST_INTELLECT < 5 @
+23 23010 D _var p q_jt_gizmo_confession = 1 D _param p ST_INTELLECT } 3 #
+23 23020 D _param p ST_INTELLECT < 3 #
+24 23030 D _var p q_jt_gizmo_confession = 2 D _param p ST_INTELLECT } 3 #
+24 23040 D _var p q_jt_gizmo_confession = 2 D _param p ST_INTELLECT } 3 @
 23 24000 None 0 #
 0 24010 @
 24 25000 None 0 #
 30 25010 D _item p PID_ELECTRONIC_BUG > 0 #
-30 25020 #
+30 25020 D _param p ST_INTELLECT < 3 #
 31 25030 D _item p PID_TAPE_RECORDER > 0 @
 30 26000 None 0 #
 41 26010 R _item p PID_ELECTRONIC_BUG - 1 @
 41 27000 None 0 #
 53 27010 @
 49 28000 None 0 #
-53 28010 #
-53 28020 #
-54 28030 R _item p PID_SHOTGUN_SHELLS + 25 R _item p PID_SHOTGUN + 1 #
-55 28040 R _item p PID_LEATHER_ARMOR + 1 #
-56 28050 R _item p PID_DOCTORS_BAG + 1 #
-57 28060 R _item p PID_STIMPAK + 5 @
+53 28010 D _param p ST_INTELLECT } 3 R _param p ST_EXPERIENCE + 500 #
+53 28020 D _param p ST_INTELLECT < 3 R _param p ST_EXPERIENCE + 500 #
+53 28030 D _param p ST_INTELLECT } 3 R _item p PID_SHOTGUN_SHELLS + 25 R _item p PID_SHOTGUN + 1 R _param p ST_EXPERIENCE + 500 #
+53 28040 D _param p ST_INTELLECT } 3 R _item p PID_LEATHER_ARMOR + 1 R _param p ST_EXPERIENCE + 500 #
+53 28050 D _param p ST_INTELLECT } 3 R _item p PID_DOCTORS_BAG + 1 R _param p ST_EXPERIENCE + 500 #
+53 28060 D _param p ST_INTELLECT } 3 R _item p PID_STIMPAK + 5 R _param p ST_EXPERIENCE + 500 @
 53 29000 None 0 #
 61 29010 #
 61 29020 #
@@ -126,7 +127,7 @@ lang=engl
 31 40000 None 0 #
 42 40010 R _item p PID_TAPE_RECORDER - 1 @
 42 41000 None 0 #
-49 41010 R _var p q_jt_gizmo_confession = 4 @
+49 41010 R _var p q_jt_gizmo_confession = 3 @
 11 42000 None 0 #
 25 42010 @
 25 43000 None 0 #
@@ -137,12 +138,13 @@ lang=engl
 35 43050 #
 65506 43060 #
 37 43070 D _param p ST_INTELLECT } 3 #
-38 43080 D _var p q_jt_gizmo_state = 1 #
-39 43090 D _var p q_jt_gizmo_state = 0 @
+38 43080 D _var p q_jt_gizmo_confession = 1 #
+39 43090 D _var p q_jt_gizmo_confession = 0 @
 32 44000 None 0 #
 0 44010 @
 33 45000 None 0 #
-43 45010 @
+25 45010 #
+50 45020 @
 43 46000 None 0 #
 40 46010 #
 50 46020 @
@@ -159,7 +161,7 @@ lang=engl
 51 50000 None 0 #
 0 50010 #
 58 50020 #
-59 50030 @
+64 50030 @
 58 51000 None 0 #
 25 51010 @
 59 52000 None 0 #
@@ -168,10 +170,10 @@ lang=engl
 64 53000 None 0 #
 25 53010 @
 45 54000 None 0 #
-25 54010 @
+65505 54010 @
 35 55000 None 0 #
-47 55010 #
-48 55020 @
+0 55010 #
+52 55020 @
 47 56000 None 0 #
 25 56010 @
 48 57000 None 0 #
@@ -181,7 +183,7 @@ lang=engl
 60 58010 #
 50 58020 @
 60 59000 None 0 #
-25 59010 @
+0 59010 @
 46 60000 None 0 #
 25 60010 @
 36 61000 None 0 #
@@ -194,8 +196,8 @@ lang=engl
 0 64010 @
 39 65000 None 0 #
 0 65010 #
-65507 65020 D _var p q_jt_killian_state = 1 #
-19 65030 D _var p q_jt_killian_state = 1 @
+65507 65020 D _var p q_jt_kill_killian = 1 #
+19 65030 D _var p q_jt_kill_killian = 1 @
 12 66000 None 0 #
 25 66010 @
 13 67000 None 0 #
@@ -204,13 +206,13 @@ lang=engl
 [engl]
 {100}{}{Killian}
 {200}{}{You see Killian.}
-{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
-conditions.]}
-{1010}{}{greeting}
-{1020}{}{assassin killed}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{assassin killed}
+{1020}{}{get gizmo confession}
 {1030}{}{stop gizmo active}
 {1040}{}{lars raid pending}
 {1050}{}{gizmo stop done}
+{1060}{}{greeting}
 {2000}{}{You moved against Gizmo without evidence. Y'know, he wasn't on the up-and-up, but neither are you. Go see Lars.}
 {2010}{}{[Done.]}
 {3000}{}{Well, congratulations. You just earned yourself a night in a cell. Boys . . .}
@@ -226,8 +228,7 @@ conditions.]}
 {6000}{}{Uh, no. You got stupid. Get out of here!}
 {6010}{}{Who's going to make me? You? Don't make me laugh . . .}
 {6020}{}{Okay. Sorry about the inconvenience.}
-{7000}{}{You're damn straight this is my place! Now get the hell out before I make your head a
-wall decoration!}
+{7000}{}{You're damn straight this is my place! Now get the hell out before I make your head a wall decoration!}
 {7010}{}{You? Wake up, pal, you're still dreaming.}
 {7020}{}{Okay, okay, I'm going.}
 {8000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian32a']}
@@ -235,8 +236,7 @@ wall decoration!}
 {8020}{}{[MANUAL: add player response/transition -> Killianx2]}
 {9000}{}{[MANUAL: add NPC dialogue for diagram node 'DownReactLevel']}
 {9010}{}{[Done.]}
-{10000}{}{An honest thief. Hmpf. Well, I'm still gonna have to take you in. Come along quietly and
-you won't get hurt.}
+{10000}{}{An honest thief. Hmpf. Well, I'm still gonna have to take you in. Come along quietly and you won't get hurt.}
 {10010}{}{[MANUAL: add player response/transition -> Killianx1]}
 {11000}{}{It's obvious your mama didn't teach you manners. Am I gonna have to?}
 {11010}{}{[Done.]}
@@ -246,8 +246,7 @@ you won't get hurt.}
 {13010}{}{[MANUAL: add player response/transition -> Killianx]}
 {14000}{}{All right. Fine. Let's see if a night in the locker will cool you off a bit.}
 {14010}{}{[...]}
-{15000}{}{Listen. Thanks for saving my life. It's a mighty brave thing to do. Looks like we got ourselves a situation here. I know Gizmo's behind this, but I need proof. You interested
-in helpin'?}
+{15000}{}{Listen. Thanks for saving my life. It's a mighty brave thing to do. Looks like we got ourselves a situation here. I know Gizmo's behind this, but I need proof. You interested in helpin'?}
 {15010}{}{Me? What do you need me for?}
 {15020}{}{Can't you get someone else? I'm kinda busy . . .}
 {15030}{}{I'm in.}
@@ -259,8 +258,7 @@ in helpin'?}
 {16030}{}{What do I get in return?}
 {17000}{}{Well, damn. That's too bad. But, you know, I'm gonna have to lock you up until this thing's done. Can't risk Gizmo finding out. Sorry.}
 {17010}{}{[...]}
-{18000}{}{I'm not gonna lie to you, it will be dangerous. But I'll owe you one, and Killian
-Darkwater always pays his debts.}
+{18000}{}{I'm not gonna lie to you, it will be dangerous. But I'll owe you one, and Killian Darkwater always pays his debts.}
 {18010}{}{You sure you can't find someone else?}
 {18020}{}{I don't think so. Sounds too dangerous to me.}
 {18030}{}{What do you mean, 'pays his debts.'}
@@ -271,19 +269,16 @@ Darkwater always pays his debts.}
 {20000}{}{I'll tell you what. Anything in the store, even the most expensive, it's yours. No charge. If it's a gun, I'll give you all the ammo you can carry. Does that sound fair?}
 {20010}{}{Not even close. I'm not risking my neck for that.}
 {20020}{}{Yeah. I'll do it.}
-{21000}{}{All right, I owe you. Here's the bug and the wire tap. You let me know when it's done.
-And good luck.}
+{21000}{}{All right, I owe you. Here's the bug and the wire tap. You let me know when it's done. And good luck.}
 {21010}{}{Bye.}
-{22000}{}{You have to wear a recorder and tape Gizmo confessing, or plant this wire tap in his
-office. Either way, and we got him.}
+{22000}{}{You have to wear a recorder and tape Gizmo confessing, or plant this wire tap in his office. Either way, and we got him.}
 {22010}{}{What do I have to do to help you get rid of Gizmo?}
 {23000}{}{So, did you get the evidence?}
 {23010}{}{Not yet. But I will, believe me!}
 {23020}{}{Nuh-uh.}
 {23030}{}{I sure did.}
 {23040}{}{Uh-huh.}
-{24000}{}{Well, he's not going to come here and confess! You shouldn't even be seen with me until
-this is done. Now go.}
+{24000}{}{Well, he's not going to come here and confess! You shouldn't even be seen with me until this is done. Now go.}
 {24010}{}{I will be back later...}
 {25000}{}{Which, bug or tape?}
 {25010}{}{The bug.}
@@ -347,36 +342,23 @@ this is done. Now go.}
 {43090}{}{What do you know about this Gizmo character?}
 {44000}{}{You want to buy something, friend?}
 {44010}{}{[Done.]}
-{45000}{}{The name's Killian. Killian Darkwater. I'm the mayor of this fine town. And who might
-you be?
----
-I'm
----
-.
----
-My name is
----
-. I come from up north.}
-{45010}{}{What's it to you?}
+{45000}{}{The name's Killian. Killian Darkwater. I'm the mayor of this fine town. And who might you be?}
+{45010}{}{My name is @pname@. I come from up north.}
+{45020}{}{What's it to you?}
 {46000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian02a']}
 {46010}{}{[MANUAL: add player response/transition -> DownReactLevel]}
 {46020}{}{[MANUAL: add player response/transition -> Killian16]}
-{47000}{}{Oh, you obviously have me confused with someone who has to take your lip. Why don't you
-come back when your mama teaches you some manners.}
+{47000}{}{Oh, you obviously have me confused with someone who has to take your lip. Why don't you come back when your mama teaches you some manners.}
 {47010}{}{[Done.]}
-{48000}{}{Well, Junktown's not much, but it's home. Mostly we trade with people or let 'em forget
-their troubles for a bit. Of course, we have our share of problems.}
+{48000}{}{Well, Junktown's not much, but it's home. Mostly we trade with people or let 'em forget their troubles for a bit. Of course, we have our share of problems.}
 {48010}{}{What other cities are around here?}
 {48020}{}{Problems?}
 {48030}{}{What's there to do in this town?}
 {48040}{}{Thanks.}
-{49000}{}{Well, travelers tell me there's a bunch of crazies up north called the Vipers. Another
-group of yahoos out east called the Khans. Neither one of them likely to invite you to
-supper as anything but the main course, if you know what I mean.}
+{49000}{}{Well, travelers tell me there's a bunch of crazies up north called the Vipers. Another group of yahoos out east called the Khans. Neither one of them likely to invite you to supper as anything but the main course, if you know what I mean.}
 {49010}{}{Thanks.}
 {49020}{}{What else is outside Junktown?}
-{50000}{}{Well, ya got the Hub southwest. Don't go south, though. That'd be Necropolis; the, uh .
-. . climate's bad there, rain or shine. If you understand what I'm saying.}
+{50000}{}{Well, ya got the Hub southwest. Don't go south, though. That'd be Necropolis; the, uh . . . climate's bad there, rain or shine. If you understand what I'm saying.}
 {50010}{}{I'd better be going now.}
 {50020}{}{Well, thanks for the information. Can I ask you a few more questions?}
 {50030}{}{You just know everything, don't you?}
@@ -386,14 +368,10 @@ supper as anything but the main course, if you know what I mean.}
 {52010}{}{[MANUAL: add player response/transition -> Killian04]}
 {52020}{}{[MANUAL: add player response/transition -> DownReactLevel]}
 {53000}{}{Yeah, if you say so. So what do you need?}
-{53010}{}{[MANUAL: add player response/transition -> killian00]}
-{54000}{}{From outside, we've had the occasional to-do with the Khans. But they've been pretty
-quiet lately. Inside, trouble's been from the Skulz. And I hear of some strange things
-happening down by the Hub, but they haven't affected us yet, knock on my mother-in-law's
-head.}
-{54010}{}{[MANUAL: add player response/transition -> killian00]}
-{55000}{}{Oh, we got tons to do. The Skum Pitt's on the east side, by the entrance. Great drinkin'
-place. Gizmo's is near there. And if you're hurtin', Doc Morbid's your man.}
+{53010}{}{[. . .]}
+{54000}{}{From outside, we've had the occasional to-do with the Khans. But they've been pretty quiet lately. Inside, trouble's been from the Skulz. And I hear of some strange things happening down by the Hub, but they haven't affected us yet, knock on my mother-in-law's head.}
+{54010}{}{[. . .]}
+{55000}{}{Oh, we got tons to do. The Skum Pitt's on the east side, by the entrance. Great drinkin' place. Gizmo's is near there. And if you're hurtin', Doc Morbid's your man.}
 {55010}{}{Thanks.}
 {55020}{}{That's all there is to do around here?}
 {56000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian13b']}
@@ -405,7 +383,7 @@ place. Gizmo's is near there. And if you're hurtin', Doc Morbid's your man.}
 {58010}{}{Better than nothing, I guess.}
 {58020}{}{Then there won't be anything exciting in town.}
 {59000}{}{By a damn sight.}
-{59010}{}{[MANUAL: add player response/transition -> killian00]}
+{59010}{}{[Done.]}
 {60000}{}{[MANUAL: add NPC dialogue for diagram node 'Killian11a']}
 {60010}{}{[MANUAL: add player response/transition -> killian00]}
 {61000}{}{Well that's a damn fine coincidence! That's what this store's here for! We got about everything you can need. Let me show you some things over here . . .}
@@ -419,8 +397,7 @@ place. Gizmo's is near there. And if you're hurtin', Doc Morbid's your man.}
 {65000}{}{Gizmo owns the casino. Named it after himself. Be very careful around him.}
 {65010}{}{Okay.}
 {65020}{}{[Attack]Yeah, he's dangerous. I'm here to kill you for him.}
-{65030}{}{I'll say . . . that fat slob just tried to hire me to kill you. Why don't you do 
-something about him?}
+{65030}{}{I'll say . . . that fat slob just tried to hire me to kill you. Why don't you do something about him?}
 {66000}{}{You again. What do you want now?}
 {66010}{}{[MANUAL: add player response/transition -> killian00]}
 {67000}{}{Welcome to Junktown, stranger. What can I help you with?@sex@|Hello, darlin'. ||What can I get ya?|@@What do you want?@@Can I help you?}

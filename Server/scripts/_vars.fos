@@ -267,6 +267,8 @@
 #define LVAR_q_jt_caravan_state                    (7227)
 #define LVAR_q_jt_killian_assassin_state           (7228)
 #define LVAR_q_hub_iguana_state                    (7229)
+#define LVAR_q_jt_jail                             (7230)
+#define LVAR_q_jt_jail_npcid                       (7231)
 
 // NEW QUESTS AND LOCID
 #define LVAR_quest_water_chip                   (7327)
@@ -1796,9 +1798,8 @@
     0 == inactive
     1 == active
     2 == confession/evidence obtained
-    3 == returned to quest giver / resolved
-    4 == quest completed
-    5 == quest failed
+    3 == quest completed    
+    4 == quest failed
 **********
 
     $ 7214 1 q_jt_rescue_sinthia	0	0	5	1
@@ -1816,7 +1817,7 @@
     0 == inactive
     1 == active
     2 == Gizmo's plan exposed / countermeasure available
-    3 == Gizmo's plan stopped
+    3 == Gizmo's plan stopped / raid available at Lars
     4 == all guards and gizmo killed
     5 == quest completed
     6 == quest failed
@@ -1929,6 +1930,17 @@ Shared Hub state:
 4 == operation resolved by killing or neutralizing the participants
 5 == completed
 6 == failed
+**********
+
+   $	7230	1	q_jt_jail	0	0	1	0
+**********
+   0 == inactive
+   1 == done
+**********
+
+   $	7231	1	q_jt_jail_npcid	0	0	0	4
+**********
+   Killian npc id
 **********
 
    $	7327	1	quest_water_chip	0	0	4	1

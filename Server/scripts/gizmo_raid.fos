@@ -15,9 +15,11 @@
 #include "messages_h.fos"
 #include "utils_h.fos"
 #include "ITEMPID.H"
+#include "guard_h.fos"
+import int  GetGroupsStatus(Critter& c1, Critter& c2) from "reputations_modifiers";
 
 #define GUARDS_KILLED    (4)
-#define RAID_REWARD_COUNT  250
+#define RAID_REWARD_COUNT  500
 #define LARS_DIALOG_ID    (4010)
 #define SUCCESS_MSG_ID    (1)
 
@@ -251,18 +253,18 @@ uint GetOwnerId(Map& map)
 void r_CompleterRaid(Critter& player, Critter@ npc)
 {
     player.AddItem(PID_BOTTLE_CAPS, RAID_REWARD_COUNT);
-    player.StatBase[ST_EXPERIENCE] += 250;
+    player.StatBase[ST_EXPERIENCE] += 600;
     if (player.ReputationBase[FACTION_JUNKTOWN] < 0) {
         player.ReputationBase[FACTION_JUNKTOWN] = 300;
     } else {
         player.ReputationBase[FACTION_JUNKTOWN] += 300;
-    }    
+    }
     player.SayMsg(SAY_NETMSG, TEXTMSG_DLG, DLGSTR(LARS_DIALOG_ID, SUCCESS_MSG_ID));
 }
 // =============================================
 // Critter stuff
 // =============================================
-
+// Gizmo guards init
 void _Guard(Critter& cr, bool firstTime)
 {
     cr.StatBase[ST_REPLICATION_TIME] = REPLICATION_NEVER;
@@ -282,6 +284,38 @@ void _Guard(Critter& cr, bool firstTime)
         map.SetData(MAP_DATA_GIZMO_RAID_GUARDS, map.GetData(MAP_DATA_GIZMO_RAID_GUARDS) + 1);
     }
 }
+// Junktown guard
+void _JTGuard(Critter& guard, bool firstTime)
+{
+    guard.SetEvent(CRITTER_EVENT_SHOW_CRITTER, "_OnShowCritterRaid");
+
+    _CritSetMode(guard, MODE_NO_LOOT);
+    _CritSetMode(guard, MODE_NO_STEAL);
+    _CritSetMode(guard, MODE_NO_DROP);
+    _CritSetMode(guard, MODE_UNLIMITED_AMMO);
+
+    if(firstTime)
+    {
+        NpcSetLevel(guard, 10);
+        GuardPerks(guard);
+    }
+}
+
+
+void _OnShowCritterRaid(Critter& guard, Critter& player)
+{
+    GuardOnShowCritterGizmoRaid(guard, player);
+}
+
+
+void GuardOnShowCritterGizmoRaid(Critter& cr, Critter& target)
+{
+    if(GetGroupsStatus(target, cr) == FACTION_SKULZ)
+    {
+        AttackCritter(cr, target);
+        return;
+    }
+}
 
 void _Dead(Critter& cr, Critter@ killer)
 {
@@ -289,6 +323,14 @@ void _Dead(Critter& cr, Critter@ killer)
     int count = map.GetData(MAP_DATA_GIZMO_RAID_GUARDS);
     count--;
     map.SetData(MAP_DATA_GIZMO_RAID_GUARDS, count);
+    if (killer.IsPlayer())
+    {
+        if (killer.ReputationBase[FACTION_JUNKTOWN] < 0) {
+        killer.ReputationBase[FACTION_JUNKTOWN] = 30;
+        } else {
+            killer.ReputationBase[FACTION_JUNKTOWN] += 30;
+        }
+    }
     if(count == 0)
     {
         GameVar@ var = GetLocalVar(LVAR_q_jt_stop_gizmo, GetOwnerId(map));        
@@ -325,9 +367,14 @@ void CheckOwner(Critter& cr, int p0, int p1, int p2)
 //
 void _MobIdle(Critter& cr)
 {
+     // the great optimizer
+    if(!cr.IsLife())
+    {
+        return;
+    }
     // check critters in sight
     array<Critter@> crits;
-    // get visible players
+    // get visible players and junktown guards
     uint            num = cr.GetCritters(false, FIND_ALL, crits);
     // check distance
     uint dist = GetDistance(cr);
@@ -345,16 +392,14 @@ void _MobIdle(Critter& cr)
             }
         }
     }
-    if(ALERTED(cr) > 0)
+     if(crits.length() > 0)
     {
-        // MoveMob(mob, false);
-        cr.Wait(IDLE_ALERTED);
+        // MoveMob(cr, false);
     }
     else
     {
         MoveMob(cr, false);
-        // mob.Say(SAY_NORM_ON_HEAD, "Don't care");
-        cr.Wait(IDLE_NORMAL);
+        // cr.Say(SAY_NORM_ON_HEAD, "Don't care");
     }
 }
 
@@ -403,14 +448,13 @@ uint GetDistance(Critter& cr)
 void _MobShowCritter(Critter& cr, Critter& showCrit)
 {
     if(showCrit.IsPlayer() || showCrit.Stat[ST_TEAM_ID] == FACTION_JUNKTOWN)
-        ALERTED(cr) += 1;
+        cr.AddEnemyInStack(showCrit.Id);
 }
 
 void _MobHideCritter(Critter& cr, Critter& hideCrit)
 {
     if(hideCrit.IsPlayer() || hideCrit.Stat[ST_TEAM_ID] == FACTION_JUNKTOWN)
     {
-        if(ALERTED(cr) > 0)
-            ALERTED(cr) -= 1;
+       ALERTED(cr) -= 1;
     }
 }
