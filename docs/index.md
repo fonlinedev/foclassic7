@@ -17,4 +17,7 @@ Classic locations recreated and adapted for FOnline.
 * [Instances](features/instances)
 
 ## Quests
-* [All quests](quests/index.html)
+* [All quests](quests/index)
+
+## Instances
+* [All instances](instances/index)
