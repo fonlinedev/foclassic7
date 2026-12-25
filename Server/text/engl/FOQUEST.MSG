@@ -342,7 +342,7 @@ Current progress:
 
 {7215002}{}{I've uncovered Gizmo's plan to have Killian Darkwater assassinated. I should bring the evidence to Killian so he can prepare a countermeasure against Gizmo and put an end to his scheme.}
 {7215003}{}{I've exposed Gizmo's assassination plot to Killian Darkwater. With the evidence in hand, Killian can take action against Gizmo. I should make sure the threat to Junktown is dealt with.}
-{7215004}{}{I've decided to deal with Gizmo myself. I should go to the casino and eliminate Gizmo and all his guards to put an end to his influence over Junktown.}
+{7215004}{}{Gizmo and his men are down. I should go see Lars to collect my reward.}
 {7215005}{}{Gizmo's threat to Junktown has been dealt with. Whether through Killian's intervention or by eliminating Gizmo and his guards, the town is finally free of his schemes.
 
 :: Quest Completed ::}

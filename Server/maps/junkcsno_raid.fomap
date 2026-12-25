@@ -2,8 +2,8 @@
 Version              4
 MaxHexX              200
 MaxHexY              200
-WorkHexX             118
-WorkHexY             126
+WorkHexX             116
+WorkHexY             113
 ScriptModule         -
 ScriptFunc           -
 NoLogOut             1
@@ -12479,7 +12479,7 @@ ProtoId              20
 MapX                 108
 MapY                 117
 Dir                  5
-ScriptName           random_peasant
+ScriptName           peasant_random
 FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
@@ -14993,7 +14993,7 @@ ProtoId              17
 MapX                 124
 MapY                 103
 Dir                  2
-ScriptName           random_peasant
+ScriptName           peasant_random
 FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
@@ -15024,7 +15024,7 @@ ProtoId              17
 MapX                 104
 MapY                 125
 Dir                  1
-ScriptName           random_peasant
+ScriptName           peasant_random
 FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
@@ -15178,7 +15178,7 @@ ProtoId              168
 MapX                 109
 MapY                 122
 Dir                  3
-ScriptName           random_peasant
+ScriptName           peasant_random
 FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
