@@ -14,7 +14,6 @@ Classic locations recreated and adapted for FOnline.
 
 ## Features
 * [Companions](features/companions)
-* [Instances](features/instances)
 
 ## Quests
 * [All quests](quests/index)
