@@ -308,7 +308,7 @@ void _JTGuard(Critter& guard, bool firstTime)
     _CritSetMode(guard, MODE_NO_STEAL);
     _CritSetMode(guard, MODE_NO_DROP);
     _CritSetMode(guard, MODE_UNLIMITED_AMMO);
-
+    guard.ParamBase[ST_VAR9]=666; // used for colorizer
     if(firstTime)
     {
         NpcSetLevel(guard, 10);
