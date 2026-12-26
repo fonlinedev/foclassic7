@@ -2126,4 +2126,13 @@ bool IsBetweenTime(int h1, int m1, int h2, int m2)
 bool d_IsNotBetweenHour(Critter& player, Critter@ npc, int begin, int end) {
     return !d_IsBetweenHour(player, npc, begin, end);
 }
+
+// identify where the npc is, useful for npcs who can move across different places
+bool d_IsAtMap(Critter& player, Critter@ npc, int mapId)
+{
+    Map@ map = npc.GetMap();
+    if(!valid(map))
+        return false;    
+    return map.GetProtoId() == mapId;
+}
 #endif // __DIALOG__ //

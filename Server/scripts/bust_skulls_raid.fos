@@ -37,18 +37,47 @@ import int  GetGroupsStatus(Critter& c1, Critter& c2) from "reputations_modifier
 
 import void NpcSetLevel(Critter& npc, int level) from "parameters";
 
+#define SKULLS_KILLED    (5)
+#define SKULLS_FAILED    (7)
+#define KILL_NEAL_DONE   (3)
+
+bool IsVinnieSide(uint ownerId)
+{
+    if(ownerId == 0)
+        return false;
+    GameVar@ var = GetLocalVar(LVAR_q_jt_skulz_gang_vinnie_side, ownerId);
+    return (valid(var) && var.GetValue() == 1);
+}
+
+bool IsVinnieSide(Map& map)
+{
+    return IsVinnieSide(GetOwnerId(map));
+}
 void map_init(Map& map, bool firstTime)
 {
     uint proto = map.GetProtoId();
     uint[] values = { proto };
     map.SetEvent(MAP_EVENT_OUT_CRITTER, "_CritterOut");
-
+    map.SetEvent(MAP_EVENT_IN_CRITTER, "_CritterIn");
     if(firstTime)
-    {
-        Critter@ owner = GetOwner(map);
-        if(valid(owner))
-            SetupRaidFactions(map, owner);
-    }
+        SpawnRaidNpcs(map);
+}
+
+void _CritterIn(Map& map, Critter& cr)
+{
+    Log("CRITTER IN");
+    if(!cr.IsPlayer())
+        return;
+
+    uint ownerId = GetOwnerId(map);
+    if(ownerId == 0 || cr.Id != ownerId)
+        return;
+
+    if(map.GetData(MAP_DATA_SKULZ_RAID_INIT) != 0)
+        return;
+
+    map.SetData(MAP_DATA_SKULZ_RAID_INIT, 1);
+    SetupRaidFactions(map, cr);
 }
 
 void _CritterOut(Map& map, Critter& critter)
@@ -68,6 +97,52 @@ void _CritterOut(Map& map, Critter& critter)
     {
         DeleteLocation(locId);
     }
+}
+
+void SpawnRaidNpcs(Map& map)
+{
+    if(!valid(map))
+        return;
+
+    // Guards (team 30, role 15)
+    SpawnRaidNpc(map, 21, 360, 1700, 136, 30, 1, 0, 5, 15, "bust_skulls_raid@_JTGuard", "");
+    SpawnRaidNpc(map, 22, 402, 1700, 11,  30, 1, 0, 5, 15, "bust_skulls_raid@_JTGuard", "");
+    SpawnRaidNpc(map, 23, 402, 1700, 11,  30, 1, 0, 5, 15, "bust_skulls_raid@_JTGuard", "");
+
+    // Skulz (team 33, role 0)
+    SpawnRaidNpc(map, 13, 407, 1750, 11,  33, 1, 0, 5, 0,  "bust_skulls_raid@_Skul", "");    // Vinnie
+    SpawnRaidNpc(map, 26, 402, 1748, 11,  33, 1, 0, 5, 0,  "bust_skulls_raid@_Skul", "");    // GenSkul1
+    SpawnRaidNpc(map, 16, 72, 1748, 352, 33, 1, 0, 0, 0,  "bust_skulls_raid@_Skul", "");    // FemaleSkul
+    SpawnRaidNpc(map, 17, 69,  1754, 351, 33, 1, 0, 0, 0,  "bust_skulls_raid@_Skul", "");    // Shark
+
+    // Neil (team 30, role 0)
+    SpawnRaidNpc(map, 11, 69,  1759, 394, 30, 1, 0, 2, 0,  "bust_skulls_raid@_Neil", "");
+}
+
+Critter@ SpawnRaidNpc(
+    Map& map,
+    uint entire,
+    uint pid,
+    uint dialog,
+    uint bag,
+    uint team,
+    uint factionMode,
+    uint factionRank,
+    uint dir,
+    int role,
+    string initFunc,
+    string name)
+{
+    Critter@ cr = SpawnStaticNpc(map, entire, pid, dialog, bag, team, factionMode, factionRank, dir, initFunc, name);
+    if(!valid(cr))
+    {
+        Log("RAID SPAWN ERROR: entire=" + entire + " pid=" + pid + " map=" + map.Id);
+        return null;
+    }
+
+    cr.StatBase[ST_NPC_ROLE] = role;
+    cr.StatBase[ST_REPLICATION_TIME] = REPLICATION_NEVER;
+    return cr;
 }
 
 uint StartLocation(Critter& player)
@@ -181,7 +256,10 @@ void r_TeleportToRaid(Critter& player, Critter@ npc)
         return;
     }
 
-    player.TransitToMap(map.Id, 0);
+    if(IsVinnieSide(map))
+        player.TransitToMap(map.Id, 1);
+    else
+        player.TransitToMap(map.Id, 0);
 }
 
 Critter@ GetOwner(Map& map)
@@ -237,13 +315,36 @@ bool IsAllyEntire(Map& map, Critter& cr)
 
 bool IsPlayerAlly(Map& map, Critter& cr)
 {
-    return cr.IsPlayer() || IsAllyEntire(map, cr);
+    if(cr.IsPlayer())
+        return true;
+
+    if(IsVinnieSide(map))
+        return IsSkulzEntire(map, cr);
+
+    return IsAllyEntire(map, cr);
+}
+
+const uint[] JT_GUARD_ENTIRES = { 21, 22, 23 };
+const uint[] NEIL_ENTIRES     = { 11 };
+
+bool IsInEntires(Map& map, Critter& cr, const uint[]& entires)
+{
+    for(uint i = 0; i < entires.length(); i++)
+    {
+        Critter@ m = GetCritterAtEntire(entires[i], map);
+        if(valid(m) && m.Id == cr.Id)
+            return true;
+    }
+    return false;
 }
 
 void SetupRaidFactions(Map& map, Critter& player)
 {
+    bool vinnieSide = IsVinnieSide(player.Id);
+
     array<Critter@> skulz;
     array<Critter@> allies;
+    array<Critter@> vinnieTargets;
 
     allies.insertLast(player);
 
@@ -254,7 +355,7 @@ void SetupRaidFactions(Map& map, Critter& player)
         {
             allies.insertLast(cr);
             cr.StatBase[ST_TEAM_ID] = FACTION_JUNKTOWN;
-            cr.ParamBase[ST_VAR9]=666; // used for colorizer
+            cr.ParamBase[ST_VAR9] = 666;
         }
     }
 
@@ -268,18 +369,68 @@ void SetupRaidFactions(Map& map, Critter& player)
         }
     }
 
-    // Make allies ignore each other, and make Skulz target player + allies
-    for(uint i = 0; i < allies.length(); i++)
+    if(!vinnieSide)
     {
-        if(!allies[i].IsPlayer())
-            allies[i].ClearEnemyStack();
+        // Normal mode (0): allies ignore each other, Skulz target player + allies
+        for(uint i = 0; i < allies.length(); i++)
+        {
+            if(!allies[i].IsPlayer())
+                allies[i].ClearEnemyStack();
+
+            for(uint j = 0; j < skulz.length(); j++)
+            {
+                if(!allies[i].IsPlayer())
+                    allies[i].EraseEnemyFromStack(skulz[j].Id);
+                skulz[j].AddEnemyInStack(allies[i].Id);
+            }
+        }
+        return;
+    }
+
+    // Vinnie mode (1): Skulz are allies (green); guards + Neil are enemies (red) and agro player
+    uint vinnieCount = 0;
+    for(uint i = 0; i < ALLY_ENTIRES.length(); i++)
+    {
+        Critter@ cr = GetCritterAtEntire(ALLY_ENTIRES[i], map);
+        if(!valid(cr) || !cr.IsLife())
+            continue;
+
+        if(IsInEntires(map, cr, JT_GUARD_ENTIRES) || IsInEntires(map, cr, NEIL_ENTIRES))
+        {
+            cr.StatBase[ST_TEAM_ID] = FACTION_JUNKTOWN;
+            cr.ParamBase[ST_VAR9] = 0;
+            vinnieTargets.insertLast(cr);
+            vinnieCount++;
+        }
+    }
+    map.SetData(MAP_DATA_SKULZ_RAID_VINNIE_TARGETS, int(vinnieCount));
+
+    for(uint i = 0; i < skulz.length(); i++)
+    {
+        skulz[i].StatBase[ST_TEAM_ID] = FACTION_SKULZ;
+        skulz[i].ParamBase[ST_VAR9] = 666;
+        skulz[i].ClearEnemyStack();
+        skulz[i].EraseEnemyFromStack(player.Id);
+    }
+
+    for(uint i = 0; i < vinnieTargets.length(); i++)
+    {
+        vinnieTargets[i].AddEnemyInStack(player.Id);
+        AddAttackPlane(vinnieTargets[i], 0, player);
 
         for(uint j = 0; j < skulz.length(); j++)
         {
-            if(!allies[i].IsPlayer())
-                allies[i].EraseEnemyFromStack(skulz[j].Id);
-            skulz[j].AddEnemyInStack(allies[i].Id);
+            vinnieTargets[i].AddEnemyInStack(skulz[j].Id);
+            skulz[j].EraseEnemyFromStack(vinnieTargets[i].Id);
         }
+    }
+
+    array<Critter@> allCrits;
+    uint num = map.GetCritters(0, FIND_ALL, allCrits);
+    for(uint i = 0; i < num; i++)
+    {
+        if(valid(allCrits[i]) && !allCrits[i].IsPlayer())
+            allCrits[i].RefreshVisible();
     }
 }
 
@@ -289,7 +440,7 @@ void _Skul(Critter& cr, bool firstTime)
     cr.StatBase[ST_REPLICATION_TIME] = REPLICATION_NEVER;
     cr.ModeBase[MODE_NO_HOME] = 1;
     cr.SetEvent(CRITTER_EVENT_IDLE, "_MobIdle");
-    cr.SetEvent(CRITTER_EVENT_DEAD, "_Dead");
+    cr.SetEvent(CRITTER_EVENT_DEAD, "_SkulDead");
     cr.SetEvent(CRITTER_EVENT_ATTACKED, "_Attacked");
     cr.SetEvent(CRITTER_EVENT_MESSAGE, "_OnMessage");
     cr.SetEvent(CRITTER_EVENT_SHOW_CRITTER, "_MobShowCritter");
@@ -312,8 +463,9 @@ void _JTGuard(Critter& guard, bool firstTime)
     _CritSetMode(guard, MODE_NO_LOOT);
     _CritSetMode(guard, MODE_NO_STEAL);
     _CritSetMode(guard, MODE_NO_DROP);
+    guard.SetEvent(CRITTER_EVENT_DEAD, "_GuardDead");
     _CritSetMode(guard, MODE_UNLIMITED_AMMO);
-    guard.ParamBase[ST_VAR9]=666; // used for colorizer
+    //guard.ParamBase[ST_VAR9]=666; // used for colorizer
     if(firstTime)
     {
         NpcSetLevel(guard, 10);
@@ -336,7 +488,8 @@ void _Neil(Critter& guard, bool firstTime)
     _CritSetMode(guard, MODE_NO_LOOT);
     _CritSetMode(guard, MODE_NO_STEAL);
     _CritSetMode(guard, MODE_NO_DROP);
-    guard.ParamBase[ST_VAR9]=666; // used for colorizer
+    guard.SetEvent(CRITTER_EVENT_DEAD, "_NeilDead");
+    //guard.ParamBase[ST_VAR9]=666; // used for colorizer
     if(firstTime)
     {        
     }
@@ -349,12 +502,98 @@ void _Tycho(Critter& guard, bool firstTime)
     _CritSetMode(guard, MODE_NO_LOOT);
     _CritSetMode(guard, MODE_NO_STEAL);
     _CritSetMode(guard, MODE_NO_DROP);
-    guard.ParamBase[ST_VAR9]=666; // used for colorizer
+    //guard.ParamBase[ST_VAR9]=666; // used for colorizer
     if(firstTime)
     {        
     }
 }
 
+void _SkulDead(Critter& cr, Critter@ killer)
+{
+    Map@ map = cr.GetMap();
+    if(!valid(map))
+        return;
+
+    uint ownerId = GetOwnerId(map);
+    if(IsVinnieSide(ownerId))
+        return; // Skulz are allies on Vinnie's side
+
+    int count = map.GetData(MAP_DATA_SKULZ_RAID_GUARDS) - 1;
+    if(count < 0)
+        count = 0;
+    map.SetData(MAP_DATA_SKULZ_RAID_GUARDS, count);
+
+    if(valid(killer) && killer.IsPlayer())
+    {
+        if(killer.ReputationBase[FACTION_JUNKTOWN] < 0)
+            killer.ReputationBase[FACTION_JUNKTOWN] = 30;
+        else if(killer.ReputationBase[FACTION_JUNKTOWN] < 1000)
+            killer.ReputationBase[FACTION_JUNKTOWN] += 30;
+    }
+
+    if(count == 0)
+    {
+        GameVar@ var = GetLocalVar(LVAR_q_jt_skulz_gang, ownerId);
+        if(valid(var))
+            var = SKULLS_KILLED;
+    }
+}
+
+void _GuardDead(Critter& cr, Critter@ killer)
+{
+    Map@ map = cr.GetMap();
+    if(!valid(map))
+        return;
+
+    uint ownerId = GetOwnerId(map);
+    if(!IsVinnieSide(ownerId))
+        return;
+
+    if(valid(killer) && killer.IsPlayer())
+    {
+        killer.ReputationBase[FACTION_JUNKTOWN] -= 30;
+        if(killer.ReputationBase[FACTION_JUNKTOWN] < -1000)
+            killer.ReputationBase[FACTION_JUNKTOWN] = -1000;
+    }
+
+    CheckVinnieRaidCleared(map, ownerId, killer);
+}
+
+void _NeilDead(Critter& cr, Critter@ killer)
+{
+    Map@ map = cr.GetMap();
+    if(!valid(map))
+        return;
+
+    uint ownerId = GetOwnerId(map);
+    if(!IsVinnieSide(ownerId))
+        return;
+
+    GameVar@ killNeal = GetLocalVar(LVAR_q_jt_kill_neal, ownerId);
+    if(valid(killNeal) && killNeal.GetValue() == 1)
+        killNeal = KILL_NEAL_DONE;
+
+    CheckVinnieRaidCleared(map, ownerId, killer);
+}
+// final state when side with Vinnie
+void CheckVinnieRaidCleared(Map& map, uint ownerId, Critter@ player)
+{
+    int count = map.GetData(MAP_DATA_SKULZ_RAID_VINNIE_TARGETS) - 1;
+    if(count < 0)
+        count = 0;
+    map.SetData(MAP_DATA_SKULZ_RAID_VINNIE_TARGETS, count);
+
+    if(count == 0)
+    {
+        GameVar@ var = GetLocalVar(LVAR_q_jt_skulz_gang, ownerId);
+        if(valid(var))
+            var = SKULLS_FAILED;
+        if(valid(player) && player.IsPlayer())
+        {
+            player.ReputationBase[FACTION_JUNKTOWN] = -2000;            
+        }
+    }
+}
 
 void _OnShowCritterRaid(Critter& guard, Critter& player)
 {
@@ -367,9 +606,13 @@ void GuardOnShowCritterRaid(Critter& guard, Critter& target)
     if(!valid(map))
         return;
 
-    if(IsSkulzEntire(map, target))
+    bool shouldAttack = IsVinnieSide(map)
+        ? (target.IsPlayer() || IsSkulzEntire(map, target))
+        : IsSkulzEntire(map, target);
+
+    if(shouldAttack)
     {
-        uint[] ids = { guard.Id, target.Id }; // attacker first, Skulz target second
+        uint[] ids = { guard.Id, target.Id };
         CreateTimeEvent(AFTER(REAL_SECOND(3)), "e_TriggerAttack", ids, false);
     }
 }
@@ -421,7 +664,7 @@ bool _Attacked(Critter& cr, Critter& attacker)
     if(valid(map) && IsPlayerAlly(map, cr) && IsPlayerAlly(map, attacker))
     {
         cr.EraseEnemyFromStack(attacker.Id);
-        return true; // prevent friendly-fire retaliation
+        return true;
     }
 
     cr.SendMessage(MSG_IM_ATTACKED, attacker.Id, MESSAGE_TO_ALL_ON_MAP);
@@ -448,40 +691,51 @@ void CheckOwner(Critter& cr, int p0, int p1, int p2)
 //
 void _MobIdle(Critter& cr)
 {
-     // the great optimizer
     if(!cr.IsLife())
-    {
         return;
-    }
-    // check critters in sight
+
+    Map@ map = cr.GetMap();
+    if(!valid(map))
+        return;
+
+    bool vinnieSide = IsVinnieSide(map);
+
     array<Critter@> crits;
-    // get visible players and junktown guards
-    uint            num = cr.GetCritters(false, FIND_ALL, crits);
-    // check distance
+    uint num = cr.GetCritters(false, FIND_ALL, crits);
     uint dist = GetDistance(cr);
+
     for(uint i = 0; i < num; i++)
     {
-        if(GetCrittersDistantion(cr, crits[i]) > dist)
+        Critter@ target = crits[i];
+        if(!valid(target) || !target.IsLife() || target.Id == cr.Id)
             continue;
+
+        if(GetCrittersDistantion(cr, target) > dist)
+            continue;
+
+        bool shouldAttack = false;
+        if(vinnieSide)
+        {
+            // Vinnie side: Skulz treat the player as an ally and only target guards / Neil
+            shouldAttack = (!target.IsPlayer() &&
+                (IsInEntires(map, target, JT_GUARD_ENTIRES) || IsInEntires(map, target, NEIL_ENTIRES)));
+        }
         else
         {
-            // attack
-            if(crits[i].IsPlayer() || (crits[i].Stat[ST_TEAM_ID] == FACTION_JUNKTOWN && crits[i].Stat[ST_NPC_ROLE] == ROLE_JNK_GUARD_1))
-            {
-                cr.AddEnemyInStack(crits[i].Id);
-                return;
-            }
+            // Normal side: target the player and Junktown guards
+            shouldAttack = (target.IsPlayer() ||
+                (target.Stat[ST_TEAM_ID] == FACTION_JUNKTOWN && target.Stat[ST_NPC_ROLE] == ROLE_JNK_GUARD_1));
+        }
+
+        if(shouldAttack)
+        {
+            cr.AddEnemyInStack(target.Id);
+            return;
         }
     }
-     if(crits.length() > 0)
-    {
-        // MoveMob(cr, false);
-    }
-    else
-    {
+
+    if(num == 0)
         MoveMob(cr, false);
-        // cr.Say(SAY_NORM_ON_HEAD, "Don't care");
-    }
 }
 
 void MoveMob(Critter& cr, bool run)
@@ -528,8 +782,23 @@ uint GetDistance(Critter& cr)
 //
 void _MobShowCritter(Critter& cr, Critter& showCrit)
 {
-    if(showCrit.IsPlayer() || showCrit.Stat[ST_TEAM_ID] == FACTION_JUNKTOWN)
-        cr.AddEnemyInStack(showCrit.Id);
+    Map@ map = cr.GetMap();
+    if(!valid(map))
+        return;
+
+    if(IsVinnieSide(map))
+    {
+        if(!showCrit.IsPlayer() &&
+        (IsInEntires(map, showCrit, JT_GUARD_ENTIRES) || IsInEntires(map, showCrit, NEIL_ENTIRES)))
+        {
+            cr.AddEnemyInStack(showCrit.Id);
+        }
+    }
+    else
+    {
+        if(showCrit.IsPlayer() || showCrit.Stat[ST_TEAM_ID] == FACTION_JUNKTOWN)
+            cr.AddEnemyInStack(showCrit.Id);
+    }
 }
 
 void _MobHideCritter(Critter& cr, Critter& hideCrit)

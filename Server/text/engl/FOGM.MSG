@@ -208,6 +208,11 @@
 {395}{}{13carvrn}
 {396}{}{gntlwin1:25, gntlwind:25, gustwind:10, rattle:15, rattle1:15, vulture:10}
 
+# Map 39, base 400
+{400}{}{Skumpitt Raid}
+{405}{}{12junktn}
+{406}{}{}
+
 # Map 40, base 410
 {410}{}{Gun Runners}
 {415}{}{10labone}
@@ -1764,6 +1769,11 @@
 {120000}{}{Hub Old Town Raid}
 {120005}{}{}
 {120010}{}{6}
+
+# Skumpitt Raid, pid 21, base 121000
+{121000}{}{Skumpitt Raid}
+{121005}{}{}
+{121010}{}{6}
 
 # Ghost Farm, pid 22, base 122000
 {122000}{}{Ghost Farm}

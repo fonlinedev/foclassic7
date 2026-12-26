@@ -266,10 +266,12 @@ Current progress:
 {7211001}{}{I've heard about the Skulz, a gang causing trouble in Junktown. I should find out more about them and decide how to deal with the gang.}
 {7211002}{}{I agreed join Skulz revenge against Neal this will have serious repercussions for me in Junktown in case I can't find another way of dealing with them.}
 {7211003}{}{I convinced Sherry to testify against the Skulz gang. I need inform Lars about it.}
-{7211004}{}{I've dealt with the Skulz gang's threat.
+{7211004}{}{I'm joining the raid at Skumpitt bar alongside Junktown Guards.}
+{7211005}{}{The Skulz gang had been defeated, go back to Lars for the rewards.}
+{7211006}{}{I've dealt with the Skulz gang's threat.
 
 :: Quest Completed ::}
-{7211005}{}{I can no longer resolve the Skulz gang problem through the original plan. I should check whether another approach is possible.
+{7211007}{}{I can no longer resolve the Skulz gang problem through the original plan. I should check whether another approach is possible.
 
 :: Quest Failed ::}
 

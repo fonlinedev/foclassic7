@@ -11537,6 +11537,18 @@ void set_stat_extended(Critter& player, int p0, int p1, int p2)
     player.StatBase[p0] = p1;
     player.Say(SAY_NETMSG, "Secondary Stat [" + p0 + "] set to " + p1);
 }
+// use: ~runscript cheats set_god <value 1, 0> 0 0
+void set_god(Critter& player, int p0, int p1, int p2)
+{
+    if(!valid(player))
+        return;
+
+    player.ModeBase[MODE_INVULNERABLE] = (p0 != 0 ? 1 : 0);
+    if(p0 != 0)
+        Heal(player);
+
+    player.Say(SAY_NETMSG, "MODE_INVULNERABLE = " + player.ModeBase[MODE_INVULNERABLE]);
+}
 
 void _DoNothing(Map& map)   // why am i needed, why?
 {}

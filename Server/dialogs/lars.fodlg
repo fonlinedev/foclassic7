@@ -7,9 +7,10 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-6 1010 D _var p q_jt_stop_gizmo < 4 #
-7 1020 D _var p q_jt_stop_gizmo = 4 #
-6 1030 @
+7 1010 D _var p q_jt_stop_gizmo = 4 #
+30 1020 D _var p q_jt_skulz_gang = 5 #
+2 1030 D _param p REPUTATION_JUNKTOWN { 1000 D _var p q_jt_kill_neal = 3 #
+6 1040 @
 6 2000 None 0 #
 11 2010 D _param p ST_INTELLECT > 3 #
 12 2020 D _param p ST_INTELLECT > 3 #
@@ -36,10 +37,13 @@ lang=engl
 9 7000 None 0 #
 0 7010 R _script gizmo_raid@r_TeleportToRaid 0  @
 16 8000 None 0 #
-0 8010 R _var p q_jt_skulz_gang = 4 #
-29 8020 @
+0 8010 D _param p ST_LEVEL < 12 #
+100 8020 D _param p ST_LEVEL } 12 D _script map_junktown@d_SkumpittOpen 0  D _script dialog@d_QuestTimeoutReady 0  R _var p q_jt_skulz_gang_vinnie_side = 0 #
+101 8030 D _script dialog@d_QuestTimeoutNotReady 0  #
+0 8040 #
+29 8050 @
 2 9000 None 0 #
-0 9010 @
+65507 9010 @
 3 10000 None 0 #
 0 10010 @
 4 11000 None 0 #
@@ -89,7 +93,13 @@ lang=engl
 28 28000 None 0 #
 0 28010 @
 29 29000 None 0 #
-0 29010 R _var p q_jt_skulz_gang = 4 &
+0 29010 R _param p REPUTATION_JUNKTOWN + 50 R _param p ST_EXPERIENCE + 400 R _var p q_jt_skulz_gang = 6 @
+30 30000 None 0 #
+0 30010 R _script bust_skulls_raid@r_CompleterRaid 0  R _var p q_jt_skulz_gang = 6 @
+100 31000 None 0 #
+0 31010 R _script bust_skulls_raid@r_TeleportToRaid 0  R _script dialog@r_QuestTimeout 1 1 @
+101 32000 None 0 #
+0 32010 &
 
 [engl]
 {100}{}{Lars}
@@ -98,9 +108,10 @@ lang=engl
 {220}{}{He has scars from knife and bullet injuries. His corded muscles show a man hardened by adversity.}
 {230}{}{He bears the scars of previous wounds, and looks like an old hand.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
-{1010}{}{[MANUAL: initial branch condition/greeting -> Lars00]}
-{1020}{}{finished raid}
-{1030}{}{after stop gizmo}
+{1010}{}{finished gizmo raid}
+{1020}{}{finished bust skulls raid}
+{1030}{}{player is hated}
+{1040}{}{after stop gizmo}
 {2000}{}{Can I help you, stranger?}
 {2010}{}{So, what's there to do around here?}
 {2020}{}{Can you give me the big picture on Junktown?}
@@ -127,8 +138,11 @@ lang=engl
 {7000}{}{All right, let's do it.}
 {7010}{}{[Done.]}
 {8000}{}{What? Hmm. We'll see about that. I'll send some men over to ambush them when they try it. You gonna be there?}
-{8010}{}{No thanks, I've done my good deed for the day.}
-{8020}{}{Yes.}
+{8010}{}{[Level < 12]Yes. But I'm not well prepared yet.}
+{8020}{}{Yes. [Side with Lars]}
+{8030}{}{Yes. [Side with Lars]}
+{8040}{}{Let me get prepared first.}
+{8050}{}{[Not going anyway]No thanks, I've done my good deed for the day.}
 {9000}{}{Hey! You! We know about you, you monster!}
 {9010}{}{[Done.]}
 {10000}{}{We don't like your kind here. You've got about fifteen seconds before I blow your head off.}
@@ -180,5 +194,11 @@ lang=engl
 {28000}{}{Come back later, the Skumpitt is closed now.}
 {28010}{}{I'll be back later to join your group.}
 {29000}{}{Well, you'd best wait here so you don't get caught in the crossfire.}
-{29010}{}{Thanks, I've done my good deed for the day.}
+{29010}{}{Thanks.}
+{30000}{}{Thanks for your assistance. Junktown's a little safer now, because of your help.}
+{30010}{}{[Done.]}
+{31000}{}{Get ready.}
+{31010}{}{[Done.]}
+{32000}{}{[Instance in timeout, come back after 1 hour. . .]}
+{32010}{}{[Done.]}
 

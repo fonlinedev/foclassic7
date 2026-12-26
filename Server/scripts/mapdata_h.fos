@@ -94,6 +94,12 @@
 #define MAP_DATA_GIZMO_RAID_GUARDS              (21)
 #define MAP_DATA_GIZMO_RAID_OWNER               (22)
 
+// SKULZ RAID
+#define MAP_DATA_SKULZ_RAID_INIT                (20)
+#define MAP_DATA_SKULZ_RAID_GUARDS              (21)
+#define MAP_DATA_SKULZ_RAID_OWNER               (22)
+#define MAP_DATA_SKULZ_RAID_VINNIE_TARGETS      (23)
+
 // Irwin farm
 #define MAP_DATA_FARM_OWNER                     (20)
 #define MAP_DATA_RAIDERS                        (21)

@@ -278,6 +278,7 @@
 #define LVAR_quest_water_thief                  (7331)
 #define LVAR_quest_vault13_rebels               (7332)
 #define LVAR_quest_jk_dogmeat                   (7333)
+#define LVAR_q_jt_skulz_gang_vinnie_side        (7334)
 
 //	KLAMATH										#7600
 #define LVAR_q_klam_aldobooze                   (7601)
@@ -576,6 +577,7 @@
 #define LVAR_v15_shaft2                         (61014)
 
 #define LVAR_q_gizmo_raid_locid                 (61015)
+#define LVAR_q_jt_skulz_gang_raid_locid         (61016)
 
 /*************************************************************************************
         Id	Type	Name		Start	Min	Max	Flags
@@ -1774,14 +1776,16 @@
 **********
 
 
-    $ 7211 1 q_jt_skulz_gang	0	0	5	1
+    $ 7211 1 q_jt_skulz_gang	0	0	7	1
 **********
     0 == inactive
     1 == active
     2 == join gang
     3 == sherry convinced
-    4 == quest completed
-    5 == quest failed   
+    4 == raid accepted
+    5 == raid completed
+    6 == quest completed / peacefully or not
+    7 == quest failed   
 **********
 
     $ 7212 1 q_jt_kill_killian	0	0	4	1
@@ -2001,6 +2005,9 @@ Shared Hub state:
    1 == active
    2 == quest finished
    
+**********
+
+    $ 7334 1 q_jt_skulz_gang_vinnie_side	0	0	1	1
 **********
 
 
@@ -3377,7 +3384,10 @@ $	21016	1	LVAR_Book_Speaking          0	0	0	4
 **********
 
 **********
+	$	61016	1	q_jt_skulz_gang_raid_locid	0	0	1	0
+**********
 
+**********
    $	7154	1	qe_injbrahmin	0	0	10	4
 **********
    Mapka special enco qe_injbrahmin. Special Enco zadanie lokalne: Injured Brahmin

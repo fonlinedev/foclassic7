@@ -15,6 +15,7 @@
 #include "guard_h.fos"
 #include "world_common_h.fos"
 #include "dialog.fos"
+#include "MsgStr.h"
 
 #define DIALOG_ID                (1700)
 #define KALNOR_DIALOG_ID         (1726)
@@ -65,7 +66,75 @@ void _Idle(Critter& guard)
 
 void _OnSomeoneSteal(Critter& guard, Critter& target, Critter& thief, bool success, Item& item, uint count)
 {
-    GuardOnSomeoneSteal(guard, target, thief, success, item, count);
+    JTGuardOnSomeoneSteal(guard, target, thief, success, item, count);
+}
+
+void JTGuardOnSomeoneSteal(Critter& guard, Critter& target, Critter& thief, bool success, Item& item, uint count)
+{
+    if(!success)
+    {
+        if(Random(0, 15) == 0 && (target.IsSee(guard) || thief.IsSee(guard)))
+        {
+            switch(Random(0, 4))
+            {
+            case 0:
+                guard.Say(SAY_NORM_ON_HEAD, "That was pathetic");
+                break;
+            case 1:
+                guard.Say(SAY_NORM_ON_HEAD, "Now you just failed badly, " + thief.Name);
+                break;
+            case 2:
+                guard.Say(SAY_NORM_ON_HEAD, "You didn't even try, did you?");
+                break;
+            case 3:
+                guard.Say(SAY_NORM_ON_HEAD, thief.Name + ", that was some kind of a joke");
+                break;
+            default:
+                guard.Say(SAY_NORM_ON_HEAD, "Useless bastard");
+            }
+        }
+		//AttackCritter(guard, thief);
+        SendPlayerToJail(thief, guard);
+        return;
+    }
+
+    if(DetectStealing(guard, target, thief))
+    {
+        SetCritterIllegalFlag(thief, ILLEGAL_FLAG_STEALING);
+        if(target.IsPlayer() && (target.IsSee(guard) || thief.IsSee(guard)))
+        {
+            if(Random(0, 2) == 0)
+                guard.SayMsg(SAY_NORM, TEXTMSG_TEXT, STR_GUARD_SEE_THIEF, "$name" + target.Name + "$thief" + thief.Name);
+
+            target.SayMsg(SAY_NETMSG, TEXTMSG_TEXT, STR_THIEF_SPOTTED, "$name" + thief.Name);
+        }
+    }
+}
+
+void SendPlayerToJail(Critter& player, Critter@ npc)
+{
+    Map@ map = GetMapByPid(MAP_JunktownSouth, 0);
+    if(!valid(map))
+        return;
+    GameVar@ jailVar = GetLocalVar(LVAR_q_jt_jail, player.Id);    
+    if (!valid(jailVar))
+        return;
+    jailVar = 1;
+    GameVar@ jailVarId = GetLocalVar(LVAR_q_jt_jail_npcid, player.Id);
+    if (!valid(jailVarId))
+        return;
+    jailVarId = npc.Id;
+    player.TransitToMap(map.Id, 99);
+    cellTimeout(player, npc, 1);
+}
+
+void cellTimeout(Critter& player, Critter@ npc, int timeout)
+{
+    if(!valid(player) || !valid(npc))
+        return;
+
+    GameVar@ var = GetUnicumVar(UVAR_quest_timeout, npc.Id, player.Id);
+    var = AFTER(GAME_HOUR(timeout));
 }
 
 void _OnMessage(Critter& npc, Critter& player, int num, int val)
@@ -104,7 +173,14 @@ void _OnMessage(Critter& npc, Critter& player, int num, int val)
     }
 }
 
-void _OnShowCritter(Critter& guard, Critter& player)
+void _OnShowCritter(Critter& cr, Critter& target)
 {
-    GuardOnShowCritter(guard, player);
+    if(GetGroupsStatus(target, cr) == FACTION_ENEMY)
+    {
+        AttackCritter(cr, target);
+        return;
+    }
+
+    if(!_IsTrueNpc(target) && (target.Reputation[_GroupIndex(cr)] <= -2000 || (target.Reputation[_GroupIndex(cr)] < __ReputationHated && !HasFactionUniform(target, _GroupIndex(cr), UNIFORM_FULL))))
+        AttackCritter(cr, target);
 }
