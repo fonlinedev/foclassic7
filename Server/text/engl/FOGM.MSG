@@ -124,6 +124,10 @@
 {220}{}{Junktown Gizmo Raid}
 {226}{}{}
 
+# Map 22, base 230
+{230}{}{Thieves guild}
+{236}{}{gntlwin1:25, gntlwind:25, brdchir1:10, brdchirp:10, blank:30}
+
 # Map 23, base 240
 {240}{}{LA Warehouse}
 {245}{}{08vats}
@@ -164,6 +168,16 @@
 {315}{}{08vats}
 {316}{}{electri1:15, electric:15, elevator:20, elevato1:15, steam:20, steam:15}
 
+# Map 31, base 320
+{320}{}{Irwins Farm}
+{325}{}{01hub}
+{326}{}{}
+
+# Map 32, base 330
+{330}{}{Old town Raid}
+{335}{}{01hub}
+{336}{}{}
+
 # Map 33, base 340
 {340}{}{Q Cathedral Basement 2}
 {345}{}{08vats}
@@ -193,6 +207,11 @@
 {390}{}{Q Cathedral Basement 3}
 {395}{}{13carvrn}
 {396}{}{gntlwin1:25, gntlwind:25, gustwind:10, rattle:15, rattle1:15, vulture:10}
+
+# Map 39, base 400
+{400}{}{Skumpitt Raid}
+{405}{}{12junktn}
+{406}{}{}
 
 # Map 40, base 410
 {410}{}{Gun Runners}
@@ -1681,7 +1700,12 @@
 # Gizmo Casino raid, pid 13, base 113000
 {113000}{}{Gizmo Casino raid}
 {113005}{}{}
-{113010}{}{24}
+{113010}{}{6}
+
+# Irwin's Farm, pid 14, base 114000
+{114000}{}{Irwin's Farm}
+{114005}{}{Irwin's farm is a small farm outside the Hub owned by Irwin, which was forcefully overtaken by raiders.}
+{114010}{}{6}
 
 # Navarro, pid 15, base 115000
 {115000}{}{Navarro}
@@ -1740,6 +1764,16 @@
 {119101}{}{Exterior}
 {119102}{}{352}
 {119103}{}{155}
+
+# Hub Old Town Raid, pid 20, base 120000
+{120000}{}{Hub Old Town Raid}
+{120005}{}{}
+{120010}{}{6}
+
+# Skumpitt Raid, pid 21, base 121000
+{121000}{}{Skumpitt Raid}
+{121005}{}{}
+{121010}{}{6}
 
 # Ghost Farm, pid 22, base 122000
 {122000}{}{Ghost Farm}

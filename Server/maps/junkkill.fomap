@@ -2,8 +2,8 @@
 Version              4
 MaxHexX              200
 MaxHexY              200
-WorkHexX             95
-WorkHexY             88
+WorkHexX             120
+WorkHexY             73
 ScriptModule         map_junktown
 ScriptFunc           map_init
 NoLogOut             0
@@ -15544,7 +15544,7 @@ MapX                 74
 MapY                 129
 ScriptName           faction_locker
 FuncName             locker_init
-Item_Val0            89
+Item_Val0            30
 Item_Val1            25
 Item_Val2            4024
 Item_Val3            1
@@ -15580,7 +15580,7 @@ MapX                 80
 MapY                 129
 ScriptName           faction_locker
 FuncName             locker_init
-Item_Val0            89
+Item_Val0            30
 Item_Val1            25
 Item_Val2            4024
 Item_Val3            1
@@ -16112,7 +16112,7 @@ MapX                 74
 MapY                 134
 ScriptName           faction_locker
 FuncName             locker_init
-Item_Val0            89
+Item_Val0            30
 Item_Val1            25
 Item_Val2            4024
 Item_Val3            1
@@ -16578,7 +16578,7 @@ MapX                 94
 MapY                 139
 ScriptName           faction_locker
 FuncName             locker_init
-Item_Val0            89
+Item_Val0            30
 Item_Val1            100
 Item_Val2            4024
 Item_Val3            1
@@ -19877,6 +19877,8 @@ ProtoId              307
 MapX                 83
 MapY                 128
 Dir                  2
+ScriptName           trader
+FuncName             _Killian
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
@@ -19887,7 +19889,7 @@ Critter_ParamValue1  14
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  156
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  89
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -19916,7 +19918,7 @@ Critter_ParamValue1  136
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  167
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  89
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -19945,7 +19947,7 @@ Critter_ParamValue1  136
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  167
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  89
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -19974,7 +19976,7 @@ Critter_ParamValue1  136
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  167
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  89
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20003,7 +20005,7 @@ Critter_ParamValue1  136
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20032,7 +20034,7 @@ Critter_ParamValue1  14
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20061,7 +20063,7 @@ Critter_ParamValue1  25
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20089,7 +20091,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20118,7 +20120,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20147,7 +20149,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  93
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20176,7 +20178,7 @@ Critter_ParamValue1  17
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  93
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20205,7 +20207,7 @@ Critter_ParamValue1  13
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  93
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20233,7 +20235,7 @@ Critter_ParamValue1  14
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  93
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20261,7 +20263,7 @@ Critter_ParamValue1  14
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  93
+Critter_ParamValue3  33
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME
@@ -20648,7 +20650,7 @@ Critter_ParamValue1  12
 Critter_ParamIndex2  ST_BAG_ID
 Critter_ParamValue2  0
 Critter_ParamIndex3  ST_TEAM_ID
-Critter_ParamValue3  0
+Critter_ParamValue3  30
 Critter_ParamIndex4  ST_NPC_ROLE
 Critter_ParamValue4  0
 Critter_ParamIndex5  ST_REPLICATION_TIME

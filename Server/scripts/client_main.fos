@@ -141,7 +141,7 @@ bool start()
         // Recomendation message
         Message(GetMsgStr(TEXTMSG_GAME, STR_INVALID_RESOLUTION));
     }
-    Message("Welcome to FOClassic! Check out our forum for news and announcements: https://fodev.net. Thanks and have fun!");
+    Message("Welcome to FOnline Revival! This is a beta server, progress is wiped weekly basis.");
 
     // Additional dat files
 

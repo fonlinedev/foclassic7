@@ -1,0 +1,42 @@
+#include "_macros.fos"
+
+void dlg_Craps(Critter& player, Critter@ npc, string@ text)
+{
+    if(!IS_DIALOG_GENERATED(text))
+        return;
+
+    uint d1 = Random(1, 6);
+    uint d2 = Random(1, 6);
+    uint total = d1 + d2;
+    uint payout = 0;
+
+    // Come-out style single-roll / quick-table rules tuned for a 40-cap bet:
+    // 7 or 11 -> Win (80 caps: 2x bet)
+    // 12 (boxcars) -> Small win (50 caps: 1.25x bet)
+    // 2 (snake eyes) -> Craps / loss (0 caps)
+    // Any other number -> Point / no payout on instant roll (0 caps)
+    if(total == 7 || total == 11)
+    {
+        payout = 80;
+        text += "$result" + "You rolled " + total + " (" + d1 + "+" + d2 + ")! You win " + payout + " bottle caps!";
+        player.PlaySound("WINNER.ACM", true);
+        player.AddItem(PID_BOTTLE_CAPS, payout);
+    }
+    else if(total == 12)
+    {
+        payout = 50;
+        text += "$result" + "You rolled boxcars (" + d1 + "+" + d2 + ")! You win " + payout + " bottle caps!";
+        player.PlaySound("WINNER.ACM", true);
+        player.AddItem(PID_BOTTLE_CAPS, payout);
+    }
+    else if(total == 2)
+    {
+        text += "$result" + "Snake eyes (" + d1 + "+" + d2 + ")! Craps you lose.";
+        player.PlaySound("LOOSER.ACM", true);
+    }
+    else
+    {
+        text += "$result" + "You rolled " + total + " (" + d1 + "+" + d2 + "). No payout this roll.";
+        player.PlaySound("LOOSER.ACM", true);
+    }
+}

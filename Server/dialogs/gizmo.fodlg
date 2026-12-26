@@ -7,9 +7,10 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-3 1010 D _var p q_jt_kill_killian = 0 D _var p q_jt_gizmo_confession = 0 #
-4 1020 D _var p q_jt_kill_killian = 1 #
-6 1030 D _var p q_jt_gizmo_confession = 1 @
+6 1010 D _var p q_jt_gizmo_confession = 1 #
+3 1020 D _var p q_jt_stop_gizmo = 1 #
+4 1030 D _var p q_jt_kill_killian = 1 #
+3 1040 @
 2 2000 None 0 #
 0 2010 @
 3 3000 None 0 #
@@ -58,9 +59,9 @@ lang=engl
 65507 15010 @
 18 16000 None 0 #
 10 16010 #
-11 16020 #
+27 16020 #
 27 16030 #
-27 16040 @
+11 16040 @
 27 17000 None 0 #
 10 17010 #
 28 17020 #
@@ -71,14 +72,14 @@ lang=engl
 39 19000 None 0 #
 42 19010 #
 42 19020 #
-43 19030 @
+0 19030 @
 42 20000 None 0 #
-11 20010 #
+44 20010 #
 44 20020 #
-44 20030 @
+11 20030 @
 44 21000 None 0 #
 43 21010 D _var p q_jt_gizmo_confession = 1 #
-43 21020 #
+0 21020 #
 45 21030 #
 45 21040 @
 43 22000 None 0 #
@@ -118,7 +119,7 @@ lang=engl
 5 33000 None 0 #
 0 33010 @
 6 34000 None 0 #
-14 34010 #
+23 34010 #
 15 34020 #
 15 34030 #
 7 34040 @
@@ -155,7 +156,7 @@ lang=engl
 33 42010 #
 34 42020 #
 34 42030 #
-38 42040 D _param p ST_INTELLECT } 6 @
+34 42040 D _param p ST_INTELLECT } 6 @
 32 43000 None 0 #
 34 43010 #
 37 43020 @
@@ -169,11 +170,11 @@ lang=engl
 {100}{}{Gizmo}
 {200}{}{You see Gizmo, the casino owner.}
 {210}{}{This is easily the most corpulent individual you have ever seen.}
-{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
-conditions.]}
-{1010}{}{Standard, no quests active}
-{1020}{}{Kill Killian active}
-{1030}{}{get gizmo confession active}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{get gizmo confession active}
+{1020}{}{If stop gizmo is active, means player passed through get evidence}
+{1030}{}{Kill Killian active}
+{1040}{}{Standard, no quests active}
 {2000}{}{Hey, what the hell do you think you're doing? Izo, tear his arms off!}
 {2010}{}{[Done.]}
 {3000}{}{What do you want? I'm a busy man.}
@@ -223,13 +224,12 @@ less kill me.}
 {15010}{}{[Done.]}
 {16000}{}{I don't know who you are, but I don't take kindly to strangers walking into my office and accusing me of things they know nothing about.}
 {16010}{}{You're right. I'm leaving.}
-{16020}{}{[Attack]I know it all. So confess!}
-{16030}{}{Ah, but there's where you miss the point, Gizmo. I'm not accusing. I'm here to help you.}
-{16040}{}{Hey, okay, if you don't want him dead, fine. Just tryin' to be helpful.}
+{16020}{}{Ah, but there's where you miss the point, Gizmo. I'm not accusing. I'm here to help you.}
+{16030}{}{Hey, okay, if you don't want him dead, fine. Just tryin' to be helpful.}
+{16040}{}{[Attack]I know it all. So confess!}
 {17000}{}{Really? [Gizmo chuckles.] @sex@|He's||She's| gonna help me? What kinda help are we talking about?}
 {17010}{}{Nothing. Forget I brought it up.}
-{17020}{}{Easy. You sent someone to kill Killian. He failed. You need someone who can do the job .
-. . better.}
+{17020}{}{Easy. You sent someone to kill Killian. He failed. You need someone who can do the job . . . better.}
 {17030}{}{I was thinking maybe knife in the back or bullet in the head.}
 {18000}{}{And let me guess. You're that someone?}
 {18010}{}{Very good . . . For a price, of course.}
@@ -239,9 +239,9 @@ less kill me.}
 {19020}{}{Because I've been around. I've killed before.}
 {19030}{}{You can't . . . I mean you can . . . I mean . . .}
 {20000}{}{Hmm . . . all right. We can do this. But you work for me, you better know that nobody ever double-crosses Gizmo and lives to talk about it. You got me?}
-{20010}{}{[Attack]Oh, I could put one over on you . . . just no way anyone could put one 'round you.}
-{20020}{}{Of course. But first I need to know why you want him dead.}
-{20030}{}{Got it. What'cha want 'im dead for?}
+{20010}{}{Of course. But first I need to know why you want him dead.}
+{20020}{}{Got it. What'cha want 'im dead for?}
+{20030}{}{[Attack]Oh, I could put one over on you . . . just no way anyone could put one 'round you.}
 {21000}{}{Huh. That's easy. I want him dead because he cramps my business. So, will you do him for me?}
 {21010}{}{Could you say that again please . . . this time in my coat pocket?}
 {21020}{}{Well, um . . . No, I can't.}
@@ -250,8 +250,8 @@ less kill me.}
 {22000}{}{You're either real stupid . . . or a real stupid spy. Doesn't matter, because now Izo's gonna make you real dead.}
 {22010}{}{[Done.]}
 {23000}{}{Good. Return with the dog tags he wears around his neck as proof. And we never had this conversation, you don't mention this to anyone. No one double crosses me. No one.}
-{23010}{}{[Done.]}
-{23020}{}{[Done.]}
+{23010}{}{[Done, get the confession.]}
+{23020}{}{[Done, accept kill Killian.]}
 {24000}{}{Such as?}
 {24010}{}{Huh? Oh, never mind.}
 {24020}{}{Well, let's say you did try and kill Killian, and your assassin failed. That means you 
@@ -269,8 +269,7 @@ need a new one to do the job right.}
 {28020}{}{I had them, but then I lost them.}
 {28030}{}{Um . . . well . . . I . . . uh, lost them.}
 {28040}{}{What if I don't want to give them you?}
-{29000}{}{No tags, no money. You come back without the tags again and Izo gets creative with your
-anatomy. Now get out!}
+{29000}{}{No tags, no money. You come back without the tags again and Izo gets creative with your anatomy. Now get out!}
 {29010}{}{[Done.]}
 {30000}{}{[Gizmo laughs.] You know, you're a crummy liar. Now go get the tags. I don't want to see your face until you've offed Killian.}
 {30010}{}{[MANUAL: add player response/transition -> Gizmo11]}
@@ -283,8 +282,7 @@ anatomy. Now get out!}
 {32000}{}{[MANUAL: add NPC dialogue for diagram node 'Gizmo19a']}
 {32010}{}{[MANUAL: add player response/transition -> Gizmo11]}
 {32020}{}{[MANUAL: add player response/transition -> DownReactLevel]}
-{33000}{}{You're back. You know, I had to hire someone else to do your work. That didn't make me happy. In fact, Izo will show you just how unhappy I am. I hope you had a nice day. It
-was your last.}
+{33000}{}{You're back. You know, I had to hire someone else to do your work. That didn't make me happy. In fact, Izo will show you just how unhappy I am. I hope you had a nice day. It was your last.}
 {33010}{}{[Done.]}
 {34000}{}{Get your butt in here and sit down. We got some business to discuss.}
 {34010}{}{Looks like there's enough butt in here already . . .}
@@ -299,8 +297,7 @@ was your last.}
 {37000}{}{All right, [Gizmo snorts] here's the deal. Junktown, it ain't what it used to be. The only reason it's still here is because of my gambling establishment. Even so, Killian's been breathing down my neck, and I'm starting to take it personal. [Gizmo snorts] And that's where you come in, slick.}
 {37010}{}{What do you want me to do?}
 {37020}{}{If you think I'd help you, you're fat and stupid.}
-{38000}{}{What I think is you're going to take him out for me, you know? No witnesses, just in,
-over, out.}
+{38000}{}{What I think is you're going to take him out for me, you know? No witnesses, just in, over, out.}
 {38010}{}{Why don't you send one of your own goons in?}
 {38020}{}{I wouldn't work for you if you offered me all the money in this crummy place.}
 {38030}{}{Sure. I can use the money.}
@@ -325,7 +322,7 @@ over, out.}
 {42010}{}{Now we're talking.}
 {42020}{}{[Attack]Thank you, but I'd rather not.}
 {42030}{}{[Attack]No way in Hell.}
-{42040}{}{That's about what, a dollar a pound for you? Forget it.}
+{42040}{}{[Attack]That's about what, a dollar a pound for you? Forget it.}
 {43000}{}{[MANUAL: add NPC dialogue for diagram node 'Gizmo05_1']}
 {43010}{}{[MANUAL: add player response/transition -> Gizmo10]}
 {43020}{}{[MANUAL: add player response/transition -> DownReactLevel]}

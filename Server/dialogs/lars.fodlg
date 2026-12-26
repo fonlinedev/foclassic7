@@ -7,9 +7,10 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-6 1010 D _var p q_jt_stop_gizmo < 4 #
-7 1020 D _var p q_jt_stop_gizmo = 4 #
-6 1030 D _var p q_jt_stop_gizmo = 5 @
+7 1010 D _var p q_jt_stop_gizmo = 4 #
+30 1020 D _var p q_jt_skulz_gang = 5 #
+2 1030 D _param p REPUTATION_JUNKTOWN { 1000 D _var p q_jt_kill_neal = 3 #
+6 1040 @
 6 2000 None 0 #
 11 2010 D _param p ST_INTELLECT > 3 #
 12 2020 D _param p ST_INTELLECT > 3 #
@@ -36,10 +37,13 @@ lang=engl
 9 7000 None 0 #
 0 7010 R _script gizmo_raid@r_TeleportToRaid 0  @
 16 8000 None 0 #
-0 8010 R _var p q_jt_skulz_gang = 4 #
-29 8020 @
+0 8010 D _param p ST_LEVEL < 12 #
+100 8020 D _param p ST_LEVEL } 12 D _script map_junktown@d_SkumpittOpen 0  D _script dialog@d_QuestTimeoutReady 0  R _var p q_jt_skulz_gang_vinnie_side = 0 #
+101 8030 D _script dialog@d_QuestTimeoutNotReady 0  #
+0 8040 #
+29 8050 @
 2 9000 None 0 #
-0 9010 @
+65507 9010 @
 3 10000 None 0 #
 0 10010 @
 4 11000 None 0 #
@@ -89,20 +93,25 @@ lang=engl
 28 28000 None 0 #
 0 28010 @
 29 29000 None 0 #
-0 29010 R _var p q_jt_skulz_gang = 4 &
+0 29010 R _param p REPUTATION_JUNKTOWN + 50 R _param p ST_EXPERIENCE + 400 R _var p q_jt_skulz_gang = 6 @
+30 30000 None 0 #
+0 30010 R _script bust_skulls_raid@r_CompleterRaid 0  R _var p q_jt_skulz_gang = 6 @
+100 31000 None 0 #
+0 31010 R _script bust_skulls_raid@r_TeleportToRaid 0  R _script dialog@r_QuestTimeout 1 1 @
+101 32000 None 0 #
+0 32010 &
 
 [engl]
 {100}{}{Lars}
 {200}{}{You see Lars, the sergeant of the Junktown guards.}
 {210}{}{You see a heavily muscled, scarred man with a mustache.}
-{220}{}{He has scars from knife and bullet injuries. His corded muscles show a man hardened by
-adversity.}
+{220}{}{He has scars from knife and bullet injuries. His corded muscles show a man hardened by adversity.}
 {230}{}{He bears the scars of previous wounds, and looks like an old hand.}
-{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
-conditions.]}
-{1010}{}{[MANUAL: initial branch condition/greeting -> Lars00]}
-{1020}{}{finished raid}
-{1030}{}{after stop gizmo}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{finished gizmo raid}
+{1020}{}{finished bust skulls raid}
+{1030}{}{player is hated}
+{1040}{}{after stop gizmo}
 {2000}{}{Can I help you, stranger?}
 {2010}{}{So, what's there to do around here?}
 {2020}{}{Can you give me the big picture on Junktown?}
@@ -112,38 +121,31 @@ conditions.]}
 {2060}{}{Killian sent me. We're going to take Gizmo down.}
 {2070}{}{The Skulz are planning on killing Neal!}
 {2080}{}{I have testimony about the illegal activities that the Skulz were involved in.}
-{3000}{}{Plenty, so long as you stay on our good side. We got Killian Darkwaters' store, where you can do some trading. And there's Gizmo's Casino, if you're a gambler. Or if you just
-want a drink, you can head on over to the Skum Pitt. Just don't get too rowdy.}
+{3000}{}{Plenty, so long as you stay on our good side. We got Killian Darkwaters' store, where you can do some trading. And there's Gizmo's Casino, if you're a gambler. Or if you just want a drink, you can head on over to the Skum Pitt. Just don't get too rowdy.}
 {3010}{}{Done.}
 {3020}{}{Hey, I like a rowdy time!}
-{4000}{}{Me and my men here work for Killian Darkwater. We keep some order in this town, dealing
-with all of the murderers, thieves, and other scumbags who come in from the desert. If
-you want my advice, you'll also stay away from Gizmo. That fathead runs a crooked
-operation, but we just haven't been able to prove anything. He and his lackeys, the
-Skulz, are going to take the fall sometime soon, if Killian has anything to say about
-it.}
+{4000}{}{Me and my men here work for Killian Darkwater. We keep some order in this town, dealing with all of the murderers, thieves, and other scumbags who come in from the desert. If you want my advice, you'll also stay away from Gizmo. That fathead runs a crooked operation, but we just haven't been able to prove anything. He and his lackeys, the Skulz, are going to take the fall sometime soon, if Killian has anything to say about it.}
 {4010}{}{What a bummer. No fun here at all.}
 {4020}{}{Good to know that someone's keeping the peace around here. Thanks.}
 {4030}{}{So, what keeps you lawboys from just busting Gizmo and the Skulz?}
-{5000}{}{I'm the head of the guards here in Junktown. Name's Lars. For that matter, who are you,
-stranger?}
+{5000}{}{I'm the head of the guards here in Junktown. Name's Lars. For that matter, who are you, stranger?}
 {5010}{}{Killian sent me to help run Gizmo out of town.}
 {5020}{}{Buzz off, I don't have to tell you anything.}
 {5030}{}{Nevermind.}
 {6000}{}{Yes, I'm in charge of the guards here. What do you have for me?}
-{6010}{}{I have some testimony from Sherry that the Skulz are involved in some illegal
- activities.}
+{6010}{}{I have some testimony from Sherry that the Skulz are involved in some illegal  activities.}
 {6020}{}{Nothing, just checking.}
 {7000}{}{All right, let's do it.}
 {7010}{}{[Done.]}
-{8000}{}{What? Hmm. We'll see about that. I'll send some men over to ambush them when they try
-it. You gonna be there?}
-{8010}{}{No thanks, I've done my good deed for the day.}
-{8020}{}{Yes.}
+{8000}{}{What? Hmm. We'll see about that. I'll send some men over to ambush them when they try it. You gonna be there?}
+{8010}{}{[Level < 12]Yes. But I'm not well prepared yet.}
+{8020}{}{Yes. [Side with Lars]}
+{8030}{}{Yes. [Side with Lars]}
+{8040}{}{Let me get prepared first.}
+{8050}{}{[Not going anyway]No thanks, I've done my good deed for the day.}
 {9000}{}{Hey! You! We know about you, you monster!}
 {9010}{}{[Done.]}
-{10000}{}{We don't like your kind here. You've got about fifteen seconds before I blow your head
-off.}
+{10000}{}{We don't like your kind here. You've got about fifteen seconds before I blow your head off.}
 {10010}{}{[Done.]}
 {11000}{}{Wanderer, you just screwed up. We needed evidence so that we could take down Gizmo all nice and legal-like. Look, off the record, I'm happy to have that fat fuck out of the picture, but we can't condone murder. You better leave Junktown and never come back.}
 {11010}{}{[Done.]}
@@ -157,15 +159,11 @@ off.}
 {14000}{}{Well, you'd best keep yourself under control. We're a free town but we don't tolerate stepping on other people's toes. Don't cause any problems and you won't give cause for me and my men to come down on you.}
 {14010}{}{Done.}
 {14020}{}{What a stick in the mud!}
-{15000}{}{Look, buddy, my job here is to keep the peace, and if I have to break a few heads to do
-it, then a few people are going to be hurting. So just watch it.}
+{15000}{}{Look, buddy, my job here is to keep the peace, and if I have to break a few heads to do it, then a few people are going to be hurting. So just watch it.}
 {15010}{}{[Done.]}
 {16000}{}{Hey, it's our job. But it's good to know that someone appreciates it. Thanks.}
 {16010}{}{[Done.]}
-{17000}{}{Got to do it all proper like. We know that Gizmo runs a rigged operation and all, but we
-need hard evidence to bring him down. Same with the Skulz; they rough someone up, we
-bring one or two of 'em in, but nothing changes. We just don't have any direct evidence
-tying them to any of the killings or muggings.}
+{17000}{}{Got to do it all proper like. We know that Gizmo runs a rigged operation and all, but we need hard evidence to bring him down. Same with the Skulz; they rough someone up, we bring one or two of 'em in, but nothing changes. We just don't have any direct evidence tying them to any of the killings or muggings.}
 {17010}{}{Maybe I can help you with that.}
 {17020}{}{Well, good luck.}
 {18000}{}{Hell, if you think you can get some dirt on either of them, we'd appreciate the help. Killian's the one to talk to if you want to talk about Gizmo. But if you can get some info on the Skulz, just come back to me and me and the boys will take care of them.}
@@ -174,8 +172,7 @@ tying them to any of the killings or muggings.}
 {19010}{}{[Done.]}
 {20000}{}{Move along there, fella.}
 {20010}{}{[Done.]}
-{21000}{}{Look, this isn't a game. People are getting hurt here. If you find some real evidence,
-come back, but otherwise, don't waste my time!}
+{21000}{}{Look, this isn't a game. People are getting hurt here. If you find some real evidence, come back, but otherwise, don't waste my time!}
 {21010}{}{[Done.]}
 {22000}{}{Excellent. I'll pick her up for a few questions, and I'm sure that I'll get all the information that I need to put them away.}
 {22010}{}{[Done.]}
@@ -189,15 +186,19 @@ come back, but otherwise, don't waste my time!}
 {25000}{}{If you're not averse to a little skullduggery, I need someone to get some hard evidence on the Skulz, proving that they're involved in illegal activities here. Or you can talk to Killian; he might have some work for you.}
 {25010}{}{Done.}
 {26000}{}{So, you have some info on the Skulz, eh? What can you tell me?}
-{26010}{}{I've convinced one of them, Sherry, to testify that they were involved in criminal
-activity.}
+{26010}{}{I've convinced one of them, Sherry, to testify that they were involved in criminal activity.}
 {26020}{}{They're involved in some muggings and killings here.}
-{27000}{}{That's great and all, but I can't just jail them all on one person's say-so. I need hard
-evidence or inside testimony.}
+{27000}{}{That's great and all, but I can't just jail them all on one person's say-so. I need hard evidence or inside testimony.}
 {27010}{}{I've got testimony from Sherry, a former gang member.}
 {27020}{}{I'll see what I can do.}
 {28000}{}{Come back later, the Skumpitt is closed now.}
 {28010}{}{I'll be back later to join your group.}
 {29000}{}{Well, you'd best wait here so you don't get caught in the crossfire.}
-{29010}{}{Thanks, I've done my good deed for the day.}
+{29010}{}{Thanks.}
+{30000}{}{Thanks for your assistance. Junktown's a little safer now, because of your help.}
+{30010}{}{[Done.]}
+{31000}{}{Get ready.}
+{31010}{}{[Done.]}
+{32000}{}{[Instance in timeout, come back after 1 hour. . .]}
+{32010}{}{[Done.]}
 

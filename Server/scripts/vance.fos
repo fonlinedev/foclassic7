@@ -1,0 +1,72 @@
+#include "_macros.fos"
+#include "_defines.fos"
+#include "npc_common_h.fos"
+#include "trader.fos"
+#include "_vars.fos"
+
+void critter_init(Critter& critter, bool firstTime)
+{
+    _InitTrader(critter, firstTime, vanceItems, 100);
+}
+
+void _InitTrader(Critter& npc, bool firstTime, const uint[][]& stock, int barterSkill, uint minCaps = 5000, uint maxCaps = 10000)
+{
+    string key = "" + npc.Id;
+    customTraderStocks.set(key, @CustomStockHolder(stock));
+    customTraderMinCaps.set(key, int(minCaps));
+    customTraderMaxCaps.set(key, int(maxCaps));
+
+    uint[] levels = { 0, 0, 0, 0, 0, 0, 0 };
+    SetTraderLevels(npc, levels);
+    npc.SkillBase[SK_BARTER] = barterSkill;
+    _VanceTraderInit(npc, firstTime);
+
+    ResetTraderToInitial(npc, stock, minCaps, maxCaps);
+}
+
+bool _VanceOnBarter(Critter& cr, Critter& player, bool attach, uint barterCount)
+{
+    if(!attach)
+        return false;
+    GameVar@ var = GetLocalVar(LVAR_q_hub_vance, player.Id);
+    if(!valid(var))      
+        return false;    
+    
+    if(var.GetValue() == 0) {
+        cr.Say(SAY_NORM_ON_HEAD, "I have nothing to show you. . .");
+        player.Say(SAY_NETMSG, "Vance doesn't know me well, maybe I need a recomendation from someone. . .");
+        return false;
+    }
+    
+    DLog("buymod: " + GetItemBuyModifier(player, cr));
+    DLog("sellmod: " + GetItemSellModifier(player, cr));
+
+    DLog("Sending barter prices to client");
+    player.RunClientScript("_BarterInit", GetItemBuyModifier(player, cr), GetItemSellModifier(player, cr), 0, "", null /*data*/);
+    player.RunClientScript("_BarterTraderLevels", 0, 0, 0, "", GetTraderLevels(cr));
+    // set time out of 24h for trading with this npc
+    GameVar@ timeOutVar = GetUnicumVar(UVAR_quest_timeout, cr.Id, player.Id);
+    timeOutVar = AFTER(GAME_HOUR(24));
+
+    return true;
+}
+
+void _VanceTraderInit(Critter& npc, bool firstTime)
+{
+    _CritSetMode(npc, MODE_NO_STEAL);
+    _CritSetMode(npc, MODE_NO_LOOT);
+    _CritSetMode(npc, MODE_NO_DROP);
+    _CritUnsetMode(npc, MODE_NO_BARTER);
+    _CritSetExtMode(npc, MODE_EXT_TRADER);
+
+    npc.SetEvent(CRITTER_EVENT_BARTER, "_VanceOnBarter");
+
+    npc.SetBagRefreshTime(uint(-1));
+    int bag_bug = npc.GetBagRefreshTime();
+
+    // fill it with starting stuff
+    if(firstTime)
+        AddStarterItems(npc);
+
+    CreateTimeEvent(ELAPSED_TIME + TRADER_UPDATE_TIME, "e_Update", npc.Id, false);
+}

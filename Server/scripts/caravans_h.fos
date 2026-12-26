@@ -866,11 +866,12 @@ class CCaravan : ICaravan
 					int expAmount = crits[i].Stat[ST_LEVEL]*reward/10;
 					crits[i].StatBase[ST_EXPERIENCE] += expAmount;
                     if (crits[i].ReputationBase[reputationFaction] < 0)
-                        crits[i].ReputationBase[reputationFaction] = 10;
+                        crits[i].ReputationBase[reputationFaction] = 100;
                     else
-                        crits[i].ReputationBase[reputationFaction] += 10;
+                        if (crits[i].ReputationBase[reputationFaction] < 1000)
+                            crits[i].ReputationBase[reputationFaction] += 100;
                     crits[i].Say(SAY_NETMSG, "|0xFFFFFF You have gained " + expAmount + " experience points.");
-                    crits[i].Say(SAY_NETMSG, "|0xFFFFFF You have gained 10 reputation with " + GetName() + ".");
+                    crits[i].Say(SAY_NETMSG, "|0xFFFFFF You have gained 100 reputation with " + GetName() + ".");
                 }
             }
         }

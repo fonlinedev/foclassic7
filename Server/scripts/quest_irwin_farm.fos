@@ -1,0 +1,164 @@
+//
+// FOnline: 2238
+// Rotators
+//
+// quest_irwin_farm.fos
+//
+
+#include "_colors.fos"
+#include "_macros.fos"
+#include "_npc_pids.fos"
+#include "mapdata_h.fos"
+#include "utils_h.fos"
+#include "lockers_utils.fos"
+#include "ITEMPID.H"
+
+import void critter_init_aggr(Critter& mob, bool firstTime) from "mob";
+import void NpcSetLevel(Critter& npc, int level) from "parameters";
+
+#define Q_IRWIN_FARM_NOT_STARTED    (0)
+#define Q_IRWIN_FARM_STARTED        (1)
+#define Q_IRWIN_FARM_RAIDERS_KILLED    (2)
+#define Q_IRWIN_FARM_FINISHED       (3)
+#define Q_IRWIN_FARM_FAILED         (4)
+
+void r_StartIrwinFarmQuest(Critter& player, Critter@ npc)
+{
+    StartIrwinFarmQuest(player);
+}
+
+void StartIrwinFarmQuest(Critter& player)
+{
+    GameVar@ qIrwinFarm = GetLocalVar(LVAR_q_hub_irwin, player.Id);
+    if(qIrwinFarm > Q_IRWIN_FARM_NOT_STARTED)
+    {
+        return;
+    }
+
+    uint16 worldX = 0;
+    uint16 worldY = 0;
+    worldX = Random(1600, 1700);
+    worldY = Random(2050, 2150);
+   
+    array<Critter@> critters = { player };
+    uint            locId = CreateLocation(LOCATION_IrwinsFarm, worldX, worldY, critters);
+    SetRootMapData(GetLocation(locId), MAP_DATA_OWNER, player.Id);
+    
+    SetTurnBasedAvailability(GetLocation(locId));
+    
+    Location@ location = GetLocation(locId);
+    location.Color = COLOR_WM_QUEST;
+    location.Update();
+
+    GameVar@ qIrwinFarmLoc1Id = GetLocalVar(LVAR_q_hub_irwin_loc_id, player.Id);
+    qIrwinFarmLoc1Id = locId;
+
+    qIrwinFarm = Q_IRWIN_FARM_STARTED;
+
+    SetQuestGarbager(0, player.Id, locId, LVAR_q_hub_irwin, Q_IRWIN_FARM_FAILED);
+}
+
+void map_init(Map& map, bool firstTime)
+{    
+    _MapSetMode(map, MAP_MODE_NO_PVP);    
+    initLockersOnce(map);    
+}
+
+void r_DeleteLocation(Critter& critter, Critter@ npc)
+{
+    GameVar@ var = GetLocalVar(LVAR_q_hub_irwin_loc_id, critter.Id);
+    if(!valid(var)) {
+        Log("WARN: LVAR_q_hub_irwin_loc_id not found!!!");
+        return;
+    }
+    DeleteLocation(var.GetValue());
+}
+
+Critter@ GetOwner(Map& map)
+{
+    Location@ loc = map.GetLocation();
+    if(!valid(loc))
+        return null;
+    Map@ root = loc.GetMapByIndex(0);
+    if(!valid(root))
+        return null;
+    return GetCritter(root.GetData(MAP_DATA_OWNER));
+}
+
+uint GetOwnerId(Map& map)
+{
+    Location@ loc = map.GetLocation();
+    if(!valid(loc))
+        return 0;
+    Map@ root = loc.GetMapByIndex(0);
+    if(!valid(root))
+        return 0;
+    return root.GetData(MAP_DATA_OWNER);
+}
+
+void _Raider(Critter& cr, bool firstTime)
+{
+    critter_init_aggr(cr, firstTime);
+    cr.SetEvent(CRITTER_EVENT_DEAD, "_RaiderDead");
+    if(firstTime)
+    {
+        NpcSetLevel(cr, 5);
+
+        Map@ map = cr.GetMap();
+        if(valid(map))
+            map.SetData(MAP_DATA_RAIDERS, map.GetData(MAP_DATA_RAIDERS) + 1);
+    }
+}
+
+void _RaiderDead(Critter& cr, Critter@ killer)
+{
+    Map@ map = cr.GetMap();
+    if(!valid(map))
+        return;
+
+    int count = map.GetData(MAP_DATA_RAIDERS);
+    count--;
+    map.SetData(MAP_DATA_RAIDERS, count);
+
+    if(count == 0)
+    {
+        uint ownerId = GetOwnerId(map);
+        if(ownerId == 0)
+        {
+            Log("WARN: quest_irwin_farm owner id is 0 on map " + map.Id);
+            return;
+        }
+
+        GameVar@ var = GetLocalVar(LVAR_q_hub_irwin, ownerId);
+        if(valid(var))
+            var = Q_IRWIN_FARM_RAIDERS_KILLED;
+    }
+}
+
+// First init the lockers, only run once.
+void initLockersOnce(Map@ map)
+{    
+    if(!valid(map))
+    {
+        Log("initLockersOnce failed, map not found.");
+        return;
+    }
+    array<Item@> lockers;
+    uint count = map.GetItemsByType(ITEM_TYPE_CONTAINER, lockers);
+    if(count == 0)
+    {
+        Log("No lockers found on this map.");
+        return;
+    }
+    uint[] LOCKER_PROTECTED_ITEMS = {};
+        
+    LockerLoot@[] Locker0;
+    Locker0.insertLast(LockerLoot(PID_10MM_JHP, uint(Random(10, 60)))); 
+    Locker0.insertLast(LockerLoot(PID_STIMPAK, 2));
+    ResetLockerLoot(lockers[0], LOCKER_PROTECTED_ITEMS, Locker0);
+        
+    LockerLoot@[] Locker1;
+    Locker1.insertLast(LockerLoot(PID_STIMPAK, 2));
+    ResetLockerLoot(lockers[1], LOCKER_PROTECTED_ITEMS, Locker1);
+    
+}

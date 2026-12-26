@@ -2,8 +2,8 @@
 Version              4
 MaxHexX              200
 MaxHexY              200
-WorkHexX             111
-WorkHexY             140
+WorkHexX             103
+WorkHexY             138
 ScriptModule         -
 ScriptFunc           -
 NoLogOut             1
@@ -12479,6 +12479,8 @@ ProtoId              20
 MapX                 108
 MapY                 117
 Dir                  5
+ScriptName           peasant_random
+FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
@@ -14850,14 +14852,8 @@ MapY                 160
 
 MapObjType           2
 ProtoId              3853
-MapX                 114
-MapY                 152
-Scenery_ToDir        5
-
-MapObjType           2
-ProtoId              3853
-MapX                 123
-MapY                 150
+MapX                 90
+MapY                 142
 Scenery_ToDir        5
 
 MapObjType           2
@@ -14980,7 +14976,7 @@ Critter_ParamValue5  -1
 Critter_ParamIndex6  ST_FACTION_RANK
 Critter_ParamValue6  1
 Critter_ParamIndex7  ST_FACTION_MODE
-Critter_ParamValue7  0
+Critter_ParamValue7  1
 Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
 Critter_ParamValue8  9
 Critter_ParamIndex9  ST_LEVEL
@@ -14991,11 +14987,13 @@ ProtoId              17
 MapX                 124
 MapY                 103
 Dir                  2
+ScriptName           peasant_random
+FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  1735
+Critter_ParamValue0  1734
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  25
 Critter_ParamIndex2  ST_BAG_ID
@@ -15020,6 +15018,8 @@ ProtoId              17
 MapX                 104
 MapY                 125
 Dir                  1
+ScriptName           peasant_random
+FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
@@ -15055,7 +15055,7 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  1734
+Critter_ParamValue0  1735
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  18
 Critter_ParamIndex2  ST_BAG_ID
@@ -15147,7 +15147,7 @@ Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  1760
+Critter_ParamValue0  1735
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  12
 Critter_ParamIndex2  ST_BAG_ID
@@ -15172,11 +15172,13 @@ ProtoId              168
 MapX                 109
 MapY                 122
 Dir                  3
+ScriptName           peasant_random
+FuncName             critter_init
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  1760
+Critter_ParamValue0  1734
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  22
 Critter_ParamIndex2  ST_BAG_ID
@@ -17309,12 +17311,6 @@ MapX                 63
 MapY                 59
 
 MapObjType           2
-ProtoId              3853
-MapX                 132
-MapY                 150
-Scenery_ToDir        5
-
-MapObjType           2
 ProtoId              4020
 MapX                 112
 MapY                 165
@@ -17400,8 +17396,8 @@ Scenery_ToDir        5
 
 MapObjType           2
 ProtoId              3853
-MapX                 109
-MapY                 155
+MapX                 89
+MapY                 147
 
 MapObjType           0
 ProtoId              5008
@@ -17428,7 +17424,7 @@ Critter_ParamValue5  -1
 Critter_ParamIndex6  ST_FACTION_RANK
 Critter_ParamValue6  1
 Critter_ParamIndex7  ST_FACTION_MODE
-Critter_ParamValue7  0
+Critter_ParamValue7  1
 Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
 Critter_ParamValue8  131
 Critter_ParamIndex9  ST_LEVEL
@@ -17751,8 +17747,8 @@ ProtoId              400
 MapX                 96
 MapY                 147
 Dir                  3
-ScriptName           junktown_guard
-FuncName             critter_init_raid
+ScriptName           gizmo_raid
+FuncName             _JTGuard
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
@@ -17771,7 +17767,7 @@ Critter_ParamValue5  -1
 Critter_ParamIndex6  ST_FACTION_RANK
 Critter_ParamValue6  0
 Critter_ParamIndex7  ST_FACTION_MODE
-Critter_ParamValue7  0
+Critter_ParamValue7  1
 Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
 Critter_ParamValue8  12
 Critter_ParamIndex9  ST_LEVEL
@@ -17782,13 +17778,13 @@ ProtoId              238
 MapX                 97
 MapY                 152
 Dir                  4
-ScriptName           junktown_guard
-FuncName             critter_init_raid
+ScriptName           gizmo_raid
+FuncName             _JTGuard
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  1700
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  13
 Critter_ParamIndex2  ST_BAG_ID
@@ -17802,7 +17798,7 @@ Critter_ParamValue5  -1
 Critter_ParamIndex6  ST_FACTION_RANK
 Critter_ParamValue6  0
 Critter_ParamIndex7  ST_FACTION_MODE
-Critter_ParamValue7  0
+Critter_ParamValue7  1
 Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
 Critter_ParamValue8  44
 Critter_ParamIndex9  ST_LEVEL
@@ -17813,13 +17809,13 @@ ProtoId              238
 MapX                 98
 MapY                 145
 Dir                  2
-ScriptName           junktown_guard
-FuncName             critter_init_raid
+ScriptName           gizmo_raid
+FuncName             _JTGuard
 Critter_Cond         1
 Critter_Anim1        0
 Critter_Anim2        0
 Critter_ParamIndex0  ST_DIALOG_ID
-Critter_ParamValue0  0
+Critter_ParamValue0  1700
 Critter_ParamIndex1  ST_AI_ID
 Critter_ParamValue1  13
 Critter_ParamIndex2  ST_BAG_ID
@@ -17833,7 +17829,7 @@ Critter_ParamValue5  -1
 Critter_ParamIndex6  ST_FACTION_RANK
 Critter_ParamValue6  0
 Critter_ParamIndex7  ST_FACTION_MODE
-Critter_ParamValue7  0
+Critter_ParamValue7  1
 Critter_ParamIndex8  ST_OVERRIDE_CRTYPE
 Critter_ParamValue8  44
 Critter_ParamIndex9  ST_LEVEL
@@ -17859,8 +17855,8 @@ Scenery_ToEntire     13
 
 MapObjType           2
 ProtoId              3853
-MapX                 119
-MapY                 122
+MapX                 118
+MapY                 119
 Scenery_ToEntire     21
 
 MapObjType           2
@@ -17891,32 +17887,26 @@ Scenery_ToEntire     23
 
 MapObjType           2
 ProtoId              3853
-MapX                 115
-MapY                 123
+MapX                 112
+MapY                 121
 Scenery_ToEntire     22
 
 MapObjType           2
 ProtoId              3853
-MapX                 127
-MapY                 147
+MapX                 85
+MapY                 139
 Scenery_ToDir        5
 
 MapObjType           2
 ProtoId              3853
-MapX                 117
-MapY                 149
+MapX                 81
+MapY                 133
 Scenery_ToDir        5
 
 MapObjType           2
 ProtoId              3853
-MapX                 109
-MapY                 150
-Scenery_ToDir        5
-
-MapObjType           2
-ProtoId              3853
-MapX                 119
-MapY                 131
+MapX                 132
+MapY                 128
 Scenery_ToEntire     24
 
 

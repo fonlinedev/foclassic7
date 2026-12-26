@@ -12,7 +12,8 @@ lang=engl
 38 1030 D _var p q_shady_radscorpions < 3 D _var p q_shady_radscorpions } 1 #
 3 1040 D _var p q_shady_tandi = 0 D _var p q_shady_radscorpions = 3 D _var p q_shady_antidote = 1 D _script map_shadysands@d_TandiNotFollower 0  #
 4 1050 D _var p q_shady_tandi } 1 D _var p q_shady_tandi < 6 D _script map_shadysands@d_TandiNotFollower 0  #
-6 1060 D _script map_shadysands@d_TandiFollower 0  @
+6 1060 D _script map_shadysands@d_TandiFollower 0  #
+12 1070 @
 12 2000 None 0 #
 28 2010 D _param p ST_INTELLECT } 3 #
 48 2020 D _param p ST_INTELLECT } 3 #
@@ -253,6 +254,7 @@ conditions.]}
 {1040}{}{Begin Tandi Quest}
 {1050}{}{Tandi quest in progress}
 {1060}{}{Tandi rescue completed}
+{1070}{}{fallback}
 {2000}{}{Greetings, wanderer. Please do not be offended if the gentlefolk about seem rude. As Dharma said, 'Tough times tan the human hide.' Your business in Shady Sands might be?@@Greetings. Your business in Shady Sands might be?@@We don't take to strangers much. Your business in Shady Sands?}
 {2010}{}{I'm from a small village west of here. I'm just exploring and mean you no harm.}
 {2020}{}{What's it to you?}

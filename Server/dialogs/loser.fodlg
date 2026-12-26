@@ -1,0 +1,22 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 &
+
+[engl]
+{100}{}{Loser}
+{200}{}{You see a loser.}
+{1000}{}{Predialogue installations}
+{1010}{}{default}
+{2000}{}{@sex@|Please, mister, give me some food.||Please, ma'am, give me some food.|}
+{100000001}{}{I really wish I could find some food around here.}
+{100000002}{}{I am starving!}
+{100000003}{}{I will work for food.@@Foooood . . . give food now!}
+

@@ -36,7 +36,7 @@ uint GetBasePrice(uint pid)
        //if(!found)
        //	Message("ERROR: Couldn't obtain base price for an item pid: " + pid);
      */
-    return GetProtoItem(pid).Cost;     // cost;
+    return GetCustomBaseCost(pid, GetProtoItem(pid).Cost);     // cost;
 }
 #endif
 
@@ -56,6 +56,23 @@ uint GetTraderMod(Critter& trader, uint16 pid)
     return 100 - 20 * ABS(appsum);
 }
 
+uint GetCustomBaseCost(uint16 pid, uint defaultCost)
+{
+    switch(pid)
+    {
+    case PID_FIRST_AID_BOOK:      return 1600;
+    case PID_SCOUT_HANDBOOK:      return 1625;
+    case PID_BIG_BOOK_OF_SCIENCE: return 1650;
+    case PID_DEANS_ELECTRONICS:   return 1675;
+    case PID_GUNS_AND_BULLETS:    return 1700;
+    case PID_BARTER_BOOK:         return 1725;
+    case PID_CHEMISTRY_MANUAL:    return 1775;
+    case PID_TECHNICAL_MANUAL:    return 1800;
+    default:                      break;
+    }
+    return defaultCost;
+}
+
 uint GetItemCost(Item& item, Critter& cr, Critter& trader, bool sell)
 {
     if(cr.IsPlayer() && (trader.IsPlayer()))     // Player-to-player trade
@@ -72,7 +89,7 @@ uint GetItemCost(Item& item, Critter& cr, Critter& trader, bool sell)
     uint ammocost = 0;
     uint tradermod = 100;
     uint tradermodammo = 100;
-    uint cost = item.Proto.Cost;
+    uint cost = GetCustomBaseCost(pid, item.Proto.Cost);
 
     // stuff with base price 0 will always cost 0
     if(cost == 0 && sell)
@@ -173,7 +190,7 @@ uint GetItemCostPlain(Item& item, Critter& cr, Critter& trader)
     uint ammocost = 0;
     uint tradermod = 100;
     uint tradermodammo = 100;
-    uint cost = item.Proto.Cost;
+    uint cost = GetCustomBaseCost(item.GetProtoId(), item.Proto.Cost);
 
     if(item.IsDeteriorable())
         //cost = (cost * (MAX_DETERIORATION - item.Deterioration)) / MAX_DETERIORATION;

@@ -1,0 +1,83 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 R _script dialog@r_SkillRoll 2 214 3 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+4 3010 #
+5 3020 #
+6 3030 #
+7 3040 #
+8 3050 @
+4 4000 None 0 #
+7 4010 #
+9 4020 #
+10 4030 @
+7 5000 None 0 #
+0 5010 @
+9 6000 None 0 #
+0 6010 #
+12 6020 @
+12 7000 None 0 #
+0 7010 #
+13 7020 @
+13 8000 None 0 #
+0 8010 @
+10 9000 None 0 #
+0 9010 @
+5 10000 None 0 #
+0 10010 @
+6 11000 None 0 #
+0 11010 #
+11 11020 @
+11 12000 None 0 #
+0 12010 @
+8 13000 None 0 #
+0 13010 &
+
+[engl]
+{100}{}{Slappy}
+{200}{}{You see Slappy.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Slappy10]}
+{2000}{}{Why is the wind? Why why why why why.}
+{2010}{}{[Done.]}
+{3000}{}{Oooh, pretty, pretty stuff. Why is the moon?}
+{3010}{}{Uh, I talked with Harold. The Deathclaw sounds pretty nasty. What can you tell me about it?}
+{3020}{}{Beth told me to talk to you about the Deathclaw.}
+{3030}{}{What do you do around here?}
+{3040}{}{What's your problem?}
+{3050}{}{Moon Big, me like Moon!}
+{4000}{}{Deathclaw, Deathclaw, Dah Dah Deathclaw.}
+{4010}{}{What's your problem?}
+{4020}{}{Come on, what do you know about the Deathclaw?}
+{4030}{}{Don't make me pound it out of you!}
+{5000}{}{Problems are like Soup Bowls, wide and shallow.}
+{5010}{}{That's more like your mind.}
+{6000}{}{Deathclaw scary, really scary. Looks neat though. Wanna' see it?}
+{6010}{}{Hell no!}
+{6020}{}{You can take me to the Deathclaw?}
+{7000}{}{Yeah, Deathclaw, Deathclaw, going to see the Deathclaw.}
+{7010}{}{Ah, nevermind. You take care, now.}
+{7020}{}{Just shut up and take me there.}
+{8000}{}{Let's play Global Thermo-Nuclear War. @@Where's my blankie!?!}
+{8010}{}{[Done.]}
+{9000}{}{Pound and Pound, and Pound and Pound.}
+{9010}{}{[Done.]}
+{10000}{}{Beth, Beth, shoo sha Beth. Like Harold, you talk Harold. Harold tell you story. Slappy help then.}
+{10010}{}{OK, I'll go talk to Harold first.}
+{11000}{}{Do, I, do, then you do, then we all do.}
+{11010}{}{You're a loony.}
+{11020}{}{No really, what do you do.}
+{12000}{}{I do this, then I do that. You see Harold? Harold's fun, his hair falls out, falls in the wind. There it goes... wind, wind.}
+{12010}{}{Whatever.}
+{13000}{}{All bright, it's all bright, the bright comes down, and then we are doomed.}
+{13010}{}{Ahh.}
+

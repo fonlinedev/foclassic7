@@ -1,0 +1,201 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+12 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
+8 1020 D _var p name_mem_npc_player = 1 @
+2 2000 None 0 #
+3 2010 #
+4 2020 #
+5 2030 #
+6 2040 #
+7 2050 #
+8 2060 #
+9 2070 #
+10 2080 @
+3 3000 None 0 #
+11 3010 @
+11 4000 None 0 #
+0 4010 @
+4 5000 None 0 #
+0 5010 @
+5 6000 None 0 #
+11 6010 @
+6 7000 None 0 #
+0 7010 #
+12 7020 #
+13 7030 #
+13 7040 @
+12 8000 None 0 #
+22 8010 #
+16 8020 @
+15 9000 None 0 #
+22 9010 @
+22 10000 None 0 #
+23 10010 #
+25 10020 #
+17 10030 #
+26 10040 #
+27 10050 @
+23 11000 None 0 #
+22 11010 @
+25 12000 None 0 #
+22 12010 @
+17 13000 None 0 #
+14 13010 @
+14 14000 None 0 #
+0 14010 #
+13 14020 #
+13 14030 #
+17 14040 #
+18 14050 #
+19 14060 #
+20 14070 #
+21 14080 @
+13 15000 None 0 #
+0 15010 @
+18 16000 None 0 #
+14 16010 @
+19 17000 None 0 #
+14 17010 @
+20 18000 None 0 #
+14 18010 @
+21 19000 None 0 #
+14 19010 @
+26 20000 None 0 #
+22 20010 @
+27 21000 None 0 #
+0 21010 @
+16 22000 None 0 #
+23 22010 #
+24 22020 #
+25 22030 #
+17 22040 #
+26 22050 #
+27 22060 @
+24 23000 None 0 #
+22 23010 @
+7 24000 None 0 #
+0 24010 @
+8 25000 None 0 #
+14 25010 @
+9 26000 None 0 #
+14 26010 @
+10 27000 None 0 #
+14 27010 @
+28 28000 None 0 &
+
+[engl]
+{100}{}{Fry}
+{200}{}{You see Deputy Fry.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> FryDialog]}
+{1020}{}{second time}
+{2000}{}{Pfffftttt . . . Chrrrr . . .}
+{2010}{}{[MANUAL: add player response/transition -> Fry11]}
+{2020}{}{[MANUAL: add player response/transition -> Fry12]}
+{2030}{}{[MANUAL: add player response/transition -> Fry13]}
+{2040}{}{[MANUAL: add player response/transition -> Fry00]}
+{2050}{}{[MANUAL: add player response/transition -> Fry10]}
+{2060}{}{[MANUAL: add player response/transition -> Fry14]}
+{2070}{}{[MANUAL: add player response/transition -> Fry15]}
+{2080}{}{[MANUAL: add player response/transition -> Fry16]}
+{3000}{}{Murdering animal!}
+{3010}{}{[MANUAL: add player response/transition -> FryCombat]}
+{4000}{}{[MANUAL: add NPC dialogue for diagram node 'FryCombat']}
+{4010}{}{[Done.]}
+{5000}{}{I can't believe the Sheriff's dead . . .}
+{5010}{}{[MANUAL: add player response/transition -> FryEnd]}
+{6000}{}{There you are, you thieving little snake! I almost didn’t recognize you. Guards!}
+{6010}{}{[MANUAL: add player response/transition -> FryCombat]}
+{7000}{}{I’ve been hoping to run into you, child killer. I hope your stay isn’t long. I’ll be playing close attention to you while you’re here. Keep your nose clean in my city, I’m just dying for an excuse to get rid of scum like you.}
+{7010}{}{Nice to meet you. Bye.}
+{7020}{}{What is this place?}
+{7030}{}{Wug.}
+{7040}{}{Ack!}
+{8000}{}{Oh, a newcomer! Welcome to the Hub! You've reached the biggest city on the coast. Heck, maybe the biggest city in the world for all we know. I thought you were part of the caravan, did you come in with them?}
+{8010}{}{Yes.}
+{8020}{}{No.}
+{9000}{}{I’m not surprised. Most of the new members of our city come in with the caravans, even
+with the missing caravans we’ve had. It’s a fine city but be careful who you associate
+with. People like Decker and his thugs can get you into a lot of trouble.}
+{9010}{}{[MANUAL: add player response/transition -> Fry05]}
+{10000}{}{I’m not surprised. Most of the new members of our city come in with the caravans, even with the missing caravans we’ve had. It’s a fine city but be careful who you associate with. People like Decker and his thugs can get you into a lot of trouble.}
+{10010}{}{Who's Decker?}
+{10020}{}{What was that about missing caravans?}
+{10030}{}{Where can I make some money?}
+{10040}{}{Do you know where I could find a Water Chip? My vault's chip malfunctioned, and we need
+another immediately.}
+{10050}{}{That's it, thanks.}
+{11000}{}{He owns the Maltese Falcon in the merchant market, but I wouldn’t associate with him if
+you want to stay out of trouble. He’s nothing but a murdering animal, but the Sheriff
+won’t let me arrest him without proof.}
+{11010}{}{Tell me more about . . .}
+{12000}{}{It’s a tragedy really. Some caravans have turned up missing. Butch over at the Far Go Traders is offering a reward for information or something. You should check at the merchant market if you’re interested.}
+{12010}{}{Tell me more about . . .}
+{13000}{}{Why that would be in the Merchant Market, a few miles south of here. Two of the caravan houses are located there, the third is further south. I’d recommend the Far Go Traders.
+They pay well and they're not too crazy.}
+{13010}{}{Tell me more about . . .}
+{14000}{}{What do you want to know?}
+{14010}{}{Bye.}
+{14020}{}{Garro?}
+{14030}{}{Ooga.}
+{14040}{}{Where's there work around here?}
+{14050}{}{Do you know where I could find a Water Chip? My vault's chip malfunctioned, and we need
+ another immediately.}
+{14060}{}{I have a crime to report!}
+{14070}{}{Do you have a hospital, I'm injured.}
+{14080}{}{Where are the shops?}
+{15000}{}{I’m sorry, I don’t understand. Maybe you need healing? The Children of the Cathedral are
+south. Head straight down past the Merchant Market down to the Water Merchants. They’re
+right next to the Water Merchants.}
+{15010}{}{Bye.}
+{16000}{}{Water Chip? Well, I've never heard of one. If it has to do with water, though, you
+should talk to the Water Merchants. Their headquarters are located further south, past
+the Downtown area.}
+{16010}{}{Tell me more about . . .}
+{17000}{}{Really? I, uh, you should talk to the Sheriff. I can’t leave my post right now. I’ve got to . . . uh, fend off any raiders that might come. Plus, I’m not very good with reports.}
+{17010}{}{Tell me more about . . .}
+{18000}{}{Oh, sorry. I hadn’t noticed. The Children run the Hospital next to the Water Merchants. Go south past the Merchant market and you’ll see it just northwest of the Water Merchants. I hope everything goes okay.}
+{18010}{}{Tell me more about . . .}
+{19000}{}{That’s hard to miss. It’s by far the busiest part of town. The Merchant Market is a few
+miles south of here. You’ll be most interested in the northern section, that’s where
+most of our locals buy and sell to the public.}
+{19010}{}{Tell me more about . . .}
+{20000}{}{Water Chip? Well, I've never heard of one. If it has to do with water, though, you
+should talk to the Water Merchants. Their headquarters are located further south, past
+the Downtown area.}
+{20010}{}{[MANUAL: add player response/transition -> Fry05]}
+{21000}{}{No problem. Believe it or not, our city is quite safe and our police are all very highly
+trained peace keepers. You shouldn’t have any problems, just avoid the Maltese Falcon.}
+{21010}{}{[MANUAL: add player response/transition -> FryEnd]}
+{22000}{}{That’s surprising. It’s been pretty rough out there, especially with the missing
+caravans. But you’re safe now, just stay away from the Maltese Falcon. They're a bunch
+of trouble makers, Decker and his crew.}
+{22010}{}{Who's Decker?}
+{22020}{}{Yeah, well . . . I'm pretty rough.}
+{22030}{}{What was that about missing caravans?}
+{22040}{}{Where can I make some money?}
+{22050}{}{Do you know where I could find a Water Chip? My vault's chip malfunctioned, and we need
+another immediately.}
+{22060}{}{That's it, thanks.}
+{23000}{}{If you say so. So, did you have any other questions?}
+{23010}{}{[MANUAL: add player response/transition -> Fry05]}
+{24000}{}{I'm still watching you, child killer.}
+{24010}{}{[MANUAL: add player response/transition -> FryEnd]}
+{25000}{}{@sex@|Hello again. I hope you like our town. A nice young man such as yourself, is always
+welcome. If you should decide to stay, I’m sure you would make a valuable addition to
+the Hub.||Hello again. I hope you like our town. A lovely lady such as yourself, is always welcome. If you should decide to stay, I’m sure you would make a valuable addition to the Hub.|}
+{25010}{}{Tell me more about . . .}
+{26000}{}{Hello again. What can I do for you?}
+{26010}{}{Tell me more about . . .}
+{27000}{}{Yes? I don't have all day. I'm trying to watch the front gate.}
+{27010}{}{[MANUAL: add player response/transition -> Fry17]}
+{28000}{}{Hello friend, Deputy Tony Fry at your service.}
+

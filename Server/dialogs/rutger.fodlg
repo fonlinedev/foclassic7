@@ -1,0 +1,644 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+5 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
+6 1020 D _var p name_mem_npc_player = 1 @
+2 2000 None 0 #
+0 2010 #
+0 2020 #
+13 2030 #
+13 2040 #
+13 2050 #
+34 2060 @
+13 3000 None 0 #
+0 3010 @
+14 4000 None 0 #
+32 4010 #
+33 4020 #
+34 4030 @
+32 5000 None 0 #
+0 5010 @
+33 6000 None 0 #
+0 6010 @
+34 7000 None 0 #
+57 7010 R _var p q_hub_fargotraders_caravan_job = 1 #
+58 7020 @
+57 8000 None 0 #
+0 8010 @
+58 9000 None 0 #
+0 9010 @
+3 10000 None 0 #
+0 10010 #
+0 10020 #
+14 10030 #
+15 10040 #
+16 10050 #
+16 10060 #
+16 10070 @
+15 11000 None 0 #
+0 11010 @
+16 12000 None 0 #
+0 12010 @
+4 13000 None 0 #
+17 13010 #
+18 13020 #
+18 13030 #
+19 13040 #
+0 13050 #
+20 13060 @
+17 14000 None 0 #
+0 14010 #
+35 14020 #
+35 14030 @
+35 15000 None 0 #
+38 15010 #
+38 15020 #
+0 15030 #
+59 15040 @
+18 16000 None 0 #
+36 16010 #
+37 16020 #
+38 16030 #
+39 16040 #
+40 16050 @
+36 17000 None 0 #
+0 17010 @
+37 18000 None 0 #
+60 18010 #
+61 18020 @
+60 19000 None 0 #
+75 19010 #
+76 19020 @
+75 20000 None 0 #
+0 20010 @
+76 21000 None 0 #
+0 21010 @
+61 22000 None 0 #
+0 22010 @
+38 23000 None 0 #
+0 23010 R _script dialog@r_TeleportToMap 2 12 11 @
+39 24000 None 0 #
+0 24010 @
+40 25000 None 0 #
+0 25010 @
+59 26000 None 0 #
+0 26010 #
+74 26020 @
+74 27000 None 0 #
+19 27010 #
+0 27020 @
+19 28000 None 0 #
+38 28010 #
+38 28020 #
+0 28030 #
+41 28040 @
+41 29000 None 0 #
+0 29010 #
+62 29020 @
+62 30000 None 0 #
+18 30010 #
+18 30020 #
+0 30030 #
+24 30040 @
+24 31000 None 0 #
+49 31010 @
+49 32000 None 0 #
+0 32010 @
+20 33000 None 0 #
+42 33010 #
+43 33020 @
+42 34000 None 0 #
+0 34010 @
+43 35000 None 0 #
+0 35010 @
+5 36000 None 0 #
+17 36010 D _param p ST_INTELLECT } 3 #
+38 36020 D _param p ST_INTELLECT } 3 #
+34 36030 D _param p ST_INTELLECT } 3 D _var p q_hub_fargotraders_caravan_job = 0 #
+19 36040 D _param p ST_INTELLECT } 3 #
+0 36050 D _param p ST_INTELLECT } 3 #
+20 36060 D _param p ST_INTELLECT < 3 @
+6 37000 None 0 #
+17 37010 D _param p ST_INTELLECT } 3 #
+34 37020 D _param p ST_INTELLECT } 3 #
+34 37030 D _param p ST_INTELLECT } 3 #
+19 37040 D _param p ST_INTELLECT } 3 #
+0 37050 D _param p ST_INTELLECT } 3 #
+20 37060 D _param p ST_INTELLECT < 3 @
+7 38000 None 0 #
+0 38010 @
+8 39000 None 0 #
+0 39010 #
+21 39020 @
+21 40000 None 0 #
+44 40010 #
+45 40020 #
+46 40030 #
+47 40040 @
+44 41000 None 0 #
+63 41010 #
+64 41020 #
+65 41030 #
+66 41040 @
+63 42000 None 0 #
+77 42010 #
+78 42020 @
+77 43000 None 0 #
+0 43010 #
+64 43020 #
+89 43030 @
+64 44000 None 0 #
+0 44010 #
+0 44020 #
+0 44030 #
+67 44040 #
+67 44050 @
+67 45000 None 0 #
+81 45010 @
+81 46000 None 0 #
+0 46010 @
+89 47000 None 0 #
+0 47010 @
+78 48000 None 0 #
+0 48010 @
+65 49000 None 0 #
+79 49010 #
+80 49020 @
+79 50000 None 0 #
+64 50010 #
+78 50020 @
+80 51000 None 0 #
+0 51010 @
+66 52000 None 0 #
+0 52010 @
+45 53000 None 0 #
+63 53010 #
+64 53020 #
+65 53030 #
+66 53040 @
+46 54000 None 0 #
+0 54010 #
+0 54020 #
+67 54030 #
+67 54040 @
+47 55000 None 0 #
+63 55010 #
+64 55020 #
+65 55030 #
+66 55040 @
+9 56000 None 0 #
+22 56010 #
+14 56020 #
+23 56030 @
+22 57000 None 0 #
+0 57010 @
+23 58000 None 0 #
+48 58010 #
+15 58020 @
+48 59000 None 0 #
+0 59010 @
+10 60000 None 0 #
+0 60010 #
+24 60020 #
+25 60030 #
+26 60040 @
+25 61000 None 0 #
+50 61010 #
+51 61020 @
+50 62000 None 0 #
+11 62010 @
+11 63000 None 0 #
+27 63010 @
+27 64000 None 0 #
+0 64010 #
+52 64020 #
+53 64030 #
+54 64040 #
+55 64050 @
+52 65000 None 0 #
+68 65010 #
+69 65020 @
+68 66000 None 0 #
+82 66010 #
+83 66020 @
+82 67000 None 0 #
+27 67010 @
+83 68000 None 0 #
+27 68010 @
+69 69000 None 0 #
+27 69010 @
+53 70000 None 0 #
+70 70010 #
+71 70020 @
+70 71000 None 0 #
+27 71010 @
+71 72000 None 0 #
+84 72010 #
+85 72020 #
+86 72030 @
+84 73000 None 0 #
+27 73010 @
+85 74000 None 0 #
+27 74010 @
+86 75000 None 0 #
+27 75010 @
+54 76000 None 0 #
+27 76010 @
+55 77000 None 0 #
+27 77010 @
+51 78000 None 0 #
+0 78010 @
+26 79000 None 0 #
+0 79010 @
+12 80000 None 0 #
+0 80010 #
+28 80020 #
+29 80030 #
+30 80040 #
+31 80050 #
+22 80060 @
+28 81000 None 0 #
+0 81010 @
+29 82000 None 0 #
+0 82010 @
+30 83000 None 0 #
+11 83010 @
+31 84000 None 0 #
+56 84010 #
+32 84020 @
+56 85000 None 0 #
+0 85010 #
+72 85020 #
+73 85030 @
+72 86000 None 0 #
+73 86010 #
+87 86020 #
+88 86030 @
+73 87000 None 0 #
+0 87010 @
+87 88000 None 0 #
+0 88010 #
+73 88020 @
+88 89000 None 0 #
+0 89010 &
+
+[engl]
+{100}{}{Rutger}
+{200}{}{You see Rutger.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Rutger58]}
+{1020}{}{[MANUAL: initial branch condition/greeting -> Rutger73]}
+{2000}{}{Hey! I heard you killed the bastard in charge of those mutants. Good going. You probably saved the lives of everyone in the Hub; but I wonder where they were coming from.}
+{2010}{}{All in a day's work. See ya!}
+{2020}{}{Yeah, I kicked ass. Oops. I mean...Gruk Chak!}
+{2030}{}{Yeah! More things to kill! I wonder where they're hiding.}
+{2040}{}{Yes, I must cleanse the area completely of the Master's evil work. I wonder where they
+are hiding.}
+{2050}{}{You're right! I wonder where they are hiding.}
+{2060}{}{I need some cash. Got any jobs?}
+{3000}{}{Well, I heard that some people saw some scattered groups of mutants way up to the
+northwest. Way passed the Brotherhood of Steel.}
+{3010}{}{[Done.]}
+{4000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger55a']}
+{4010}{}{[MANUAL: add player response/transition -> Rutger71]}
+{4020}{}{[MANUAL: add player response/transition -> Rutger67]}
+{4030}{}{[MANUAL: add player response/transition -> Rutger62]}
+{5000}{}{Of course! You don’t need to talk to me. Just talk to our caravan driver.}
+{5010}{}{[Done.]}
+{6000}{}{You’ve got to be joking? I may be very grateful for what you’ve done, but I’m afraid that doesn’t change the past. I think you should leave.
+---
+Didn’t you hear me? We won’t hire you. Please leave.}
+{6010}{}{[Done.]}
+{7000}{}{Sure, we could use you in one of our caravans. Do you do guard work? The pay’s standard, 400 hubbucks. Interested?}
+{7010}{}{Sure}
+{7020}{}{Nope.}
+{8000}{}{Great, just talk to our caravan driver by the Hub entrance to see when the next caravan’s scheduled to leave. Just as long as you do a good job our drivers will hire you.}
+{8010}{}{[Done.]}
+{9000}{}{Okay, but let me know if you change your mind. Most of the time it’s easy money.}
+{9010}{}{[Done.]}
+{10000}{}{Hey, I heard you destroyed some base where all those damn mutants were hanging out! Good
+job! Too bad you couldn't track down their leader.}
+{10010}{}{All in a day's work. See ya!}
+{10020}{}{Yea, I kicked ass. Oops. I mean...Gruk Chak!}
+{10030}{}{I need some cash first. Got any jobs?}
+{10040}{}{You're right! I wonder where the Master is hiding.}
+{10050}{}{Yeah! Something else to kill. I wonder where the Master is hiding.}
+{10060}{}{Yes, I must destroy the Master. I can't give evil a chance to spread any more. I wonder
+where the Master is hiding.}
+{10070}{}{The master is about to meet his maker.}
+{11000}{}{Actually, things are not going so well. Those mutants are still causing problems with
+our Caravans. We've had to put almost all of our caravans on hold. Thanks for asking
+though.}
+{11010}{}{[Done.]}
+{12000}{}{You know, since the mutants were destroyed, the Children of the Cathedral have been acting 'very' strange. I actually overheard one talking about you. They seem to be looking for you desperately.}
+{12010}{}{[Done.]}
+{13000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger74']}
+{13010}{}{I was wondering, do you transport water?}
+{13020}{}{I’m here about the job that was posted.}
+{13030}{}{I’m looking for work.}
+{13040}{}{What is it that you do?}
+{13050}{}{Sorry, I’ve to got to go.}
+{13060}{}{Tooka?}
+{14000}{}{Well, we 'can' transport water, but it will cost you. How much do you need and where is
+it going?}
+{14010}{}{I need it all! Some day, I'm going to transform the face of the planet. You'll see!}
+{14020}{}{I need enough to supply a vault. It's up north, past Junktown, in the mountains.}
+{14030}{}{I need enough to supply a vault. It's up north, in the mountains.}
+{15000}{}{A whole vault? Are you nuts? We don't have that kind of access to that much water. Plus, I wouldn't want to go into those mountains. We've had enough missing caravans.}
+{15010}{}{Well, what about the job posted?}
+{15020}{}{Well, do you have any work?}
+{15030}{}{Well, thanks for nothing.}
+{15040}{}{You don't? Is there someone else who can?}
+{16000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger00a']}
+{16010}{}{[MANUAL: add player response/transition -> Rutger10]}
+{16020}{}{[MANUAL: add player response/transition -> Rutger11]}
+{16030}{}{[MANUAL: add player response/transition -> Rutger15]}
+{16040}{}{[MANUAL: add player response/transition -> Rutger75]}
+{16050}{}{[MANUAL: add player response/transition -> Rutger16]}
+{17000}{}{I hear that you're a little crazy, but that might be what we need right now. You'll need to talk to Butch. He likes to meet all the new recruits. He's in the room right behind
+me. Go on in.}
+{17010}{}{[Done.]}
+{18000}{}{I don't think I want a child killer on one of my caravans.}
+{18010}{}{Child killer? But it was an accident.}
+{18020}{}{Hey, I don't discriminate. If it gets in my way, regardless of age, they'll be a wet
+spot on the wall.}
+{19000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger11a']}
+{19010}{}{[MANUAL: add player response/transition -> Rutger12]}
+{19020}{}{[MANUAL: add player response/transition -> Rutger13]}
+{20000}{}{I guess accidents do happen. It is a pretty messed up world out there. I'm still not
+sure I trust you. Go ahead and talk to Butch. He's in that room right there.}
+{20010}{}{[Done.]}
+{21000}{}{My ass it was an accident. I know your type. Think you can do whatever you want. Well,
+not around here, buddy. Go ahead and talk with Butch, but I'll be keeping an eye on you.
+He's right through the door right behind me.
+---
+My ass it was an accident. I know your type. Think you can do whatever you want. Well,
+not around here, lady. Go ahead and talk with Butch, but I'll be keeping an eye on you.
+He's right through the door right behind me.}
+{21010}{}{[Done.]}
+{22000}{}{You are one ruthless son of a bitch. We might need that, but that doesn't mean that I
+agree with your ways. Just don't touch a child around me, or you'll be the wet spot on
+the wall. Go ahead and talk to Butch. He's in the office right behind me.}
+{22010}{}{[Done.]}
+{23000}{}{You're looking for work? I've heard good things about you. We can always use someone of
+your reputation. Go on in and talk to Butch. He's through the door behind me.}
+{23010}{}{[Done.]}
+{24000}{}{You pissed off the boss. Get the hell out of here!}
+{24010}{}{[Done.]}
+{25000}{}{You're looking for work, are you? You look alright. Well, you should probably talk to
+Butch. He's through the door behind me.}
+{25010}{}{[Done.]}
+{26000}{}{Oh sorry, you're not from around here. The Water Merchants handle all the damn water in this town. I wouldn't even bother trying to deal with them. They're a bunch of vultures.}
+{26010}{}{Ok, thanks.}
+{26020}{}{Where would I find them?}
+{27000}{}{You can't miss them. They're south of here, all barricaded in with that damn water tower.}
+{27010}{}{So, what do you do around here?}
+{27020}{}{Ok, thanks.}
+{28000}{}{I'm in charge of the...I mean, I help run the Far Go Traders. If anyone messes with us, I'm the one they will answer to. We trade wares between all the different settlements.}
+{28010}{}{Great. What about that job that was posted?}
+{28020}{}{Sounds good. Do you need help?}
+{28030}{}{Interesting. Bye.}
+{28040}{}{What sort of things do you trade?}
+{29000}{}{Why, we trade just about everything you can think of: chems, tires, guns, bullets, food,
+brahmin, dirt, even scraps of metal.}
+{29010}{}{Uh...that's fascinating, but I gotta go.}
+{29020}{}{Dirt? Scraps of metal?}
+{30000}{}{You'd be surprised at what's in demand out there. Something that's taken for granted in
+one place may be a highly sought after commodity in a settlement 10 miles away.}
+{30010}{}{Great. What about that job that was posted?}
+{30020}{}{Sounds good. Do you need help?}
+{30030}{}{Thanks, bye.}
+{30040}{}{Ok, enough with the boring merchant chatter. Where's the door?}
+{31000}{}{[MANUAL: add NPC dialogue for diagram node 'RutgerEndBad']}
+{31010}{}{[MANUAL: add player response/transition -> DownReactLevel]}
+{32000}{}{[MANUAL: add NPC dialogue for diagram node 'DownReactLevel']}
+{32010}{}{[Done.]}
+{33000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger00b']}
+{33010}{}{[MANUAL: add player response/transition -> Rutger01]}
+{33020}{}{[MANUAL: add player response/transition -> Rutger02]}
+{34000}{}{We don't hire Skags! Get out.}
+{34010}{}{[Done.]}
+{35000}{}{Hmmmm. It's a shame you don't have the brains to go with that brawn. We could have used
+someone like you.}
+{35010}{}{[Done.]}
+{36000}{}{Hello and welcome to the Far Go Traders. How may we help you?}
+{36010}{}{Can you transport water?}
+{36020}{}{I'm here about the job that was posted.}
+{36030}{}{I'm looking for work with your caravan.}
+{36040}{}{What is it that you do here?}
+{36050}{}{You can't. Bye.}
+{36060}{}{Gak!}
+{37000}{}{Hello again. What can I do you for… I mean do for you?}
+{37010}{}{I was wondering, do you transport water?}
+{37020}{}{I’m here about the job that was posted.}
+{37030}{}{I’m looking for work.}
+{37040}{}{What is it that you do?}
+{37050}{}{Sorry, I’ve to got to go.}
+{37060}{}{Rarwa.}
+{38000}{}{What are you talking to me for? I said to talk to Butch about the job. If he likes you,
+I'll fill you in on the details.}
+{38010}{}{[Done.]}
+{39000}{}{Hi. How may I help you?}
+{39010}{}{Oh, nothing.}
+{39020}{}{I found out what happened to the missing caravans.}
+{40000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger39a']}
+{40010}{}{[MANUAL: add player response/transition -> Rutger49]}
+{40020}{}{[MANUAL: add player response/transition -> Rutger50]}
+{40030}{}{[MANUAL: add player response/transition -> Rutger51]}
+{40040}{}{[MANUAL: add player response/transition -> Rutger40]}
+{41000}{}{Please, don't add to Butch's paranoia. He's a little bit touchy when it comes to the
+Deathclaw. Now tell me, did you actually find anything out? Was it the Water Merchants?}
+{41010}{}{Yea, that's them! They're out to get you. They...want your...brahmin.}
+{41020}{}{Actually, it was a group of these HUGE mutants.}
+{41030}{}{No, it was really the Deathclaw. I saw it eat a whole caravan.}
+{41040}{}{I forgot.}
+{42000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger40a']}
+{42010}{}{[MANUAL: add player response/transition -> Rutger42]}
+{42020}{}{[MANUAL: add player response/transition -> Rutger44]}
+{43000}{}{I knew it was them. Did you bring proof? I'm going to make those bastards pay.}
+{43010}{}{Sorry, I've gotta go.}
+{43020}{}{Actually, it wasn't them. It was a bunch of huge mutants.}
+{43030}{}{Uhh. No. I lost it. But, you can take my word on it.}
+{44000}{}{Some huge mutants are destroying my caravans? That's almost as good as this Deathclaw
+story.}
+{44010}{}{It's true, I was there, and I saw it. I'll bring back proof.}
+{44020}{}{Fine, don't believe me.}
+{44030}{}{I've gotta go.}
+{44040}{}{I'm not joking. I found the Deathclaw and killed it, but I found this holodisk on the
+body of one of those...super mutant creatures.}
+{44050}{}{Well, check this holodisk out. I got it off one of the raiding mutants.}
+{45000}{}{I'm here about the job that was posted.
+---
+I'm looking for work.
+---
+Hey, I know how to use one of those. Butch got some gizmo from some scout from the
+Brotherhood a long time ago that can read these things. Let's see.……Sorry, I didn't
+believe you. This does not bode well for the good guys. Well, here's your 500 Hubbucks.
+Hell, make it 800, and thanks for the information! If you need anymore work you will
+always be welcome.}
+{45010}{}{[MANUAL: add player response/transition -> TopReact]}
+{46000}{}{[MANUAL: add NPC dialogue for diagram node 'TopReact']}
+{46010}{}{[Done.]}
+{47000}{}{Well, I can't do anything unless I have proof. I wouldn't want to start another merchant
+war. If you can bring me proof, I'll bring it to the law, and we'll wipe them out.}
+{47010}{}{[Done.]}
+{48000}{}{You're full of crap. Get out of my face.}
+{48010}{}{[Done.]}
+{49000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger40b']}
+{49010}{}{[MANUAL: add player response/transition -> Rutger45]}
+{49020}{}{[MANUAL: add player response/transition -> Rutger46]}
+{50000}{}{What? How? That's impossible. You're gotta be joking? You are joking, aren't you?}
+{50010}{}{Yeah, sorry. Believe it or not, it was actually a huge bunch of mutants.}
+{50020}{}{It was terrible. It had these big, pointy teeth.}
+{51000}{}{A whole caravan? Really? What, do I look that gullible? Get out there and find out
+what's really happening to our caravans.}
+{51010}{}{[Done.]}
+{52000}{}{@sex@|You forgot? Funny, man. Now, get lost.||You forgot? Funny, lady. Now, get lost.|}
+{52010}{}{[Done.]}
+{53000}{}{Rats, huh? So, did you find anything out or what? It's those damn Water Merchants, I
+know it!}
+{53010}{}{Yea, that's them! They're out to get you. They...want your...brahmin.}
+{53020}{}{Actually, it was a group of these HUGE mutants.}
+{53030}{}{It was the Deathclaw. I saw it eat a whole caravan.}
+{53040}{}{I forgot.}
+{54000}{}{Mutants destroyed our caravans? That's almost as good as the one about the Deathclaw.}
+{54010}{}{It's the truth, I was there. I'll bring back proof.}
+{54020}{}{I've gotta go.}
+{54030}{}{I'm not joking. I found the Deathclaw and killed it. But, I also found this holodisk on
+the body of those super mutant creatures.}
+{54040}{}{Well, check this holodisk out. I got it off one of the raiding mutants.}
+{55000}{}{Really? So, who are the bastards? The Water Merchants?}
+{55010}{}{Yea, that's them! They're out to get you. They...want your...brahmin.}
+{55020}{}{Actually, it was a group of these HUGE mutants.}
+{55030}{}{It was the Deathclaw. I saw it eat a whole caravan.}
+{55040}{}{I forgot.}
+{56000}{}{Hey there, buddy. How are things going?
+---
+Hey there, gorgeous. How are things going?
+---
+How's my favorite lady?}
+{56010}{}{Yogwa?}
+{56020}{}{Fine, thanks. Do you have any more jobs?}
+{56030}{}{Great! Just stopping in to see how things are going.}
+{57000}{}{I'm telling you, lay off the chems. They'll mess you up.}
+{57010}{}{[Done.]}
+{58000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger56a']}
+{58010}{}{[MANUAL: add player response/transition -> Rutger57]}
+{58020}{}{[MANUAL: add player response/transition -> Rutger61]}
+{59000}{}{Things are great! There are no more raids from those damn mutants, and trade is back to
+where it was. Actually, trade is much better than it was. Thanks for asking.}
+{59010}{}{[Done.]}
+{60000}{}{I thought you didn't want the job. What do you want?}
+{60010}{}{Nothing.}
+{60020}{}{I don't. I just had to have one more look at that ugly mug of yours.}
+{60030}{}{I'm sorry. I really wanted this job. Can I have it please?}
+{60040}{}{Grudda!}
+{61000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger17a']}
+{61010}{}{[MANUAL: add player response/transition -> Rutger19]}
+{61020}{}{[MANUAL: add player response/transition -> Rutger20]}
+{62000}{}{Fine. I wish you would make up you mind, I'm a busy man...Let me give you the details.}
+{62010}{}{[MANUAL: add player response/transition -> Rutger25]}
+{63000}{}{The job pays 500 Hubbucks when you can tell Butch exactly what has been happening to all
+of the caravans that have disappeared recently. So, collect any proof you might find. I
+personally think it's those damn Water Merchants or those gun freaks at the Brotherhood
+of Steel. Butch thinks it's some Claw of death or something. Check with Beth, she would
+know more about that.}
+{63010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{64000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger29']}
+{64010}{}{Thanks, bye.}
+{64020}{}{What's the Brotherhood of Steel?}
+{64030}{}{I can guarantee you it wasn't the Brotherhood.}
+{64040}{}{What do you know about the Deathclaw?}
+{64050}{}{Where's Beth?}
+{65000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger29a']}
+{65010}{}{[MANUAL: add player response/transition -> Rutger27]}
+{65020}{}{[MANUAL: add player response/transition -> Rutger31]}
+{66000}{}{I thought for sure you were from there. I was just testing you. If you're not from
+there, how the hell did you get that suit of steel they all traipse around in?}
+{66010}{}{Oh, this? I 'found' it, if you know what I mean.}
+{66020}{}{I'm not at liberty to say.}
+{67000}{}{Damn, you must be good. I'm glad you're on our side. I don't know how you couldn't know,
+but the Brotherhood is a strange bunch that worship technology, or something like that.
+They're just a little to the northwest from here.}
+{67010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{68000}{}{Well, whatever. I'm sure you've met them before. They're a strange bunch that worship
+technology or something like that. They're to the northwest of here.}
+{68010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{69000}{}{They are really strange. They worship technology or something like that. They have a
+hell of a lot of fire power. They could easily take out a caravan. They're to the
+northwest.}
+{69010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{70000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger29b']}
+{70010}{}{[MANUAL: add player response/transition -> Rutger32]}
+{70020}{}{[MANUAL: add player response/transition -> Rutger33]}
+{71000}{}{I knew you had to be one of them. You had to be with that steel suit. I hope you're
+right, and I hope it's not a mistake hiring you, but you're not the only one we've hired
+so, it's ok.}
+{71010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{72000}{}{Why do you say that?}
+{72010}{}{Because I just joined their order, and I checked them out thoroughly. They're just real
+quiet and keep to themselves, but there is nothing to fear there.}
+{72020}{}{I've been inside that bunker of theirs. They aren't the ones you're looking for.}
+{72030}{}{Just a hunch.}
+{73000}{}{Well, that's reassuring. I think.}
+{73010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{74000}{}{I hope you're right.}
+{74010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{75000}{}{A hunch isn't good enough. We need proof.}
+{75010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{76000}{}{Oh, yeah, Deathclaw, whatever. They're all crazy. It's just people's imagination getting
+carried away. There's no ghost or monster or whatever it's supposed to be. Just stick
+with reality, and you'll be fine.}
+{76010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{77000}{}{Beth's right out that door and to the right. She runs our weapon shop. Tell her you're
+working for us, and you'll get a 15% discount.}
+{77010}{}{[MANUAL: add player response/transition -> Rutger29]}
+{78000}{}{You're full of crap. Get the hell out.}
+{78010}{}{[Done.]}
+{79000}{}{Get out of here you damn Skag!}
+{79010}{}{[Done.]}
+{80000}{}{How goes the search?}
+{80010}{}{Sorry, I've got to go.}
+{80020}{}{I think I may have figured out what's been happening to the missing caravans.}
+{80030}{}{I can't seem to find anything.}
+{80040}{}{Could you please repeat the details on the job?}
+{80050}{}{Do you have any caravan jobs?}
+{80060}{}{Rhoo?}
+{81000}{}{That's great! Go tell Butch what you've found and he'll let me know if you've earned your reward.}
+{81010}{}{[Done.]}
+{82000}{}{Well, I didn't say it was going to be easy. Otherwise, we would have solved the problem
+a long time ago. Ask around. Get rough if you have to, but don't draw blood. At least,
+not in public.}
+{82010}{}{[Done.]}
+{83000}{}{Ok, but I don't know what you missed. There's not much to it.}
+{83010}{}{[MANUAL: add player response/transition -> Rutger25]}
+{84000}{}{[MANUAL: add NPC dialogue for diagram node 'Rutger22a']}
+{84010}{}{[MANUAL: add player response/transition -> Rutger63]}
+{84020}{}{[MANUAL: add player response/transition -> Rutger71]}
+{85000}{}{What? What about the missing caravans?}
+{85010}{}{Nevermind.}
+{85020}{}{What better way to find the thieves than to join a caravan?}
+{85030}{}{I’ll keep an eye out, but I need some scripts.}
+{86000}{}{I don’t think that will be very affective, but you can work on one if you like.}
+{86010}{}{That’s okay, I’ll take the job.}
+{86020}{}{Why do you say that?}
+{86030}{}{You’re right, let me snoop around some more.}
+{87000}{}{Well, okay. Just talk to our caravan driver by the front door when you’re ready to go.
+Just as long as you do a good job our drivers will hire you.}
+{87010}{}{[Done.]}
+{88000}{}{Well sure, we may be losing a lot of caravans, but it is a very small percentage of our
+total business. The chances of you being on a caravan that is attacked by whatever is
+‘completely’ capturing or destroying our caravans is very unlikely. Who or what ever is
+doing this must have a pretty large force, or a very deadly one.}
+{88010}{}{Oh, okay. I think I’ll ask around some more.}
+{88020}{}{Well, I need the money.}
+{89000}{}{Great. Be sure to ask around.}
+{89010}{}{[Done.]}
+

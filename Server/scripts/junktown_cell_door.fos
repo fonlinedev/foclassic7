@@ -1,0 +1,63 @@
+#include "_macros.fos"
+#include "_vars.fos"
+#include "groups_h.fos"
+#include "npc_planes.fos"
+#include "factions_h.fos"
+#include "npc_roles_h.fos"
+#include "npc_common_h.fos"
+#include "reputations_h.fos"
+#include "dialog.fos"
+
+// ------------------------------------------------------------------
+// CONFIGURATION
+// ------------------------------------------------------------------
+#define MIN_REPUTATION_REQUIRED (300)       // Minimum reputation/faction points needed
+#define ALERT_RADIUS            (15)        // Hex distance around the locker to alert guards
+#define DEFAULT_MIN_REPUTATION (300)
+#define DEFAULT_ALERT_RADIUS   (15)
+
+
+// Initialization function assigned to containers in the Mapper
+void door_init(Item& item, bool firstTime)
+{
+    item.SetEvent(ITEM_EVENT_SKILL, "_doorSkill");        
+    uint[] values = { item.Id };
+}
+
+// ------------------------------------------------------------------
+// MAIN ITEM INTERACTION SCRIPT
+// ------------------------------------------------------------------
+//
+bool _doorSkill(Item& item, Critter& cr, int skill)
+{
+
+    GameVar@ jailVar = GetLocalVar(LVAR_q_jt_jail, cr.Id);
+    if (!valid(jailVar) || jailVar.GetValue() == 0)
+        return false;
+    GameVar@ jailVarId = GetLocalVar(LVAR_q_jt_jail_npcid, cr.Id);
+    if (!valid(jailVarId) || jailVarId.GetValue() == 0)
+        return false;
+    // Skill -1 (SKILL_PICK_ON_GROUND) represents opening; SK_LOCKPICK handles lockpicking attempts
+    if (skill == SKILL_PICK_ON_GROUND)
+    {
+        GameVar@ var = GetUnicumVar(UVAR_quest_timeout, jailVarId.GetValue(), cr.Id);        
+        if (var.GetValue() == 0 || uint(var.GetValue()) <= ELAPSED_TIME) {
+            Map@ map = GetMapByPid(MAP_JunktownSouth, 0);
+            if(!valid(map))
+                return false;
+            cr.Say(SAY_NETMSG, "You are now free to go.");
+            jailVar = 0;
+            jailVarId = 0;            
+            cr.TransitToMap(map.Id, 0);
+            return false;
+        }
+
+        cr.Say(SAY_NETMSG, "You are in the jail until Killian let you go.");
+        return false;
+    }
+    else
+    {        
+        return false;
+    }    
+}
+

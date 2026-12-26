@@ -11,24 +11,16 @@ lang=engl
 3 1020 D _var n name_mem_npc_player = 1 @
 2 2000 None 0 #
 4 2010 #
-6 2020 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
-17 2030 D _var p name_mem_npc_player = 1 #
-0 2040 @
+0 2020 @
 3 3000 None 0 #
 4 3010 #
-6 3020 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
-17 3030 D _var p name_mem_npc_player = 1 #
+19 3020 #
+18 3030 #
 0 3040 @
 4 4000 None 0 #
-9 4010 #
-10 4020 #
-11 4030 #
-12 4040 #
-13 4050 #
-14 4060 D _param p ST_STRENGTH > 11 #
-18 4070 #
-500 4080 D _script perks@d_PerkCheck 1 351 #
-0 4090 @
+65506 4010 #
+500 4020 D _script perks@d_PerkCheck 1 351 #
+0 4030 @
 5 5000 None 0 #
 0 5010 @
 6 6000 None 0 #
@@ -38,53 +30,45 @@ lang=engl
 8 8000 None 0 #
 4 8010 #
 0 8020 @
-9 9000 None 0 #
-15 9010 D _item p PID_BOTTLE_CAPS > 1599 R _item p PID_BIG_BOOK_OF_SCIENCE + 1 R _script dialog@r_RemoveMoney 1 1600 #
-16 9020 D _item p PID_BOTTLE_CAPS < 1600 #
-4 9030 @
-10 10000 None 0 #
-15 10010 D _item p PID_BOTTLE_CAPS > 1599 R _item p PID_DEANS_ELECTRONICS + 1 R _script dialog@r_RemoveMoney 1 1600 #
-16 10020 D _item p PID_BOTTLE_CAPS < 1600 #
-4 10030 @
-11 11000 None 0 #
-15 11010 D _item p PID_BOTTLE_CAPS > 1799 R _item p PID_FIRST_AID_BOOK + 1 R _script dialog@r_RemoveMoney 1 1800 #
-16 11020 D _item p PID_BOTTLE_CAPS < 1800 #
-4 11030 @
-12 12000 None 0 #
-15 12010 D _item p PID_BOTTLE_CAPS > 1799 R _item p PID_GUNS_AND_BULLETS + 1 R _script dialog@r_RemoveMoney 1 1800 #
-16 12020 D _item p PID_BOTTLE_CAPS < 1800 #
-4 12030 @
-13 13000 None 0 #
-15 13010 D _item p PID_BOTTLE_CAPS > 1599 R _item p PID_SCOUT_HANDBOOK + 1 R _script dialog@r_RemoveMoney 1 1600 #
-16 13020 D _item p PID_BOTTLE_CAPS < 1600 #
-4 13030 @
-14 14000 None 0 #
-15 14010 D _item p PID_BOTTLE_CAPS > 889 R _item p PID_CHEMISTRY_MANUAL + 1 R _script dialog@r_RemoveMoney 1 890 #
-16 14020 D _item p PID_BOTTLE_CAPS < 890 #
-4 14030 @
-15 15000 None 0 #
-4 15010 #
-16 15020 #
-0 15030 @
-16 16000 None 0 #
-0 16010 @
-17 17000 None 0 #
-4 17010 #
-0 17020 @
-18 18000 None 0 #
-15 18010 D _item p PID_BOTTLE_CAPS > 1999 R _item p PID_BARTER_BOOK + 1 R _script dialog@r_RemoveMoney 1 2000 #
-16 18020 D _item p PID_BOTTLE_CAPS < 2000 #
-4 18030 @
-500 19000 None 0 #
-501 19010 R _param p PE_SWIFT_LEARNER = 1 #
-0 19020 @
-501 20000 None 0 #
-0 20010 &
+15 9000 None 0 #
+4 9010 #
+16 9020 #
+0 9030 @
+16 10000 None 0 #
+0 10010 @
+17 11000 None 0 #
+4 11010 #
+0 11020 @
+500 12000 None 0 #
+501 12010 R _param p PE_SWIFT_LEARNER = 1 #
+0 12020 @
+501 13000 None 0 #
+0 13010 @
+18 14000 None 0 #
+0 14010 #
+16 14020 @
+19 15000 None 0 #
+21 15010 #
+19 15020 @
+20 16000 None 0 #
+21 16010 @
+21 17000 None 0 #
+23 17010 #
+22 17020 #
+25 17030 #
+22 17040 @
+22 18000 None 0 #
+0 18010 @
+23 19000 None 0 #
+24 19010 @
+24 20000 None 0 #
+0 20010 @
+25 21000 None 0 #
+0 21010 &
 
 [engl]
 {100}{}{Mrs. Stapleton}
 {200}{}{You see Mrs. Stapleton, the librarian.}
-{210}{}{You see a very old looking woman.}
 {240}{}{You see a dead police officer.}
 {260}{}{You see a slain Ghoul.}
 {1000}{}{Predialogue installations}
@@ -92,24 +76,16 @@ lang=engl
 {1020}{}{I know you.}
 {2000}{}{@sex@|Hi, Welcome to the Library, young boy. I don't think I have seen you around these parts before. What might you be looking for in the way of knowledge?||Hi, Welcome to the Library, young lady. I don't think I have seen you around these parts before. What might you be looking for in the way of knowledge?|}
 {2010}{}{What do you have in the way of books?}
-{2020}{}{You must be the oldest woman in the whole Hub!}
-{2030}{}{Can you tell me something about the old days?}
-{2040}{}{Nothing, but thanks.}
+{2020}{}{Nothing, but thanks.}
 {3000}{}{Good to see you again.  What might you be looking for today?}
 {3010}{}{What do you have in the way of books?}
-{3020}{}{You must be the oldest woman in the whole Hub!}
-{3030}{}{Can you tell me something about the old days?}
+{3020}{}{I am looking for a Water Chip.}
+{3030}{}{Do you have a set of Chemistry journals? Miles in Adytum said you might.}
 {3040}{}{Nothing, but thanks.}
 {4000}{}{@sex@|Well, young boy, let me show you my selection... What are you searching for?||Well, young lady, let me show you my selection... What are you searching for?|}
-{4010}{}{I am searching some science books.@@Do you have books about science?@@Books about science is what I am searching for.}
-{4020}{}{I am searching some electronic books.@@Do you have books about electronics?@@Books about electronic is what I am searching for.}
-{4030}{}{I am searching some first aid books.@@Do you have books about first aid?@@Books about first aid is what I am searching for.}
-{4040}{}{I am searching some guns and bullets books.@@Do you have books about guns and bullets?@@Books about guns and bullets is what I am searching for.}
-{4050}{}{I am searching some scout books.@@Do you have books about scouting?@@Books about scouting is what I am searching for.}
-{4060}{}{I am searching some chemistry books.@@Do you have books about chemistry?@@Books about chemistry is what I am searching for.}
-{4070}{}{I am searching some trading books.@@Do you have books about trading?@@Books about trading is what I am searching for.}
-{4080}{}{I need something special... A book that explains methods for faster learning. [Swift Learner]}
-{4090}{}{Ok. It seems like there is nothing I would need now. Thanks anyway.}
+{4010}{}{Let me see.}
+{4020}{}{I need something special... A book that explains methods for faster learning. [Swift Learner]}
+{4030}{}{Ok. It seems like there is nothing I would need now. Thanks anyway.}
 {5000}{}{I'm sorry, but I don't understand you. Somewhere I have a Holodisk on learning the English language, if you're interested.}
 {5010}{}{Wha?@@Wah!}
 {6000}{}{Hah! Seems like you are right, youngster. Mrs. Stapleton isn't very young anymore. But I still remember the old days . . . yes, the old days. Things where different back then . . . but in general everything is still the same mess.}
@@ -119,46 +95,39 @@ lang=engl
 {8000}{}{Yes?}
 {8010}{}{What do you have in the way of books?}
 {8020}{}{Nothing, but thanks.}
-{9000}{}{Yes, I think I have what you are searching for. What about this exemplar of the big book of science? It costs 1600 caps.}
-{9010}{}{I'll take it. [You give her 1600 caps.]}
+{9000}{}{Okay, here you go. Do you need something else?}
+{9010}{}{Yes, I am searching for some other books...}
 {9020}{}{It seems like I don't have enough money...}
-{9030}{}{This is not what I am searching for. Do you have something else?}
-{10000}{}{Yes, I think I have what you are searching for. What about this exemplar of Deans Electronics? It costs 1600 caps.}
-{10010}{}{I'll take it. [You give her 1600 caps.]}
-{10020}{}{It seems like I don't have enough money...}
-{10030}{}{This is not what I am searching for. Do you have something else?}
-{11000}{}{Yes, I think I have what you are searching for. What about this first aid book here? It costs 1800 caps.}
-{11010}{}{I'll take it. [You give her 1800 caps.]}
-{11020}{}{It seems like I don't have enough money...}
-{11030}{}{This is not what I am searching for. Do you have something else?}
-{12000}{}{Yes, I think I have what you are searching for. Here, Guns and Bullets, the book isn't in that good state anymore. It costs 1800 caps.}
-{12010}{}{I'll take it. [You give her 1800 caps.]}
-{12020}{}{It seems like I don't have enough money...}
-{12030}{}{This is not what I am searching for. Do you have something else?}
-{13000}{}{Yes, I think I have what you are searching for. What about this scouting handbook? It costs 1600 caps.}
-{13010}{}{I'll take it. [You give her 1600 caps.]}
-{13020}{}{It seems like I don't have enough money...}
-{13030}{}{This is not what I am searching for. Do you have something else?}
-{14000}{}{Yes, I think I have what you are searching for. What about this series of chemistry journals? It costs 890 caps.}
-{14010}{}{I'll take it. [You give her 890 caps.]}
-{14020}{}{It seems like I don't have enough money...}
-{14030}{}{This is not what I am searching for. Do you have something else?}
-{15000}{}{Okay, here you go. Do you need something else?}
-{15010}{}{Yes, I am searching for some other books...}
-{15020}{}{It seems like I don't have enough money...}
-{15030}{}{Not yet, thanks.}
-{16000}{}{Then I can not give you the books. I am sorry.}
-{16010}{}{Thanks anyway. Bye.}
-{17000}{}{Maybe some other time.}
-{17010}{}{Okay, anyway... I am searching for some books...}
-{17020}{}{Okay, maybe next time. Bye.}
-{18000}{}{Yes, I think I have what you are searching for. What about these fascinating Tales of Junktown Jerky Trader here? It costs 2000 caps.}
-{18010}{}{I'll take it. [You give her 2000 caps.]}
-{18020}{}{It seems like I don't have enough money...}
-{18030}{}{This is not what I am searching for. Do you have something else?}
-{19000}{}{Whaddya know, I've got one right here -- you may find it quite useful. However, I never managed to get any more of these, so it's not for sale. If you want, you can take a seat at the table over there and read it, just bring it back to me undamaged once you're finished with the reading. Okay?}
-{19010}{}{Certainly, ma'am. [Read the book] [Swift Learner]}
-{19020}{}{Maybe some other time. Thanks anyway! [Leave]}
-{20000}{}{[You return the book] Thank you for bringing it back in one piece. I'm sure once in a while someone else will want to read it as well.}
-{20010}{}{Thank you for providing me with such a unique piece of knowledge. Farewell!}
+{9030}{}{Not yet, thanks.}
+{10000}{}{Then I can not give you the books. I am sorry.}
+{10010}{}{Thanks anyway. Bye.}
+{11000}{}{Maybe some other time.}
+{11010}{}{Okay, anyway... I am searching for some books...}
+{11020}{}{Okay, maybe next time. Bye.}
+{12000}{}{Whaddya know, I've got one right here -- you may find it quite useful. However, I never managed to get any more of these, so it's not for sale. If you want, you can take a seat at the table over there and read it, just bring it back to me undamaged once you're finished with the reading. Okay?}
+{12010}{}{Certainly, ma'am. [Read the book] [Swift Learner]}
+{12020}{}{Maybe some other time. Thanks anyway! [Leave]}
+{13000}{}{[You return the book] Thank you for bringing it back in one piece. I'm sure once in a while someone else will want to read it as well.}
+{13010}{}{Thank you for providing me with such a unique piece of knowledge. Farewell!}
+{14000}{}{Yes, I've heard from Miles and I have the ones he's looking for.  They will cost you 750 bucks.}
+{14010}{}{Sounds good. Here's the money}
+{14020}{}{Sorry, don't have the cash.}
+{15000}{}{Well, in my studies I have come across some references to such things. Actually I have in my possession a Holodisk that contains a certain amount of information that you might find useful.}
+{15010}{}{A Holodisk, what is that?}
+{15020}{}{Can I have the Holodisk?}
+{16000}{}{A Holodisk contains information on it, but it can only be read by a certain number of electronic devices. I see that you have a PIP Boy. You can use that to decode, review, and store the information that a Holodisk contains.}
+{16010}{}{Sounds great! Can I have the Holodisk?}
+{17000}{}{Information is hard to come by in this day and age. I will need to charge you 750 Hub Bucks for the disk.}
+{17010}{}{Sounds good. Here's the money.}
+{17020}{}{Now that looks like a worn Holodisk if I've ever seen one. I'll give you 500 for it.}
+{17030}{}{How about I take a blowtorch to this whole place instead! Huh lady?!}
+{17040}{}{Sorry, don't have the cash.}
+{18000}{}{I am sorry but I can only accept the full amount for the Holodisk. Please return when you have that amount.}
+{18010}{}{Thanks anyway. Bye.}
+{19000}{}{[Mrs Stapleton takes your money.]}
+{19010}{}{[...]}
+{20000}{}{As I may have explained, you will need to use this and then access the information through your PIP Boy. [Mrs. Stapleton hands you the Holodisk]}
+{20010}{}{Thanks anyway. Bye.}
+{21000}{}{Normally, I do not give in to such methods, but to protect my collection from such a threat I will give you the Disk. In exchange, I would ask that you never return here.}
+{21010}{}{Thanks anyway. Bye.}
 

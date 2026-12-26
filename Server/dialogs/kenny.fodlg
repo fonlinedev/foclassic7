@@ -1,0 +1,34 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+3 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 &
+
+[engl]
+{100}{}{Kenny}
+{200}{}{You see Deputy Kenny.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Kenny00]}
+{2000}{}{There you are. I've been waiting for you to return. We heard the Sheriff was killed during the battle. It's hard to believe he's really gone. He was like a father to me.
+---
+The Sheriff gave me instructions to carry out in the event that he did not return from the mission. He asked me to give you the remainder of your reward. I believe it was 1000 caps. [The Deputy hands you 1000 caps]
+---
+There you are. I've been waiting for you to return. We heard the Sheriff was killed during the battle. It's hard to believe he's really gone. He was like a father to me.
+---
+The Sheriff gave me instructions to carry out in the event that he did not return from the mission. He asked me to give you the remainder of your reward. I believe it was 1000 caps. [The Deputy hands you 1000 caps]
+---
+This city owes you a debt of thanks. I only wish the Sheriff could be here to thank you himself. Goodbye.}
+{2010}{}{[Done.]}
+{3000}{}{If you have business with the Hub police, please talk to Sheriff Greene. I only take care of his dutiens when the Sheriff is unavailable.}
+{3010}{}{[Done.]}
+

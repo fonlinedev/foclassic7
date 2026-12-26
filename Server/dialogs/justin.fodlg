@@ -1,0 +1,291 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+15 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 @
+4 4000 None 0 #
+0 4010 @
+5 5000 None 0 #
+0 5010 #
+12 5020 #
+13 5030 @
+12 6000 None 0 #
+0 6010 @
+13 7000 None 0 #
+0 7010 @
+6 8000 None 0 #
+0 8010 #
+14 8020 #
+13 8030 @
+14 9000 None 0 #
+0 9010 #
+16 9020 @
+16 10000 None 0 #
+12 10010 @
+7 11000 None 0 #
+15 11010 @
+15 12000 None 0 #
+17 12010 #
+0 12020 #
+18 12030 #
+13 12040 @
+17 13000 None 0 #
+46 13010 D _var p q_hub_iguana_state = 2 #
+19 13020 #
+20 13030 #
+0 13040 #
+21 13050 @
+19 14000 None 0 #
+23 14010 #
+24 14020 #
+25 14030 @
+23 15000 None 0 #
+27 15010 @
+27 16000 None 0 #
+28 16010 @
+28 17000 None 0 #
+14 17010 #
+30 17020 #
+31 17030 @
+30 18000 None 0 #
+14 18010 #
+31 18020 @
+31 19000 None 0 #
+0 19010 #
+37 19020 #
+38 19030 @
+37 20000 None 0 #
+0 20010 @
+38 21000 None 0 #
+0 21010 @
+24 22000 None 0 #
+28 22010 @
+25 23000 None 0 #
+29 23010 @
+29 24000 None 0 #
+32 24010 #
+33 24020 #
+34 24030 #
+35 24040 #
+36 24050 @
+32 25000 None 0 #
+39 25010 @
+39 26000 None 0 #
+0 26010 @
+33 27000 None 0 #
+40 27010 #
+41 27020 @
+40 28000 None 0 #
+28 28010 @
+41 29000 None 0 #
+0 29010 @
+34 30000 None 0 #
+40 30010 #
+41 30020 @
+35 31000 None 0 #
+40 31010 #
+41 31020 @
+36 32000 None 0 #
+42 32010 #
+43 32020 @
+42 33000 None 0 #
+28 33010 @
+43 34000 None 0 #
+0 34010 @
+20 35000 None 0 #
+23 35010 #
+24 35020 #
+26 35030 @
+26 36000 None 0 #
+29 36010 @
+21 37000 None 0 #
+0 37010 @
+18 38000 None 0 #
+0 38010 @
+22 39000 None 0 #
+0 39010 @
+8 40000 None 0 #
+0 40010 @
+9 41000 None 0 #
+15 41010 @
+10 42000 None 0 #
+15 42010 @
+11 43000 None 0 #
+15 43010 @
+44 44000 None 0 @
+45 45000 None 0 @
+46 46000 None 0 #
+47 46010 R _var p q_hub_iguana_state = 3 @
+47 47000 None 0 #
+0 47010 R _var p q_hub_iguana_state = 6 R _param p ST_EXPERIENCE + 700 R _param p REPUTATION_HUB + 100 &
+
+[engl]
+{100}{}{Justin Greene}
+{200}{}{You see Sheriff Justin Greene.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Justin35]}
+{2000}{}{Hello ma'am! The name's Justin Greene. I'm the sheriff of this fine city. Is there something I can do for you this fine day?
+---
+Well, spit it out!
+---
+Man, that was one hell of a battle! You did well in there. Now that Decker and Kane are gone the rest of the Underground will fall very shortly. Without leadership,
+organizations like that can't last. Nobody around here is smart enough to take up the reigns.}
+{2010}{}{[Done.]}
+{3000}{}{We're watching you.}
+{3010}{}{[Done.]}
+{4000}{}{I can't believe Decker's finally dead. I never thought I'd see the day.}
+{4010}{}{[Done.]}
+{5000}{}{Ready to go take out Decker?}
+{5010}{}{No.}
+{5020}{}{Yes.}
+{5030}{}{Ug.}
+{6000}{}{[MANUAL: add NPC dialogue for diagram node 'JustinTravel']}
+{6010}{}{[Done.]}
+{7000}{}{Just sleep if off, okay?}
+{7010}{}{[Done.]}
+{8000}{}{Have you changed your mind? We could still use you to get rid of that disease we talked
+about.}
+{8010}{}{No, sorry.}
+{8020}{}{I'll go.}
+{8030}{}{Fah?}
+{9000}{}{We can leave as soon as you're ready.
+---
+Great! Here's the first part of your payment. [The Sheriff hands you 300 caps]}
+{9010}{}{Okay, Bye.}
+{9020}{}{I'm ready.}
+{10000}{}{Okay, let's go...}
+{10010}{}{[MANUAL: add player response/transition -> JustinTravel]}
+{11000}{}{@sex@|Hello sir! The name's Justin Greene. I'm the sheriff of this fine city. Is there something I can do for you this fine day?||Hello ma'am! The name's Justin Greene. I'm the sheriff of this fine city. Is there something I can do for you this fine day?|}
+{11010}{}{[MANUAL: add player response/transition -> Justin30]}
+{12000}{}{@sex@|Hello sir! The name's Justin Greene. I'm the sheriff of this fine city. Is there something I can do for you this fine day?||Hello ma'am! The name's Justin Greene. I'm the sheriff of this fine city. Is there something I can do for you this fine day?|}
+{12010}{}{I have a crime to report!}
+{12020}{}{Just stopping by. See ya.}
+{12030}{}{You're doing a fine job.}
+{12040}{}{Oula.}
+{13000}{}{Well, spit it out!}
+{13010}{}{Sheriff Greene, you need to shut down Iguana Bob’s stand in DownTown. He isn't selling iguana meat—it’s human flesh.}
+{13020}{}{Decker tried to hire me to kill some merchant and his wife.}
+{13030}{}{Decker tried to hire me to kill someone named Jain.}
+{13040}{}{Nothing, sorry.}
+{13050}{}{Sorry, I can't tell you. I'd be dead.}
+{14000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin01a']}
+{14010}{}{[MANUAL: add player response/transition -> Justin05a]}
+{14020}{}{[MANUAL: add player response/transition -> Justin06]}
+{14030}{}{[MANUAL: add player response/transition -> Justin07]}
+{15000}{}{You're kidding! Well... uh... did... did he ask you personally?}
+{15010}{}{Yes, he did.}
+{16000}{}{Excellent! I had already heard from other sources about his plan. You're the final
+confirmation I needed to take action against him. This is going to be rough, and I can
+use any help I can get. I can pay you 1300 scripts. 300 now, and the rest when we're all
+done. What do you say?}
+{16010}{}{[MANUAL: add player response/transition -> Justin09]}
+{17000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin09']}
+{17010}{}{It'll be a pleasure.}
+{17020}{}{Sorry, I want it all up front.}
+{17030}{}{No way! You're on your own.}
+{18000}{}{No way. You seem trustworthy, but I can't be sure that you won't leave us when it gets
+hot. This way, one of us has to survive to be sure you get paid. This way, it might add
+a 'little' bit of insurance.}
+{18010}{}{Let's do it.}
+{18020}{}{You're on your own, Sheriff.}
+{19000}{}{I'm really sorry to hear that. If you change your mind, let me know, but I can't wait
+very long.}
+{19010}{}{Bye.}
+{19020}{}{Okay, I'll do it. Just wait for me to get some supplies.}
+{19030}{}{You're mad.}
+{20000}{}{Great! Here's the first part of your payment. [The Sheriff gives you 300 caps]
+---
+Let me know when you're ready. We'll wait for you, but don't take too long.}
+{20010}{}{[Done.]}
+{21000}{}{What? Do you expect me to stand around and let him kill innocent people? I've a
+responsibility to this city, which I don't expect you to understand.}
+{21010}{}{[Done.]}
+{22000}{}{You're too late...Damn! I knew he was responsible, I only wish I knew in time to stop
+him. In any case, you're the final witness I needed to act. We'll have to "take him
+out." This is going to be rough, and I can use any help I can get. I can pay you 1300
+scripts. 300 now, and the rest when we're all done. What do you say?}
+{22010}{}{[MANUAL: add player response/transition -> Justin09]}
+{23000}{}{You're too late...How do I know you're not responsible? Decker's not likely to let
+someone know about his plans and live.}
+{23010}{}{[MANUAL: add player response/transition -> Justin15]}
+{24000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin15']}
+{24010}{}{You're right. Now's it's your turn.}
+{24020}{}{How dare you accuse me!}
+{24030}{}{I don't care what you think.}
+{24040}{}{Well, he didn't try anything.}
+{24050}{}{We were in the Falcon, and there were a lot of people around.}
+{25000}{}{[MANUAL: add NPC dialogue for diagram node 'JustinCombat']}
+{25010}{}{[MANUAL: add player response/transition -> combat]}
+{26000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{26010}{}{[Done.]}
+{27000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin15a']}
+{27010}{}{[MANUAL: add player response/transition -> Justin16]}
+{27020}{}{[MANUAL: add player response/transition -> Justin17]}
+{28000}{}{I'm sorry. Decker's been playing us all against each other for years. I don't know who
+to trust any more. I really could use your help, though. It'll be rough, but I'll pay
+you 1300 scripts. 300 now and 1000 when we're done.}
+{28010}{}{[MANUAL: add player response/transition -> Justin09]}
+{29000}{}{I know a rat when I smell one! You're lucky I don't have any proof, and I suggest you
+leave town before I find some.}
+{29010}{}{[Done.]}
+{30000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin15b']}
+{30010}{}{[MANUAL: add player response/transition -> Justin16]}
+{30020}{}{[MANUAL: add player response/transition -> Justin17]}
+{31000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin15c']}
+{31010}{}{[MANUAL: add player response/transition -> Justin16]}
+{31020}{}{[MANUAL: add player response/transition -> Justin17]}
+{32000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin15d']}
+{32010}{}{[MANUAL: add player response/transition -> Justin18]}
+{32020}{}{[MANUAL: add player response/transition -> Justin19]}
+{33000}{}{That's very strange. I've never heard of Decker coming out of his office. He must be
+getting braver. That damn, murdering...argh! I'll get him yet! I'll tell you what, you
+help us out, and I'll pay you 1300 scripts-- 300 now and 1000 when we're all done. What
+do you say?}
+{33010}{}{[MANUAL: add player response/transition -> Justin09]}
+{34000}{}{That's the biggest pile of Brahmin shit I've ever heard. Decker never leaves his office.
+I knew there was something not right about you. You're lucky I don't have any proof, and
+I suggest you leave town before I find some!}
+{34010}{}{[Done.]}
+{35000}{}{[MANUAL: add NPC dialogue for diagram node 'Justin01b']}
+{35010}{}{[MANUAL: add player response/transition -> Justin05a]}
+{35020}{}{[MANUAL: add player response/transition -> Justin06]}
+{35030}{}{[MANUAL: add player response/transition -> Justin08]}
+{36000}{}{I just got word that she's already dead...wait a minute. How do I know that you're not
+the one responsible? Decker's not likely to let someone know about his plans and live.}
+{36010}{}{[MANUAL: add player response/transition -> Justin15]}
+{37000}{}{We couldn't have that. But, if you ever change your mind, please let me know. It's a
+dangerous place out there and someone has to stand up for what's right.}
+{37010}{}{[Done.]}
+{38000}{}{Well, thank you. We try our best. It's really tough in a city this size, but we do the best we can with what we've got. It's hard when the thugs have better firepower than you do.}
+{38010}{}{[Done.]}
+{39000}{}{[MANUAL: add NPC dialogue for diagram node 'UpReact']}
+{39010}{}{[Done.]}
+{40000}{}{It's time for you to leave, child killer.}
+{40010}{}{[Done.]}
+{41000}{}{Hello again, sir. What can I do for you today?
+---
+Hello again, ma'am. What can I do for you today?}
+{41010}{}{[MANUAL: add player response/transition -> Justin30]}
+{42000}{}{Hello. How can I help you?}
+{42010}{}{[MANUAL: add player response/transition -> Justin30]}
+{43000}{}{Yes?}
+{43010}{}{[MANUAL: add player response/transition -> Justin30]}
+{44000}{}{Well, here's the rest of your reward. Thanks again for your help. This city owes you a debt of gratitidue. [The Sheriff hands you 1000 caps]}
+{45000}{}{Awe, it's the slayer of the innocents. I've heard of you, and you're lucky I have a
+badge stopping me from blowing you away on the spot. I suggest you leave our town--Right
+now. And stay away from our children.}
+{46000}{}{[Frowns, resting a hand on his belt] That’s a serious accusation, traveler. Bob’s been feeding the poor quarters for years. You’d better have more than a wild story before I haul a local merchant into a cell.}
+{46010}{}{I saw the operation myself in Junktown. Doc Morbid is cutting up corpses in his basement and shipping the 'prime cuts' straight to Bob.}
+{47000}{}{Morbid? Damn it... I knew something about that supply chain smelled rotten. If this checks out, Bob’s going to swing for this. Stay out of downtown while my deputies handle it.}
+{47010}{}{You're doing a fine job.}
+
