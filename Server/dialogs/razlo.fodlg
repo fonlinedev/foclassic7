@@ -8,7 +8,7 @@ lang=engl
 &
 1 1000 None 1 #
 2 1010 D _script dialog@d_CheckNight 0  #
-5 1020 D _script dialog@d_CheckDay 0  D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
+4 1020 D _script dialog@d_CheckDay 0  D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
 11 1030 D _var p name_mem_npc_player = 1 D _script dialog@d_CheckDay 0  @
 2 2000 None 0 #
 13 2010 #
@@ -144,7 +144,7 @@ lang=engl
 23 44000 None 0 #
 38 44010 R _item p PID_SCORPION_TAIL - 1 @
 38 45000 None 0 #
-0 45010 R _item p PID_ANTIDOTE + 1 R _param p ST_EXPERIENCE + 250 R _param p PE_SNAKEATER = 1 R _var p q_shady_antidote = 1 @
+0 45010 R _item p PID_ANTIDOTE + 1 R _param p ST_EXPERIENCE + 250 R _param p PE_SNAKEATER = 1 R _var p q_shady_antidote = 1 R _script dialog@r_QuestTimeout 1 1 @
 5 46000 None 0 #
 32 46010 D _script dialog@d_IsPoison 0  D _param p ST_INTELLECT } 3 D _var p q_shady_antidote = 1 #
 33 46020 D _script dialog@d_IsPoison 0  D _param p ST_INTELLECT } 3 D _var p q_shady_antidote = 0 #
@@ -167,14 +167,23 @@ lang=engl
 18 52010 D _script dialog@d_IsToHeal 0  D _param p ST_INTELLECT } 3 #
 19 52020 D _script dialog@d_IsPoison 0  D _param p ST_INTELLECT } 3 #
 21 52030 D _param p ST_INTELLECT < 3 #
-25 52040 @
+25 52040 #
+23 52050 D _var p q_shady_antidote = 0 D _item p PID_SCORPION_TAIL > 0 #
+100 52060 D _var p q_shady_antidote = 1 D _item p PID_SCORPION_TAIL > 0 @
 25 53000 None 0 #
 0 53010 @
 12 54000 None 0 #
 18 54010 #
 19 54020 #
 0 54030 #
-21 54040 &
+21 54040 @
+100 55000 None 0 #
+102 55010 D _script dialog@d_QuestTimeoutReady 0  #
+101 55020 D _script dialog@d_QuestTimeoutNotReady 0  @
+101 56000 None 0 #
+0 56010 @
+102 57000 None 0 #
+0 57010 R _script dialog@r_QuestTimeout 1 1 R _item p PID_ANTIDOTE + 1 R _item p PID_SCORPION_TAIL - 1 &
 
 [engl]
 {100}{}{Razlo}
@@ -311,9 +320,7 @@ prude, perhaps it was too much for her finally.}
 {38000}{}{Well, you seem fine to me. Perhaps later, then?}
 {38010}{}{[Done.]}
 {39000}{}{And how such a large creature can even be possible by natural evolution, or even radiation induced mutation is beyond me.
----
-Not too much. They seem to be extremely large versions of the north American Emperor scorpion. Contrary to my medical knowledge, their poison has grown more potent, not
-diluted, as I would expect. Seth has been hunting them, which helps some of my tests.}
+@@Not too much. They seem to be extremely large versions of the north American Emperor scorpion. Contrary to my medical knowledge, their poison has grown more potent, not diluted, as I would expect. Seth has been hunting them, which helps some of my tests.}
 {39010}{}{You seem well educated. What are you doing here?}
 {39020}{}{Anything else?}
 {39030}{}{Thanks.}
@@ -356,6 +363,8 @@ right now.}
 {52020}{}{I've been poisoned!}
 {52030}{}{Ug!}
 {52040}{}{Hello again. Just stopping by.}
+{52050}{}{I have a sample of the Radscorpion poison, can you do something with it?}
+{52060}{}{Can you make another antidote for me?}
 {53000}{}{It was nice seeing you again. Have a good day.}
 {53010}{}{[Done.]}
 {54000}{}{Of course. It's you again. Now what?}
@@ -363,4 +372,11 @@ right now.}
 {54020}{}{I've been poisoned!}
 {54030}{}{Nothing.}
 {54040}{}{Luki!}
+{55000}{}{Let me see . . .}
+{55010}{}{[Next ...]}
+{55020}{}{[Next ...]}
+{56000}{}{I don't have the materials required, please come back later.}
+{56010}{}{[Done.]}
+{57000}{}{Here you go, this is your antidote!}
+{57010}{}{[Done.]}
 

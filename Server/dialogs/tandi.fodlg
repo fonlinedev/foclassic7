@@ -7,12 +7,14 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-4 1010 D _var p q_shady_tandi = 0 D _param p ST_INTELLECT } 3 #
-9 1020 D _var p q_shady_tandi } 1 D _param p ST_INTELLECT } 3 D _var p q_shady_tandi < 4 D _var p q_tandi_rescue = 0 #
-7 1030 D _var p q_shady_tandi = 6 D _param p ST_INTELLECT } 3 #
-6 1040 D _var p q_shady_tandi = 4 D _var p q_tandi_rescue = 1 #
-6 1050 D _var p q_tandi_rescue = 3 D _var p q_shady_tandi } 1 D _var p q_shady_tandi < 6 #
-8 1060 D _param p ST_INTELLECT < 3 D _var p q_shady_tandi = 0 @
+4 1010 D _script dialog@d_IsAtMap 1 3 D _var p q_shady_tandi = 0 D _param p ST_INTELLECT } 3 #
+100 1020 D _script dialog@d_IsAtMap 1 3 D _var p q_shady_tandi > 1 D _var p q_shady_tandi < 6 #
+9 1030 D _script dialog@d_IsAtMap 1 8 D _var p q_shady_tandi } 1 D _var p q_shady_tandi < 4 D _param p ST_INTELLECT } 3 D _var p q_tandi_rescue = 0 #
+101 1040 D _script dialog@d_IsAtMap 1 8 D _var p q_shady_tandi = 4 D _var p q_tandi_rescue = 0 #
+6 1050 D _script dialog@d_IsAtMap 1 8 D _var p q_shady_tandi = 4 D _var p q_tandi_rescue = 1 #
+6 1060 D _script dialog@d_IsAtMap 1 8 D _var p q_tandi_rescue = 3 D _var p q_shady_tandi } 1 D _var p q_shady_tandi < 6 #
+7 1070 D _script dialog@d_IsAtMap 1 3 D _var p q_shady_tandi = 6 D _param p ST_INTELLECT } 3 #
+8 1080 D _script dialog@d_IsAtMap 1 3 D _param p ST_INTELLECT < 3 D _var p q_shady_tandi = 0 @
 4 2000 None 0 #
 11 2010 #
 10 2020 @
@@ -98,18 +100,22 @@ lang=engl
 21 30000 None 0 #
 0 30010 @
 17 31000 None 0 #
-0 31010 &
+0 31010 @
+100 32000 None 0 @
+101 33000 None 0 &
 
 [engl]
 {100}{}{Tandi}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
 conditions.]}
 {1010}{}{Greetings}
-{1020}{}{Tandi Rescue begin}
-{1030}{}{Tandi rescue finished}
-{1040}{}{Escape through backdoor}
-{1050}{}{Duel finished}
-{1060}{}{Low int}
+{1020}{}{Tandi rescue fix bug}
+{1030}{}{Tandi Rescue begin}
+{1040}{}{Player needs to open the cage[Door is closed]}
+{1050}{}{Escape through backdoor [Door is open]}
+{1060}{}{Duel finished}
+{1070}{}{Tandi rescue finished}
+{1080}{}{Low int}
 {2000}{}{Hello again! What can I help you with now?}
 {2010}{}{Can I ask you a few more questions?}
 {2020}{}{Nothing. Goodbye.}
@@ -204,4 +210,6 @@ worst of all, my father says he would have a heart attack if something happened 
 {30010}{}{[Done.]}
 {31000}{}{Uh, listen. I have to go take care of the Brahmas. It was, uh, nice talking to ya.}
 {31010}{}{[Done.]}
+{32000}{}{I'm a ghost, Tandi is not here. . .}
+{33000}{}{Open the door as you said!}
 
