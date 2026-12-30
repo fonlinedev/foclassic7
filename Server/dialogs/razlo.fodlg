@@ -165,11 +165,12 @@ lang=engl
 0 51010 @
 11 52000 None 0 #
 18 52010 D _script dialog@d_IsToHeal 0  D _param p ST_INTELLECT } 3 #
-19 52020 D _script dialog@d_IsPoison 0  D _param p ST_INTELLECT } 3 #
-21 52030 D _param p ST_INTELLECT < 3 #
-25 52040 #
-23 52050 D _var p q_shady_antidote = 0 D _item p PID_SCORPION_TAIL > 0 #
-100 52060 D _var p q_shady_antidote = 1 D _item p PID_SCORPION_TAIL > 0 @
+32 52020 D _script dialog@d_IsPoison 0  D _param p ST_INTELLECT } 3 D _var p q_shady_antidote = 1 #
+33 52030 D _script dialog@d_IsPoison 0  D _var p q_shady_antidote = 0 D _param p ST_INTELLECT } 3 #
+21 52040 D _param p ST_INTELLECT < 3 #
+25 52050 #
+23 52060 D _var p q_shady_antidote = 0 D _item p PID_SCORPION_TAIL > 0 #
+100 52070 D _var p q_shady_antidote = 1 D _item p PID_SCORPION_TAIL > 0 @
 25 53000 None 0 #
 0 53010 @
 12 54000 None 0 #
@@ -361,10 +362,11 @@ right now.}
 {52000}{}{Hello, again. How can I be of service?}
 {52010}{}{I need healing.}
 {52020}{}{I've been poisoned!}
-{52030}{}{Ug!}
-{52040}{}{Hello again. Just stopping by.}
-{52050}{}{I have a sample of the Radscorpion poison, can you do something with it?}
-{52060}{}{Can you make another antidote for me?}
+{52030}{}{I've been poisoned!}
+{52040}{}{Ug!}
+{52050}{}{Hello again. Just stopping by.}
+{52060}{}{I have a sample of the Radscorpion poison, can you do something with it?}
+{52070}{}{Can you make another antidote for me?}
 {53000}{}{It was nice seeing you again. Have a good day.}
 {53010}{}{[Done.]}
 {54000}{}{Of course. It's you again. Now what?}
