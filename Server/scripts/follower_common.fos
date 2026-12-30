@@ -33,6 +33,8 @@ import void FollowerBaseInit(Critter& follower, bool firstTime) from "follower";
 #define GUN1_PID            (134)
 #define GUN2_PID            (370)
 
+#define BAG_UPDATE_TIME     (REAL_MINUTE(15))
+
 
 bool IsMerc(Critter& follower)
 {
@@ -513,7 +515,10 @@ bool MakeFollower(Critter& critter, uint type, string& script, uint dialogid, Cr
     ClearEvents(critter);
     DropDeleteEvent(critter);
 
-    critter.SetBagRefreshTime((uint(-1)));
+    critter.SetBagRefreshTime(1);
+    int bagbug = critter.GetBagRefreshTime(); // this is need right now
+    CreateTimeEvent(AFTER(BAG_UPDATE_TIME), "e_RefreshFollowerBag", critter.Id, false);
+
     critter.SetScript(script);
     critter.FollowerVarBase[FV_LAST_DIALOG_ID] = critter.Stat[ST_DIALOG_ID];
     critter.StatBase[ST_DIALOG_ID] = dialogid;
@@ -536,6 +541,118 @@ bool MakeFollower(Critter& critter, uint type, string& script, uint dialogid, Cr
     critter.RefreshVisible();
 
     return true;
+}
+
+// Helper: pick a random bag ID matching the follower's specialization
+uint PickBagForSkill(uint bestSkill, uint npcPid)
+{
+    if(npcPid == BOS1_PID || npcPid == GUN1_PID)
+        bestSkill = SK_ENERGY_WEAPONS;
+    else if(npcPid == BOS2_PID || npcPid == GUN2_PID)
+        bestSkill = SK_BIG_GUNS;
+
+    switch(bestSkill)
+    {
+        case SK_ENERGY_WEAPONS:
+        {
+            uint[] bags = { 174, 179, 184 };
+            return random_from_array(bags);
+        }
+        case SK_BIG_GUNS:
+        {
+            uint[] bags = { 165, 185, 186 };
+            return random_from_array(bags);
+        }
+        case SK_SMALL_GUNS:
+        {
+            uint[] bags = { 166, 167, 168, 157 };
+            return random_from_array(bags);
+        }
+        case SK_THROWING:
+        {
+            uint[] bags = { 181, 210 };
+            return random_from_array(bags);
+        }
+        default: // SK_UNARMED / melee
+        {
+            uint[] bags = { 153, 182, 183 };
+            return random_from_array(bags);
+        }
+    }
+    uint[] bags = { 153, 182, 183 };
+    return random_from_array(bags);
+}
+
+void TopUpItem(Critter& cr, uint16 pid, uint targetCount)
+{
+    uint have = cr.CountItem(pid);
+    if(have < targetCount)
+        cr.AddItem(pid, targetCount - have);
+}
+
+uint e_RefreshFollowerBag(array<uint>@ values)
+{
+    if(!valid(values) || values.length() == 0)
+        return 0;
+
+    Critter@ cr = GetCritter(values[0]);
+    if(!valid(cr) || !_IsFollower(cr) || cr.IsDead())
+        return 0;
+
+    uint bestSkill = GetBestWeaponSkill(cr);
+    uint newBag = PickBagForSkill(bestSkill, cr.GetProtoId());
+    cr.StatBase[ST_BAG_ID] = newBag;
+
+    // Shared healing
+    TopUpItem(cr, PID_STIMPAK, 3);
+
+    // Specialization-matched ammo / consumables (skip unlimited-ammo specials if desired)
+    bool unlimitedAmmo =  cr.Mode[MODE_UNLIMITED_AMMO] == 0;
+    switch(bestSkill)
+    {
+    case SK_SMALL_GUNS:
+        if(!unlimitedAmmo)
+        {
+            TopUpItem(cr, PID_10MM_AP, 60);
+            TopUpItem(cr, PID_223_FMJ, 40);
+            TopUpItem(cr, PID_5MM_AP, 100);
+            TopUpItem(cr, PID_SHOTGUN_SHELLS, 30);
+        }
+        break;
+    case SK_BIG_GUNS:
+        if(!unlimitedAmmo)
+        {
+            TopUpItem(cr, PID_5MM_AP, 200);
+            TopUpItem(cr, PID_FLAMETHROWER_FUEL, 20);
+        }
+        break;
+    case SK_ENERGY_WEAPONS:
+        if(!unlimitedAmmo)
+        {
+            TopUpItem(cr, PID_SMALL_ENERGY_CELL, 40);
+            TopUpItem(cr, PID_MICRO_FUSION_CELL, 40);
+        }
+        break;
+    case SK_THROWING:
+        TopUpItem(cr, PID_THROWING_KNIFE, 6);
+        TopUpItem(cr, PID_PLASMA_GRENADE, 2);
+        break;
+    default: // Melee
+        TopUpItem(cr, PID_SUPER_STIMPAK, 2);
+        if(newBag == 153)
+            TopUpItem(cr, PID_SHARP_SPEAR, 1);
+        else if(newBag == 182)
+            TopUpItem(cr, PID_RIPPER, 1);
+        else if(newBag == 183)
+            TopUpItem(cr, PID_POWER_FIST, 1);
+        break;
+    }
+
+    #ifdef DEBUG_COMPANION
+    Log("Refreshed follower " + cr.Id + " skill=" + bestSkill + " newBag=" + newBag);
+    #endif
+
+    return BAG_UPDATE_TIME;
 }
 
 // Locate critter based on IMerc handle and return critter handle
