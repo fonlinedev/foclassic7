@@ -37,7 +37,7 @@ lang=engl
 4 10020 #
 5 10030 @
 11 11000 None 0 #
-0 11010 R _var p quest_water_thief = 6 &
+0 11010 R _var p quest_water_thief = 6 R _param p REPUTATION_VAULT_13 + 10 R _param p ST_EXPERIENCE + 500 &
 
 [engl]
 {100}{}{Water Guard}

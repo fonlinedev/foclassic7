@@ -3,6 +3,7 @@
 #include "npc_common_h.fos"
 #include "npc_planes_h.fos"
 #include "utils_h.fos"
+#include "_maps.fos"
 
 #define DIALOG_ID    (4018)
 // Define quest states & item PIDs
@@ -51,6 +52,7 @@ void r_StartQuest(Critter& player, Critter@ npc)
         else
             player.ReputationBase[FACTION_VAULT_13] += 10;
         
+        player.SetKnownLoc(false, LOCATION_Vault15);
 
         // --- STARTQUEST ITEM LOOT TABLE ---
         

@@ -1,0 +1,26 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 &
+
+[engl]
+{100}{}{Leon}
+{200}{}{You see Leone.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Leon00]}
+{2000}{}{If you want company, rent a hooker. I'm busy.@@Give me a break. Anyone can bust a knee of break fingers. It just don't have the shock people like is used to.}
+{2010}{}{[Done.]}
+{3000}{}{If you want company, rent a hooker. I'm busy.}
+{3010}{}{[Done.]}
+

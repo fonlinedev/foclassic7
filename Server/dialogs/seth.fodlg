@@ -12,7 +12,8 @@ lang=engl
 4 1030 D _var p q_shady_radscorpions = 2 #
 11 1040 D _var p q_shady_radscorpions = 0 D _script dialog@d_IsNotArmed 0  #
 29 1050 D _script dialog@d_IsArmed 0  #
-14 1060 D _var p q_shady_radscorpions = 3 @
+14 1060 D _var p q_shady_radscorpions = 3 #
+28 1070 D _var p q_shady_radscorpions = 1 @
 2 2000 None 0 #
 5 2010 #
 6 2020 #
@@ -39,7 +40,8 @@ lang=engl
 7 8010 D _var p q_shady_radscorpions < 3 #
 8 8020 #
 8 8030 #
-9 8040 @
+9 8040 #
+100 8050 D _script map_shadysands@d_TandiFollower 0  @
 8 9000 None 0 #
 0 9010 @
 4 10000 None 0 #
@@ -115,7 +117,9 @@ lang=engl
 25 28030 #
 25 28040 @
 29 29000 None 0 #
-0 29010 &
+0 29010 @
+100 30000 None 0 #
+0 30010 &
 
 [engl]
 {100}{}{Seth}
@@ -128,6 +132,7 @@ conditions.]}
 {1040}{}{Begin}
 {1050}{}{Armed}
 {1060}{}{After radscorpions}
+{1070}{}{radscorpions ongoing}
 {2000}{}{Thank Dharma you're here wanderer. My girl . . . uh, Tandi, Aradesh's daughter, has been kidnapped. We believe the raiders have her.}
 {2010}{}{Where are these raiders?}
 {2020}{}{Wow. Tough break. Well, I'll see you later.}
@@ -156,6 +161,7 @@ danger to your whole town.}
 {8020}{}{I need more supplies before I can tackle those guys.}
 {8030}{}{I'm working on it.}
 {8040}{}{I decided the little tramp wasn't worth the risk.}
+{8050}{}{She's right here. . . [Tandi approaches]}
 {9000}{}{Please hurry. Only the gods know what they are doing to her.}
 {9010}{}{[Done.]}
 {10000}{}{Our entire town is grateful to you for destroying the radscorpions. Thank you.}
@@ -236,4 +242,6 @@ be in our Town Hall, the building to the south.}
 {28040}{}{Uh-uh.}
 {29000}{}{Welcome to Shady Sands, stranger. Please holster that weapon while you are here.}
 {29010}{}{[Done.]}
+{30000}{}{Thank Dharma you're here!. My girl . . . uh, Tandi, Aradesh is waiting for you!}
+{30010}{}{[Done.]}
 

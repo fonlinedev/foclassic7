@@ -30,6 +30,7 @@
 #define IAN_PID 32
 #define TANDI_PID 68
 
+import void StartFirstTentQuest(Critter& player) from "quest_first_tent";
 
 uint[] LOCKER_PROTECTED_ITEMS = { PID_223_FMJ, PID_SCOUT_HANDBOOK, PID_DOCTORS_BAG, PID_FIRST_AID_BOOK, PID_FIRST_AID_KIT };
 
@@ -49,6 +50,7 @@ void map_init(Map& map, bool firstTime)
         spawnIan(map);        
     }
 }
+
 
 // verify Ian presence
 uint cte_SpawnIan(array<uint>@ values) {
@@ -384,6 +386,10 @@ void ReturnTandi(Critter& cr)
 
 void _CritterOut(Map& map, Critter& cr)
 {
+    if(cr.IsPlayer() && _IsOnline(cr) && GetLocalVar(LVAR_q_first_tent, cr.Id) == 0 && cr.Param[ST_LEVEL] >= 3)
+    {
+        StartFirstTentQuest(cr);
+    }
 }
 
 void UpdateSeth(Critter@ cr, Map@ map)

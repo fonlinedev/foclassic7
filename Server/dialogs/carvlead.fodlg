@@ -1,0 +1,113 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 #
+3 1020 #
+4 1030 @
+2 2000 None 0 #
+5 2010 #
+5 2020 @
+5 3000 None 0 #
+0 3010 @
+3 4000 None 0 #
+6 4010 #
+7 4020 #
+8 4030 #
+9 4040 #
+10 4050 @
+6 5000 None 0 #
+5 5010 #
+12 5020 #
+11 5030 @
+12 6000 None 0 #
+0 6010 @
+11 7000 None 0 #
+0 7010 @
+7 8000 None 0 #
+8 8010 #
+9 8020 #
+10 8030 #
+5 8040 #
+11 8050 @
+8 9000 None 0 #
+7 9010 #
+5 9020 @
+9 10000 None 0 #
+7 10010 #
+5 10020 @
+10 11000 None 0 #
+7 11010 #
+5 11020 @
+4 12000 None 0 #
+5 12010 #
+5 12020 #
+11 12030 #
+11 12040 &
+
+[engl]
+{100}{}{Caravan Leader}
+{200}{}{You see the caravan leader.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> CarvLead09]}
+{1020}{}{[MANUAL: initial branch condition/greeting -> CarvLead00]}
+{1030}{}{[MANUAL: initial branch condition/greeting -> CarvLead07]}
+{2000}{}{OK. You made it. Here's your
+---
+caps. If you want more work, just go talk to the boss again. I'd be more than happy to
+work with you again. I'll put in a good word for you with the boss. Take it easy.}
+{2010}{}{bY bY.}
+{2020}{}{See ya.}
+{3000}{}{[MANUAL: add NPC dialogue for diagram node 'CarvLead11']}
+{3010}{}{[Done.]}
+{4000}{}{Well, here we are. Here's your payment of
+---
+caps. [He pulls out an old dog-eared money bag and gives you the money.] You'll get
+another
+---
+caps if you return with us to the Hub. We'll rest here for a while, but don't go too far
+or the caravan will leave without you.}
+{4010}{}{Aaa... OK.}
+{4020}{}{How long before the caravan leaves?}
+{4030}{}{What can you tell me about Junktown?}
+{4040}{}{What can you tell me about the Boneyard?}
+{4050}{}{What can you tell me about the Brotherhood of Steel?}
+{5000}{}{I don't know if you'll understand this, but we leave in two hours or whenever you're ready.}
+{5010}{}{Um...}
+{5020}{}{Hunh?}
+{5030}{}{go. Gud.}
+{6000}{}{Man, we're hiring dumb ones these days.}
+{6010}{}{[Done.]}
+{7000}{}{[MANUAL: add NPC dialogue for diagram node 'CarvLead12']}
+{7010}{}{[Done.]}
+{8000}{}{We usually leave two hours after arrival. There's nothing here we haven't seen before, though, so if you want to leave earlier we're ready whenever you are.}
+{8010}{}{What can you tell me about Junktown?}
+{8020}{}{What can you tell me about the Boneyard?}
+{8030}{}{What can you tell me about the Brotherhood of Steel?}
+{8040}{}{I think I'll take a look around before we go. See you later.}
+{8050}{}{OK. Let's head back to the Hub. Nothing I want to see here either.}
+{9000}{}{Well, it's quite a bit like the Hub, really. It has its share of problems: gangs, thugs, thieves, you know... the usual stuff. All in all, it's my kind of town. [Laughs]}
+{9010}{}{How long before the caravan leaves?}
+{9020}{}{I think I'll take a look around before we go. See you later.}
+{10000}{}{This part of the Boneyard is called Adytum. The Boneyard is basically run by gangs. Kind
+of a rough area, so watch your step here. Adytum is run by the Regulators. They're
+trying to hold this place together in light of all the gang wars. They're understandably
+suspicious of strangers, so if you haven't spoken to them yet I suggest you do before
+you start wandering around.}
+{10010}{}{How long before the caravan leaves?}
+{10020}{}{I think I'll take a look around before we go. See you later.}
+{11000}{}{Not much I can tell you about them. The Brotherhood keeps to themselves for the most part. A lot of people give them a bad rap, but from what I can tell they're good people. A little fanatical, maybe, but good guys.}
+{11010}{}{How long before the caravan leaves?}
+{11020}{}{I think I'll take a look around before we go. See you later.}
+{12000}{}{Are you ready to go?}
+{12010}{}{Hunh?}
+{12020}{}{No. I'm still looking around.}
+{12030}{}{go!}
+{12040}{}{Yeah. We can go.}
+

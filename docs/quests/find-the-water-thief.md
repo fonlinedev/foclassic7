@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Find the Water Thief
-
+permalink: /quests/find-the-water-thief/
 ---
 
 Quest guide for **Find the Water Thief** in Vault 13.

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Stop the Radscorpions
-
+permalink: /quests/stop-the-radscorpions/
 ---
 
 Quest guide for **Stop the Radscorpions** in Shady Sands.

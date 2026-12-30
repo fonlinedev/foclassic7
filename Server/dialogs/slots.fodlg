@@ -1,0 +1,54 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _item p PID_BOTTLE_CAPS } 10 D _script dialog@d_QuestTimeoutReady 0  #
+5 1020 D _script dialog@d_QuestTimeoutNotReady 0  #
+3 1030 @
+2 2000 None 0 #
+4 2010 D _item p PID_BOTTLE_CAPS } 10 R _item p PID_BOTTLE_CAPS - 10 R _script dialog@r_QuestTimeout 1 1 #
+0 2020 @
+3 3000 None 0 #
+0 3010 @
+4 4000 slots@dlg_Score 0 #
+4 4010 D _item p PID_BOTTLE_CAPS } 10 R _item p PID_BOTTLE_CAPS - 10 #
+27 4020 R _script slots@HitMachine 0  #
+0 4030 @
+5 5000 None 0 #
+0 5010 @
+27 6000 None 0 #
+0 6010 R _script dialog@r_QuestTimeout 1 24 @
+28 7000 None 0 #
+0 7010 @
+29 8000 None 0 &
+
+[engl]
+{100}{}{Slot Machine}
+{200}{}{You see a battered pre-War slot machine.}
+{1000}{}{Predialogue installations}
+{1010}{}{Insert 10 cap and pull the lever.}
+{1020}{}{time out}
+{1030}{}{no money}
+{2000}{}{Insert 10 cap to play slots.}
+{2010}{}{Pull the lever (10 cap).}
+{2020}{}{Walk away.}
+{3000}{}{[You need a minimum of 10 caps to play slots.]}
+{3010}{}{Walk away.}
+{4000}{}{The reels spin and stop! Current score: @lex score@.}
+{4010}{}{Pull the lever again (10 cap).}
+{4020}{}{[Hit the machine!]}
+{4030}{}{Walk away.}
+{5000}{}{[You gambled too much on this machine . . .]}
+{5010}{}{Walk away.}
+{6000}{}{[It has no effect]}
+{6010}{}{Try again tomorrow. . .}
+{7000}{}{[You hurt your arm]}
+{7010}{}{Damn . . .}
+{8000}{}{[Your bet got stuck and you lost it]}
+{100000001}{}{"INSERT CAPS TO WIN BIG!"@@"FEELING LUCKY, CITIZEN?"@@*Whirrrr... clack-clack-clack!*@@*Bzzzt...* "INSERT CAPS"@@*Static crackle* "...WIN... BIG..."}
+

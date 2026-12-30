@@ -17,6 +17,8 @@ import bool   IsCompanion(Critter& follower) from "follower";
 import bool LockerOpen(Item& item) from "lockers";
 import bool LockerClose(Item& item) from "lockers";
 
+#define GARBAGE_TIMEOUT    (REAL_DAY(1))      // 7 days for left out cars and stuff
+
 enum TandiQuestState
 {
     TANDI_NOT_STARTED   = 0,
@@ -53,10 +55,38 @@ void map_init(Map& map, bool firstTime)
     {
         map.SetTurnBasedAvailability(true);
         spawnLockers(map);
+        uint[] values = { map.GetLocation().Id };
+        uint eventId = CreateTimeEvent(AFTER(GARBAGE_TIMEOUT), "e_DeleteMap", values, true);
+        map.SetData(MAP_DATA_DELETE_ENCOUNTER, eventId);
     }
     map.SetEvent(MAP_EVENT_IN_CRITTER, "_CritterIn");
     uint[] values = { map.GetProtoId() };
     spawnTandi(map);
+
+    map.SetEvent(MAP_EVENT_FINISH, "_Finish");
+    map.SetEvent(MAP_EVENT_IN_CRITTER, "_CritterIn");
+}
+
+uint e_DeleteMap(array<uint>@ values)
+{
+    Location@ loc = GetLocation(values[0]);
+    if(!valid(loc))
+        return 0;
+
+    if(LocationHasCritters(loc, FIND_ONLY_PLAYERS | FIND_ALL))
+        return REAL_HOUR(1);
+
+    DeleteLocation(values[0]);
+    return 0;
+}
+
+void _Finish(Map& map, bool deleted)
+{
+    if(!deleted)
+        return;
+
+    uint eventId = map.GetData(MAP_DATA_DELETE_ENCOUNTER);
+    EraseTimeEvent(eventId);
 }
 
 void door_init(Item& item, bool firstTime)

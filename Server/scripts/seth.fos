@@ -63,6 +63,7 @@ void _OnPlayerMessage(Critter& npc, Critter& player, int num, int val)
  
         if(rep < 1000 && armed)
         {
+            player.Wait(1000);
             RunDialog(player, npc, DIALOG_SETH_ID, true);
         }
         else if(rep < 1000 && !armed)
@@ -84,6 +85,7 @@ void _OnPlayerMessage(Critter& npc, Critter& player, int num, int val)
         bool armed = d_IsArmed(player, npc);
         if(rep < 1000 && armed)
         {
+            player.Wait(1000);
             player.SendMessage(
                 MSG_ATTACK_ME,
                 0,

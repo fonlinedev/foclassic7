@@ -1,0 +1,606 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+7 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
+9 1020 D _var p name_mem_npc_player = 1 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+0 3010 @
+4 4000 None 0 #
+0 4010 @
+5 5000 None 0 #
+9 5010 @
+7 6000 None 0 #
+16 6010 D _param p ST_INTELLECT } 3 #
+65506 6020 D _param p ST_INTELLECT } 3 #
+12 6030 D _param p ST_INTELLECT } 5 #
+0 6040 D _param p ST_INTELLECT } 3 #
+15 6050 D _param p ST_INTELLECT < 3 @
+9 7000 None 0 #
+16 7010 D _param p ST_INTELLECT } 3 #
+65506 7020 D _param p ST_INTELLECT } 3 #
+12 7030 D _param p ST_INTELLECT } 3 #
+65506 7040 D _param p ST_INTELLECT } 3 #
+14 7050 D _param p ST_INTELLECT } 5 #
+0 7060 D _param p ST_INTELLECT } 3 #
+15 7070 D _param p ST_INTELLECT < 3 @
+10 8000 None 0 #
+16 8010 @
+16 9000 None 0 #
+0 9010 #
+18 9020 #
+19 9030 #
+28 9040 #
+21 9050 #
+22 9060 #
+23 9070 @
+18 10000 None 0 #
+24 10010 @
+24 11000 None 0 #
+0 11010 #
+29 11020 #
+32 11030 #
+33 11040 #
+34 11050 @
+29 12000 None 0 #
+0 12010 #
+39 12020 #
+40 12030 #
+41 12040 #
+42 12050 @
+39 13000 None 0 #
+0 13010 #
+56 13020 #
+57 13030 #
+58 13040 @
+56 14000 None 0 #
+0 14010 #
+29 14020 #
+72 14030 #
+73 14040 @
+58 15000 None 0 #
+29 15010 @
+72 16000 None 0 #
+0 16010 #
+29 16020 #
+78 16030 @
+78 17000 None 0 #
+0 17010 @
+73 18000 None 0 #
+0 18010 #
+62 18020 @
+62 19000 None 0 #
+0 19010 @
+57 20000 None 0 #
+0 20010 @
+40 21000 None 0 #
+0 21010 #
+58 21020 #
+59 21030 #
+60 21040 @
+59 22000 None 0 #
+0 22010 #
+58 22020 #
+60 22030 @
+60 23000 None 0 #
+0 23010 #
+58 23020 #
+59 23030 @
+41 24000 None 0 #
+0 24010 @
+42 25000 None 0 #
+0 25010 @
+32 26000 None 0 #
+0 26010 #
+22 26020 #
+24 26030 #
+46 26040 #
+47 26050 #
+48 26060 @
+22 27000 None 0 #
+0 27010 @
+46 28000 None 0 #
+0 28010 #
+22 28020 #
+24 28030 #
+47 28040 @
+47 29000 None 0 #
+0 29010 #
+22 29020 #
+24 29030 #
+47 29040 #
+61 29050 @
+61 30000 None 0 #
+0 30010 @
+48 31000 None 0 #
+62 31010 #
+63 31020 @
+63 32000 None 0 #
+0 32010 @
+33 33000 None 0 #
+49 33010 #
+49 33020 #
+50 33030 #
+51 33040 @
+49 34000 None 0 #
+0 34010 #
+22 34020 #
+24 34030 #
+50 34040 #
+50 34050 #
+64 34060 @
+50 35000 None 0 #
+0 35010 @
+64 36000 None 0 #
+0 36010 #
+22 36020 #
+24 36030 @
+51 37000 None 0 #
+0 37010 #
+22 37020 #
+24 37030 #
+64 37040 @
+34 38000 None 0 #
+52 38010 #
+53 38020 @
+52 39000 None 0 #
+65 39010 #
+66 39020 #
+67 39030 @
+65 40000 None 0 #
+74 40010 @
+74 41000 None 0 #
+0 41010 #
+22 41020 #
+24 41030 @
+66 42000 None 0 #
+74 42010 @
+67 43000 None 0 #
+74 43010 @
+53 44000 None 0 #
+65 44010 #
+68 44020 #
+66 44030 #
+66 44040 @
+68 45000 None 0 #
+74 45010 @
+19 46000 None 0 #
+25 46010 #
+26 46020 @
+25 47000 None 0 #
+24 47010 @
+26 48000 None 0 #
+24 48010 @
+20 49000 None 0 #
+27 49010 #
+28 49020 @
+27 50000 None 0 #
+35 50010 #
+36 50020 @
+35 51000 None 0 #
+16 51010 @
+36 52000 None 0 #
+0 52010 @
+28 53000 None 0 #
+37 53010 #
+38 53020 @
+37 54000 None 0 #
+0 54010 #
+54 54020 #
+55 54030 @
+54 55000 None 0 #
+69 55010 #
+70 55020 #
+35 55030 #
+35 55040 @
+69 56000 None 0 #
+75 56010 @
+75 57000 None 0 #
+0 57010 @
+70 58000 None 0 #
+35 58010 #
+76 58020 #
+79 58030 @
+76 59000 None 0 #
+79 59010 @
+79 60000 None 0 #
+0 60010 @
+77 61000 None 0 #
+62 61010 #
+79 61020 @
+55 62000 None 0 #
+62 62010 #
+71 62020 @
+71 63000 None 0 #
+0 63010 @
+38 64000 None 0 #
+16 64010 @
+21 65000 None 0 #
+16 65010 @
+23 66000 None 0 #
+30 66010 #
+31 66020 @
+30 67000 None 0 #
+0 67010 #
+23 67020 #
+43 67030 @
+43 68000 None 0 #
+16 68010 @
+31 69000 None 0 #
+44 69010 #
+45 69020 @
+44 70000 None 0 #
+9 70010 @
+45 71000 None 0 #
+0 71010 @
+11 72000 None 0 #
+0 72010 #
+0 72020 #
+0 72030 #
+0 72040 @
+12 73000 None 0 #
+65505 73010 @
+13 74000 None 0 #
+0 74010 #
+0 74020 #
+0 74030 #
+0 74040 @
+14 75000 None 0 #
+0 75010 @
+15 76000 None 0 #
+17 76010 #
+17 76020 @
+17 77000 None 0 #
+0 77010 @
+6 78000 None 0 #
+9 78010 @
+8 79000 None 0 #
+0 79010 &
+
+[engl]
+{100}{}{Beth}
+{200}{}{You see Beth, owner of the Weapon Shop.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Beth56]}
+{1020}{}{welcome back}
+{2000}{}{[MANUAL: add NPC dialogue for diagram node 'Get_Stuff']}
+{2010}{}{[Done.]}
+{3000}{}{Excuse me, sir. Please put your weapon down.
+---
+Excuse me, ma'am. Please put your weapon down.}
+{3010}{}{[Done.]}
+{4000}{}{I'm sorry but I won't help you unless you put your weapon away. This is a shop not an
+arena.}
+{4010}{}{[Done.]}
+{5000}{}{Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?@@
+Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?}
+{5010}{}{[MANUAL: add player response/transition -> Beth01]}
+{6000}{}{Hi there. How can I help you?}
+{6010}{}{Can I ask you some questions?}
+{6020}{}{I want to buy something.}
+{6030}{}{Is there anyplace in town I should avoid?}
+{6040}{}{Nothing. Bye.}
+{6050}{}{Ruk?}
+{7000}{}{Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?@@
+Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?}
+{7010}{}{Can I ask you some questions?}
+{7020}{}{I want to buy something.}
+{7030}{}{Is there anyplace in town I should avoid?}
+{7040}{}{I have something to sell.}
+{7050}{}{How does someone make money around here?}
+{7060}{}{Nothing. Bye.}
+{7070}{}{Ruk?}
+{8000}{}{Of course you can, don't be silly.}
+{8010}{}{[MANUAL: add player response/transition -> Beth02]}
+{9000}{}{Of course you can, don't be silly.}
+{9010}{}{Thanks, that's all. Bye.}
+{9020}{}{What's the word out on the street about the missing caravans?}
+{9030}{}{What do you know about the Deathclaw?}
+{9040}{}{What can you tell me about Decker?}
+{9050}{}{Is there anyplace in town I should avoid?}
+{9060}{}{What can you tell me about the different merchants?}
+{9070}{}{Have you heard any good rumors?}
+{10000}{}{Some people think the Water Merchants are responsible, but I don't think so. I think it was that darn Deathclaw, or maybe the people over at the Brotherhood of Steel.}
+{10010}{}{Can I ask you some questions?}
+{11000}{}{Of course you can, don't be silly.}
+{11010}{}{Okay, well I got to go.}
+{11020}{}{Thanks, let's get back to the merchants.}
+{11030}{}{Why don't you think it's the Water Merchants?}
+{11040}{}{What exactly is a Deathclaw?}
+{11050}{}{Why do you think it was the Brotherhood of Steel?}
+{12000}{}{What else would you like to know about?}
+{12010}{}{That's all. Thanks for the information.}
+{12020}{}{The Water Merchants.}
+{12030}{}{The Crimson Caravan.}
+{12040}{}{The Far Go Traders.}
+{12050}{}{The City Council.}
+{13000}{}{They're in charge of all the water. Greedy people, I wouldn't want to work for them.
+Their pay is the worst and the jobs are just as bad.}
+{13010}{}{Thanks, bye.}
+{13020}{}{Did they always control all the water?}
+{13030}{}{Are they the ones behind the missing caravans?}
+{13040}{}{Thanks, another question about the merchants . . .}
+{14000}{}{No. From what I've heard, a while back a group of merchants seized control of the water
+tower and proclaimed that they were the water merchants and people had to get water from
+them. The merchant war raged on for years until a man named Roy Greene - yeah, Justin's
+Grandfather, that's it - helped to negotiate an agreement that ended the war.}
+{14010}{}{Thanks, bye.}
+{14020}{}{Thanks, another question about the merchants . . .}
+{14030}{}{What kind of agreement?}
+{14040}{}{Damn! Sorry I asked.}
+{15000}{}{What else would you like to know about?}
+{15010}{}{[MANUAL: add player response/transition -> Beth24]}
+{16000}{}{Well he set up the city council and set a limit on the price of water. Personally I
+think they should have beat the tar out of them - oh, sorry. I mean they should have
+showed them who's boss.}
+{16010}{}{Thanks, bye.}
+{16020}{}{Thanks, another question about the merchants . . .}
+{16030}{}{Great. I didn't need quite that much information but thanks just the same.}
+{17000}{}{Sorry I tend to get carried away with myself. Was there anything else you wanted to know about?}
+{17010}{}{Thanks, bye.}
+{18000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth27a']}
+{18010}{}{[MANUAL: add player response/transition -> BethEnd]}
+{18020}{}{[MANUAL: add player response/transition -> BigDownReact]}
+{19000}{}{[MANUAL: add NPC dialogue for diagram node 'BigDownReact']}
+{19010}{}{[Done.]}
+{20000}{}{Personally I don't think so. I think it was the Deathclaw or maybe the Brotherhood of
+Steel.}
+{20010}{}{Thanks, bye.}
+{21000}{}{The Crimson Caravan are a bunch of crazy people. They will do any job, no matter what
+the risk. I'm surprised they aren't missing more caravans than they are.}
+{21010}{}{Thanks, bye.}
+{21020}{}{Thanks, another question about the merchants . . .}
+{21030}{}{They're missing caravans too?}
+{21040}{}{How risky?}
+{22000}{}{Actually all the merchants have had a few caravans disappear. The Far Go Traders are
+just unlucky, I suppose.}
+{22010}{}{Thanks, bye.}
+{22020}{}{Thanks, another question about the merchants . . .}
+{22030}{}{How risky?}
+{23000}{}{They will pass right through an area known to be attacked by raiders. They charge a lot
+so they can hire extra hands. The pay's great but you have to be alive to spend it,
+right?}
+{23010}{}{Thanks, bye.}
+{23020}{}{Thanks, another question about the merchants.}
+{23030}{}{They're missing caravans too?}
+{24000}{}{The Far Go Traders pay well and their jobs aren't too deadly. Butch owns this shop, a
+good man. They're fair and let me do as I please with the place; I like working with
+them. Plus you get a discount on anything you buy here if you work for Butch.}
+{24010}{}{Thanks, bye.}
+{25000}{}{There are six representatives two from each of the main merchant groups. Everything
+needs at least four votes to be passed. They can never agree on anything.}
+{25010}{}{Thanks, bye.}
+{26000}{}{Because, like I've been telling everyone, they've had a few caravans disappear too.
+Nothing like what's happening to the Far Go Traders, but they are being affected.}
+{26010}{}{Thanks, but I have to go.}
+{26020}{}{Thanks, let's get back to the merchants.}
+{26030}{}{Another question about the missing caravans . . .}
+{26040}{}{They could be lying or it could be part of their plan to make you believe them.}
+{26050}{}{Why would it happen to the Far Go Traders more than the others?}
+{26060}{}{You're full of crap!}
+{27000}{}{Well, there are three main merchant groups. There's the Water Merchants, the Crimson
+Caravan, and the Far Go Traders. They also run the city council. What do you want to
+know about?}
+{27010}{}{Thanks, bye.}
+{28000}{}{Good thought, but I highly doubt it. They've been sabotaging each other for years, but
+this is not their style. They wouldn't spend that much money to take out the caravans.
+Plus all the caravans are very heavily guarded. You would think someone would escape.
+They don't have the man power or the cash to pull that off. There would have been at
+least one survivor.}
+{28010}{}{Thanks, but I have to go.}
+{28020}{}{Thanks, let's get back to the merchants.}
+{28030}{}{Another question about the missing caravans . . .}
+{28040}{}{Yeah, but why would it happen to the Far Go Traders more than the others?}
+{29000}{}{Bad luck? I don't know, maybe they're traveling along different routes than the others.
+Maybe because they aren't as heavily guarded as the Crimson Caravan but . . . they might
+have better cargo than the Water Merchants. Who knows. There doesn't seem to be any
+clear difference between the three.}
+{29010}{}{Thanks, but I have to go.}
+{29020}{}{Thanks, let's get back to the merchants.}
+{29030}{}{Another question about the missing caravans . . .}
+{29040}{}{The Water Merchants could be lying or it could be part of their plan, to make you
+believe them.}
+{29050}{}{You NEVER stop talking do you!}
+{30000}{}{Excuse me! You're free to leave at any time. If you didn't want the answer you shouldn't have asked.}
+{30010}{}{Thanks, bye.}
+{31000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth40a']}
+{31010}{}{[MANUAL: add player response/transition -> BigDownReact]}
+{31020}{}{[MANUAL: add player response/transition -> Beth41]}
+{32000}{}{Excuse you! You're awfully quick to judge, are you afraid of the truth?}
+{32010}{}{[Done.]}
+{33000}{}{The Deathclaw is the most evil thing to rise out of the ashes after the War. Some say
+it's a powerful ghost from the war that haunts the land. It's no ghost, it's as real as
+you and me. It's 20 feet tall with teeth as big as your arm. It's some kind of demon
+that found it's way here when the world was engulfed in fire.}
+{33010}{}{Uh, sorry I asked.}
+{33020}{}{Do you know anything else about the Deathclaw?}
+{33030}{}{You're crazy! I should just end your misery right here and now.}
+{33040}{}{Wow! Do you know where it is?}
+{34000}{}{Well, I know this old mutant in Old Town named Harold. He's seen it. He's the 'only' one that's seen it and lived.}
+{34010}{}{I'll check it out. See ya.}
+{34020}{}{Thanks, let's get back to the merchants.}
+{34030}{}{Another question about the missing caravans . . .}
+{34040}{}{Yeah, sure, and I'm the Deathclaw's daddy}
+{34050}{}{Yeah, sure, and I'm the Deathclaw's mommy.}
+{34060}{}{The only one that's seen it and lived?}
+{35000}{}{You'll see!}
+{35010}{}{[Done.]}
+{36000}{}{Uncle Slappy over in Old Town talks about it sometimes, but he's just a crazy old fool.}
+{36010}{}{Thanks. I'll check it out. Bye.}
+{36020}{}{Thanks, let's get back to the merchants.}
+{36030}{}{Another question about the missing caravans . . .}
+{37000}{}{Yeah, pretty amazing isn't it. It's down to the southwest somewhere. There's an old
+mutant in Old Town named Harold who actually saw this thing in its lair. Nicest Skag I
+know.}
+{37010}{}{Thanks. I'll check it out. Bye.}
+{37020}{}{Thanks, let's get back to the merchants.}
+{37030}{}{Another question about the missing caravans . . .}
+{37040}{}{Anyone else you know who might have some information about the Death Claw?}
+{38000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth35a']}
+{38010}{}{[MANUAL: add player response/transition -> Beth54]}
+{38020}{}{[MANUAL: add player response/transition -> Beth53]}
+{39000}{}{Like you don't know. You're obviously one of them, walking around in that metal suit.
+You're all a bunch of sick people.}
+{39010}{}{Yeah, so. Aren't we all?}
+{39020}{}{I had no idea.}
+{39030}{}{I don't know what you're getting at, but I can assure you nothing 'sick' is going on at
+the Brotherhood.}
+{40000}{}{Uhh . . . well, yeah . . . umm You . . . I . . . Is there anything else you needed?}
+{40010}{}{[MANUAL: add player response/transition -> Beth60]}
+{41000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth60']}
+{41010}{}{No, that's it. Bye.}
+{41020}{}{Thanks, let's get back to the merchants.}
+{41030}{}{Another question about the missing caravans . . .}
+{42000}{}{You never know what a person's really like behind closed doors. You've got to be careful
+with who you associate yourself with. Was there anything else you needed?}
+{42010}{}{[MANUAL: add player response/transition -> Beth60]}
+{43000}{}{Sure, whatever you say. Was there anything else that I can do for you?}
+{43010}{}{[MANUAL: add player response/transition -> Beth60]}
+{44000}{}{Why, you don't know? [whispering] I heard that they make human sacrifices and do all sorts of other terrible things!}
+{44010}{}{Yes, we do. What's wrong with that?}
+{44020}{}{As a 'MEMBER' of the Brotherhood, I can ASSURE you that NOTHING like that is going on!}
+{44030}{}{Really? I've been there, they seemed strange but not that bad.}
+{44040}{}{Really? I had no idea.}
+{45000}{}{You're a . . . ? I mean. I didn't mean . . . Umm . . . Lovely day we're having. Don't
+you think so? So, was there anything else I can do for you?}
+{45010}{}{[MANUAL: add player response/transition -> Beth60]}
+{46000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth02a']}
+{46010}{}{[MANUAL: add player response/transition -> Beth37]}
+{46020}{}{[MANUAL: add player response/transition -> Beth38]}
+{47000}{}{Well, I thought that it was destroying the caravans, but I guess not. It's still out
+there though. There are too many rumors floating around for it not to exist.}
+{47010}{}{Can I ask you some questions?}
+{48000}{}{I think that's what's taking the caravans. It could also be the Brotherhood of Steel; they're a strange bunch. Some people think it's the Water Merchants, but they're wrong.}
+{48010}{}{Can I ask you some questions?}
+{49000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth02b']}
+{49010}{}{[MANUAL: add player response/transition -> Beth66]}
+{49020}{}{[MANUAL: add player response/transition -> Beth14]}
+{50000}{}{Did you hear? He's dead! I'm overjoyed! That's the best thing that's ever happened to this city.
+---
+I already told you. He's dead! Let's just forget about him, his name brings back bad memories.}
+{50010}{}{Oh, yeah.}
+{50020}{}{Yeah, he deserved it and I don't feel bad about doing it.}
+{51000}{}{Is there anything else I can do for you?}
+{51010}{}{Can I ask you some questions?}
+{52000}{}{You did it? Really? I love you! [Beth looks over at Sid] Don't even think about it wise guy . . . Here, to show my gratitude . . . [Beth gives you six stimpaks.] It's not much,
+but I really appreciate it!
+---
+You did it? Really? You're the best! You have no idea how happy I was to hear that he was dead. Here take these . . . [Beth gives you six stimpaks.] It's not much, but I
+really appreciate it!}
+{52010}{}{[Done.]}
+{53000}{}{Now there's someone you don't ever want to mess with, he scares me. He 'owns' the Maltese Falcon.}
+{53010}{}{Why did you say it like that? He 'owns' the Maltese Falcon.}
+{53020}{}{Why does he scare you?}
+{54000}{}{Sorry, it just reminds me of a friend that used to own it before him. Decker wanted it really bad, but my friend wouldn't sell. Two days later they found him dead in a back alley of Old Town.}
+{54010}{}{Sorry, but I have to go.}
+{54020}{}{Why do you think Decker's responsible?}
+{54030}{}{Well he should have known better than to mess with Decker.}
+{55000}{}{My friend was a clean freak. He wouldn't come within a hundred yards of Old Town. He was shot with a Magnum; no one in Old Town could afford one of those. Plus, he was shot once in the head and twice in the back. Does that sound like a robbery? My friend was just trying to get his life back.}
+{55010}{}{Hey, I like his style. After you kill him, put his body in the place he despises the
+most.}
+{55020}{}{Get his life back?}
+{55030}{}{I'm sorry to hear that.}
+{55040}{}{Oh, okay.}
+{56000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth16a']}
+{56010}{}{[MANUAL: add player response/transition -> Beth22]}
+{57000}{}{You make me sick, please leave. I'm sure he's missing your company.}
+{57010}{}{[Done.]}
+{58000}{}{You probably don't understand, but most of us look forward to the day when we own our own lives. When our lives don't belong to the merchants or the money lenders.}
+{58010}{}{Oh, thanks.}
+{58020}{}{Don't you ever stop talking?!}
+{58030}{}{That's the dumbest thing I've ever heard!}
+{59000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth17a']}
+{59010}{}{[MANUAL: add player response/transition -> Beth19]}
+{60000}{}{Well, excuse me. YOU asked.}
+{60010}{}{[Done.]}
+{61000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth17b']}
+{61010}{}{[MANUAL: add player response/transition -> BigDownReact]}
+{61020}{}{[MANUAL: add player response/transition -> Beth19]}
+{62000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth15a']}
+{62010}{}{[MANUAL: add player response/transition -> BigDownReact]}
+{62020}{}{[MANUAL: add player response/transition -> Beth21]}
+{63000}{}{That gives him no right to kill anyone.}
+{63010}{}{[Done.]}
+{64000}{}{He's the deadliest person in the Hub; most say that he runs this place, not the merchants or the police. If you ever cross him, watch out.}
+{64010}{}{Can I ask you some questions?}
+{65000}{}{Oh yes. You ought to stay as far away from the Maltese Falcon as you possibly can.
+Decker and his greasy lapdog Kane are bad news. They'll eat you alive if you're not
+careful. I'd also give Lorenzo at the Friendly Lending company a wide berth.}
+{65010}{}{Can I ask you some questions?}
+{66000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth03a']}
+{66010}{}{[MANUAL: add player response/transition -> Beth03]}
+{66020}{}{[MANUAL: add player response/transition -> Beth12]}
+{67000}{}{Well, I'm not one to gossip, but I heard that Decker's death is somehow related to the
+assassination hit on Jain.
+---
+There is something else. I know someone who knows someone that says that they saw three extremely large robed figures go into the Maltese Falcon right before the murders.
+---
+There is something else. Someone killed Jain, the High Priestess of the Children of the Cathedral. I don't care for them myself, but I don't know what she could have done to deserve that.
+---
+There is something else. A merchant friend of mine saw a group of mutants wandering around in the desert up past the Brotherhood of Steel, far to the Northwest.
+---
+There is something else. The Children of the Cathedral have been asking people where you are. I'd be careful. They're a strange bunch.
+---
+Well, I'm not one to gossip, but I heard that Decker's death is somehow related to the assassination hit on Jain.
+---
+Well, I usually don't talk behind people's backs, but I know someone who knows someone that says that they saw three extremely large robed figures go into the Maltese Falcon right before the murders.
+---
+Well, I usually don't talk behind people's backs, but someone killed Jain, the High Priestess of the Children of the Cathedral. I don't care for them myself, but I don't
+know what she could have done to deserve that.
+---
+Well, I usually don't talk behind people's backs, but a merchant friend of mine saw a group of mutants wandering around in the desert up past the Brotherhood of Steel, far to the Northwest.
+---
+Well, I usually don't talk behind people's backs, but the Children of the Cathedral have been asking people where you are. I'd be careful. They're a strange bunch.}
+{67010}{}{Okay, thanks.}
+{67020}{}{Anything else?}
+{67030}{}{Thanks, can I as you another question?}
+{68000}{}{Sure.}
+{68010}{}{[MANUAL: add player response/transition -> Beth02]}
+{69000}{}{No, that's all. Was there something else you wanted to talk about?}
+{69010}{}{Yes.}
+{69020}{}{No.}
+{70000}{}{What else can I do for you?}
+{70010}{}{[MANUAL: add player response/transition -> Beth01]}
+{71000}{}{Well come back soon. Don't be a stranger.}
+{71010}{}{[Done.]}
+{72000}{}{Goodbye.
+---
+Goodbye.
+---
+Oh, that's right. You're working for Butch, you get the 15% discount.}
+{72010}{}{Thanks.}
+{72020}{}{Ook.}
+{72030}{}{Thanks.}
+{72040}{}{Ook.}
+{73000}{}{Oh yes. You ought to stay as far away from the Maltese Falcon as you possibly can. Decker and his greasy lapdog Kane are bad news. They'll eat you alive if you're not careful. I'd also give Lorenzo at the Friendly Lending company a wide berth.}
+{73010}{}{Tell me more about . . .}
+{74000}{}{Goodbye.
+---
+Goodbye.
+---
+Oh, that's right. You're working for Butch, you get the 15% discount.}
+{74010}{}{Thanks.}
+{74020}{}{Ook.}
+{74030}{}{Thanks.}
+{74040}{}{Ook.}
+{75000}{}{Well I'm not hiring but there's a job post in the center of the Merchant Market, you
+might want to check there.}
+{75010}{}{Okay, thanks.}
+{76000}{}{I'm sorry, what was that?}
+{76010}{}{Klug?}
+{76020}{}{Ruk!}
+{77000}{}{I'm sorry, I don't understand. Please come back when you are feeling better.}
+{77010}{}{[Done.]}
+{78000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth65']}
+{78010}{}{[MANUAL: add player response/transition -> Beth01]}
+{79000}{}{[MANUAL: add NPC dialogue for diagram node 'Put_Stuff']}
+{79010}{}{[Done.]}
+

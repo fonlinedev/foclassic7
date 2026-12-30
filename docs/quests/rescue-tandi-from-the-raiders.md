@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Rescue Tandi from the Raiders
-
+permalink: /quests/rescue-tandi-from-the-raiders/
 ---
 
 Quest guide for **Rescue Tandi from the Raiders** in Shady Sands.

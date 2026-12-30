@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Improve Shady Sands' Agriculture
-
+permalink: /quests/improve-shady-sands-agriculture/
 ---
 
 Quest guide for **Improve Shady Sands' Agriculture**.

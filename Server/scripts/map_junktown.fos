@@ -625,3 +625,29 @@ uint e_SkulzWaitMap(array<uint>@ values)
 
     return 0;
 }
+
+void r_SendPlayerToJail(Critter& player, Critter@ npc)
+{
+    Map@ map = GetMapByPid(MAP_JunktownSouth, 0);
+    if(!valid(map))
+        return;
+    GameVar@ jailVar = GetLocalVar(LVAR_q_jt_jail, player.Id);    
+    if (!valid(jailVar))
+        return;
+    jailVar = 1;
+    GameVar@ jailVarId = GetLocalVar(LVAR_q_jt_jail_npcid, player.Id);
+    if (!valid(jailVarId))
+        return;
+    jailVarId = npc.Id;
+    player.TransitToMap(map.Id, 99);
+    cellTimeout(player, npc, 1);
+}
+
+void cellTimeout(Critter& player, Critter@ npc, int timeout)
+{
+    if(!valid(player) || !valid(npc))
+        return;
+
+    GameVar@ var = GetUnicumVar(UVAR_quest_timeout, npc.Id, player.Id);
+    var = AFTER(GAME_HOUR(timeout));
+}

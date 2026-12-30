@@ -14,7 +14,7 @@
 
 
 #define TRANSFER_RADIUS    (500)
-#define GARBAGE_TIMEOUT    (REAL_DAY(7))      // 7 days for left out cars and stuff
+#define GARBAGE_TIMEOUT    (REAL_DAY(1))      // 7 days for left out cars and stuff
 
 void map_init(Map& map, bool firstTime)
 {

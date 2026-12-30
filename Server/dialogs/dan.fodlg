@@ -1,0 +1,232 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+6 1010 D _param p ST_INTELLECT } 5 #
+2 1020 D _param p ST_INTELLECT < 5 @
+2 2000 None 0 #
+0 2010 @
+3 3000 None 0 #
+7 3010 #
+8 3020 #
+9 3030 #
+10 3040 #
+0 3050 @
+7 4000 None 0 #
+0 4010 #
+11 4020 #
+12 4030 @
+11 5000 None 0 #
+0 5010 #
+0 5020 #
+12 5030 @
+12 6000 None 0 #
+0 6010 @
+8 7000 None 0 #
+7 7010 #
+13 7020 #
+14 7030 #
+0 7040 @
+13 8000 None 0 #
+7 8010 #
+0 8020 #
+16 8030 @
+16 9000 None 0 #
+0 9010 #
+17 9020 @
+17 10000 None 0 #
+20 10010 #
+21 10020 @
+20 11000 None 0 #
+25 11010 #
+26 11020 @
+25 12000 None 0 #
+0 12010 @
+30 13000 None 0 #
+0 13010 @
+26 14000 None 0 #
+7 14010 #
+21 14020 @
+21 15000 None 0 #
+0 15010 @
+14 16000 None 0 #
+0 16010 #
+17 16020 @
+9 17000 None 0 #
+0 17010 #
+15 17020 @
+15 18000 None 0 #
+0 18010 #
+18 18020 #
+19 18030 @
+18 19000 None 0 #
+0 19010 #
+22 19020 #
+22 19030 #
+23 19040 #
+24 19050 @
+22 20000 None 0 #
+27 20010 #
+27 20020 #
+28 20030 #
+29 20040 @
+27 21000 None 0 #
+0 21010 #
+0 21020 #
+0 21030 @
+28 22000 None 0 #
+0 22010 #
+0 22020 #
+0 22030 @
+29 23000 None 0 #
+0 23010 @
+23 24000 None 0 #
+0 24010 @
+24 25000 None 0 #
+0 25010 @
+19 26000 None 0 #
+0 26010 #
+18 26020 @
+10 27000 None 0 #
+0 27010 @
+4 28000 None 0 #
+0 28010 @
+5 29000 None 0 #
+9 29010 D _param p ST_INTELLECT } 5 #
+10 29020 D _param p ST_INTELLECT < 5 #
+0 29030 D _param p ST_INTELLECT } 5 @
+6 30000 None 0 #
+7 30010 D _param p ST_INTELLECT } 5 #
+8 30020 D _param p ST_INTELLECT } 5 #
+9 30030 D _param p ST_INTELLECT } 5 #
+10 30040 D _param p ST_INTELLECT < 5 &
+
+[engl]
+{100}{}{Dan}
+{200}{}{You see Dan.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
+conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Dan00]}
+{1020}{}{dumb}
+{2000}{}{What the hell are you doing here? Get out!}
+{2010}{}{[Done.]}
+{3000}{}{Why, hello again! How are ya' doin'?}
+{3010}{}{I want to join a caravan.}
+{3020}{}{Uh, what services do you offer, exactly?}
+{3030}{}{Why the hell where you yelling at that poor kid?!}
+{3040}{}{Yuk.}
+{3050}{}{Fine. Bye.}
+{4000}{}{Well, I don't have any openings but ya' might wanna check with the Big Three. There's a
+job post in the Merchant Market that might be of some help ta ya'. That's where they,
+and others, get their men.
+---
+Well, I don't have any openings but ya' might wanna check with the Big Three. There's a
+job post in the Merchant Market that might be of some help ta ya'. That's where they,
+and others, get their men.
+---
+Oh, sorry . . . and women of course.}
+{4010}{}{Okay, thanks.}
+{4020}{}{You don't have any openings? Are you a merchant, too?}
+{4030}{}{Which way to the Merchant Market?}
+{5000}{}{Well no, not exactly. I work very closely with most of the smaller merchant groups,
+though, and I know we're not hiring.}
+{5010}{}{Your loss.}
+{5020}{}{Okay, see ya' later, Dan.}
+{5030}{}{So where's this Merchant Market?}
+{6000}{}{Just go straight down this road. It's smack dab in the center of the Hub -- ya' can't miss it.}
+{6010}{}{[Done.]}
+{7000}{}{Why, I manage the care for perddy much all of the Caravan's wagons and Brahmin in these parts. If they ever need anything for their caravans, I'm the one they talk to. Hell, the Big Three deal with me exclusively.}
+{7010}{}{Really? That's nice. I want to join a caravan.}
+{7020}{}{Who are the Big Three?}
+{7030}{}{Well aren't you important.}
+{7040}{}{Well, I got to go. Bye.}
+{8000}{}{@sex@|Damn, son. Have ya' been locked up all yer life in a cave or somethin'? The Big Three are the three largest Merchant groups in the world. Well, okay, maybe not the world, but they sure as hell cover a large portion; 'bout as far as yer eye can see.||Damn, honey. Have ya' been locked up all yer life in a cave or somethin'? The Big Three are the three largest Merchant groups in the world. Well, okay, maybe not the world, but they sure as hell cover a large portion; 'bout as far as yer eye can see.|}
+{8010}{}{Oh, them. I thought you were talking about something else. So how do I join a caravan?}
+{8020}{}{Okay, thanks. Bye.}
+{8030}{}{Damn yourself, you brahmin freak.}
+{9000}{}{Bramin freak? Is that an attempt at insult'n me? I would be a little more polite to the
+people ya' meet, stranger. I could care less, but this city is filled with all sorts of
+cutthroats that wouldn't hesitate to slit yer throat if ya look at'm wrong.}
+{9010}{}{I'm scared. See ya.}
+{9020}{}{Damn, you're one ugly son of a bitch!}
+{10000}{}{Well at least I don't have a mutated hind for a face. Yer mother must have been a brahmin and yer daddy a rat; that's the only way ya' could have come out so damn ugly. Hell, yer uglier than me!}
+{10010}{}{No one talks about my mother like that! Prepare to die!}
+{10020}{}{Yeah, not bad. Well I got places to go and people to beat. See ya', Dan.}
+{11000}{}{Yeah right, that's an okay line, but everyone uses it. Yer kiddin' right? Ya' wouldn't
+lay a hand on poor ol' Dan.}
+{11010}{}{Line? Hand? You wish. I'll lay much more than my hand on your soon to be dead carcass.}
+{11020}{}{Ha! Had you going though, didn't I?}
+{12000}{}{Guards! Police! There's a Mad Man trying to kill me!}
+{12010}{}{[Done.]}
+{13000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{13010}{}{[Done.]}
+{14000}{}{Yeah, a little maybe. You're not too bad, kid. But just remember to keep that mouth of
+yours under control. I'd hate to see a good mouth go to waste.}
+{14010}{}{So, how do I join a caravan?}
+{14020}{}{Sure, whatever you say. See ya', Dan.}
+{15000}{}{Bye. And stay away from my brahmin, you dirty little bastard.
+---
+Bye. And stay away from my brahmin, you dirty little bitch.}
+{15010}{}{[Done.]}
+{16000}{}{Special, no. Lucky, yes; and unless ya want to be unlucky you'll be a little more polite to the people ya' meet. I could care less, but this city is filled with all sorts of cutthroats that wouldn't hesitate to slit yer throat if ya' look at'm wrong.}
+{16010}{}{If you say so.}
+{16020}{}{Damn, you're one ugly son of a bitch!}
+{17000}{}{That's none of yer business, stranger.}
+{17010}{}{Sorry to intrude.}
+{17020}{}{I'm going to make it my business, 'stranger!'}
+{18000}{}{Look, that kid was caught stealin'. The police put'm in my care ta straighten'm out.}
+{18010}{}{Oh, that's different! Give him hell!}
+{18020}{}{That's no reason to be so mean to him.}
+{18030}{}{What's wrong with stealing?}
+{19000}{}{I may not be the best role model in this damn city, but I'm the only one who cares and
+is willing ta try to help. What have ya' done to improve society?}
+{19010}{}{I'm sorry, I've misjudged you.}
+{19020}{}{I've killed lots of things!}
+{19030}{}{You should have just killed the brat!}
+{19040}{}{Well, maybe you could be just a little nicer to him. I think he's trying.}
+{19050}{}{You should give him a good whipping!}
+{20000}{}{Ya' think killing people solves the real problem?}
+{20010}{}{Yep!}
+{20020}{}{It's been working for me so far!}
+{20030}{}{Hmmm, maybe not.}
+{20040}{}{I don't know.}
+{21000}{}{You disappoint me. You seemed to have a good head on your shoulders. Killing them might get rid of the problem temporarily, but you've got to get at the root of the problem to really make a difference.}
+{21010}{}{Yeah, whatever.}
+{21020}{}{Uh, okay. Bye.}
+{21030}{}{You're an idiot.}
+{22000}{}{Damn straight. Kill'n the person with the disease isn't the best way. You've gotta find
+the cure because it's bound to surface again.}
+{22010}{}{No kidding, Einstein.}
+{22020}{}{Quit yer' yappin'! You're giving me a headache!}
+{22030}{}{Uh, yeah, sure pal. I've gotta go.}
+{23000}{}{Well, try not ta solve all yer problems with a gun. Bye.}
+{23010}{}{[Done.]}
+{24000}{}{Well (he pauses looking off into space) . . . maybe yer right, partner. I'll keep that in mind but I ain't promisin' ya' anything.}
+{24010}{}{[Done.]}
+{25000}{}{Are ya' kiddin'? That'd just make'm more defiant! My ways may not be perfect but at
+least I know it'll make'm stronger and more responsible.}
+{25010}{}{[Done.]}
+{26000}{}{Are ya' daft? That's a quick way to rot away in a cell or get exiled without any food,
+clothing, or weapons.}
+{26010}{}{Oh, okay.}
+{26020}{}{That still doesn't justify the way you're treating him!}
+{27000}{}{What? Get the hell out of here ya damn Skag! Ta think I was about to waist m'time on a
+low-life like yerself.}
+{27010}{}{[Done.]}
+{28000}{}{[MANUAL: add NPC dialogue for diagram node 'Dan28']}
+{28010}{}{[Done.]}
+{29000}{}{What now?}
+{29010}{}{Why the hell where you yelling at that poor kid?!}
+{29020}{}{Yuk.}
+{29030}{}{Nothing.}
+{30000}{}{Why hello there, m'friend and welcome to the Hub. Let me introduce m'self, they call me 'Dan The Brahmin Man!' I wheel and deal with all the merchants around here, offer'n my humble services for a low, low price. So now, what can I do ya' for.}
+{30010}{}{I want to join a caravan.}
+{30020}{}{Uh, what services do you offer, exactly?}
+{30030}{}{Why the hell are you yelling at that poor kid?!}
+{30040}{}{Urg.}
+

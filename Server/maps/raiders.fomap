@@ -2,8 +2,8 @@
 Version              4
 MaxHexX              200
 MaxHexY              400
-WorkHexX             85
-WorkHexY             82
+WorkHexX             97
+WorkHexY             98
 ScriptModule         map_raiders_camp
 ScriptFunc           map_init
 NoLogOut             0
@@ -10453,11 +10453,6 @@ MapY                 88
 LightDistance        8
 
 MapObjType           2
-ProtoId              2333
-MapX                 100
-MapY                 88
-
-MapObjType           2
 ProtoId              5554
 MapX                 110
 MapY                 88
@@ -18307,5 +18302,12 @@ MapX                 97
 MapY                 76
 ScriptName           map_raiders_camp
 FuncName             t_NearBackDoor
+
+MapObjType           1
+ProtoId              2849
+MapX                 100
+MapY                 88
+Item_LockerDoorId    1246
+Item_LockerComplexity 120
 
 

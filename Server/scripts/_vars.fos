@@ -228,7 +228,13 @@
 #define LVAR_q_hub_risto_cave_node              (6822)
 #define LVAR_q_hub_risto_cave_loc               (6823)
 #define LVAR_q_hub_jkelly_rats                  (6824)
-
+#define LVAR_q_hub_fargotraders_caravan_job     (6825)
+#define LVAR_q_hub_gunrunners_caravan_job       (6826)
+#define LVAR_q_hub_irwin                        (6827)
+#define LVAR_q_hub_irwin_loc_id                 (6828)
+#define LVAR_q_hub_vance                        (6829)
+#define LVAR_q_hub_missbro                      (6830)
+#define LVAR_q_hub_missbro_loc_id               (6831)
 
 
 //	JUNKTOWN									#7200
@@ -261,6 +267,8 @@
 #define LVAR_q_jt_caravan_state                    (7227)
 #define LVAR_q_jt_killian_assassin_state           (7228)
 #define LVAR_q_hub_iguana_state                    (7229)
+#define LVAR_q_jt_jail                             (7230)
+#define LVAR_q_jt_jail_npcid                       (7231)
 
 // NEW QUESTS AND LOCID
 #define LVAR_quest_water_chip                   (7327)
@@ -270,6 +278,7 @@
 #define LVAR_quest_water_thief                  (7331)
 #define LVAR_quest_vault13_rebels               (7332)
 #define LVAR_quest_jk_dogmeat                   (7333)
+#define LVAR_q_jt_skulz_gang_vinnie_side        (7334)
 
 //	KLAMATH										#7600
 #define LVAR_q_klam_aldobooze                   (7601)
@@ -568,6 +577,7 @@
 #define LVAR_v15_shaft2                         (61014)
 
 #define LVAR_q_gizmo_raid_locid                 (61015)
+#define LVAR_q_jt_skulz_gang_raid_locid         (61016)
 
 /*************************************************************************************
         Id	Type	Name		Start	Min	Max	Flags
@@ -1535,9 +1545,13 @@
 //
 
 
-   $	6801	1	q_hub_crimson_caravan_job	0	0	0	4
+   $	6801	1	q_hub_crimson_caravan_job	0	0	99	1
 **********
-
+    0 == inactive
+    1 == available
+    2 == accepted / guarding
+    3 == completed
+    4 == failed
 **********
 
    $	6802	1	q_hub_give_grenade	0	0	0	4
@@ -1637,6 +1651,58 @@
 
 **********
 
+   $	6825	1	q_hub_fargotraders_caravan_job	0	0	99	1
+**********
+    0 == inactive
+    1 == available
+    2 == accepted / guarding
+    3 == completed
+    4 == failed
+**********
+
+   $	6826	1	q_hub_gunrunners_caravan_job	0	0	99	1
+**********
+    0 == inactive
+    1 == available
+    2 == accepted / guarding
+    3 == completed
+    4 == failed
+**********
+
+   $	6827	1	q_hub_irwin	0	0	0	5
+**********
+   State of the Irwin Farm quest.
+   0: Quest not started
+   1: Farm location spawned (quest started)   
+   2: Raiders in farmhouse killed
+   3: Quest finished
+   4: Quest failed
+**********
+
+   $	6828	1	q_hub_irwin_loc_id	0	0	0	5
+**********
+   Id of the farmhouse location for the Irwin quest.
+**********
+
+   $	6829	1	q_hub_vance	0	0	1	0
+**********
+   Vance recomendation.
+**********
+
+   $	6830	1	q_hub_missbro	0	0	0	5
+**********
+   State of the Irwin Farm quest.
+   0: Quest not started
+   1: Raid spawned
+   2: Thugs killed
+   3: Quest finished
+   4: Quest failed
+**********
+
+   $	6831	1	q_hub_missbro_loc_id	0	0	0	5
+**********
+   Id of the hub oldtown missbro quest
+**********
 
 //
 //	JUNKTOWN									#7200
@@ -1710,14 +1776,16 @@
 **********
 
 
-    $ 7211 1 q_jt_skulz_gang	0	0	5	1
+    $ 7211 1 q_jt_skulz_gang	0	0	7	1
 **********
     0 == inactive
     1 == active
     2 == join gang
     3 == sherry convinced
-    4 == quest completed
-    5 == quest failed   
+    4 == raid accepted
+    5 == raid completed
+    6 == quest completed / peacefully or not
+    7 == quest failed   
 **********
 
     $ 7212 1 q_jt_kill_killian	0	0	4	1
@@ -1734,9 +1802,8 @@
     0 == inactive
     1 == active
     2 == confession/evidence obtained
-    3 == returned to quest giver / resolved
-    4 == quest completed
-    5 == quest failed
+    3 == quest completed    
+    4 == quest failed
 **********
 
     $ 7214 1 q_jt_rescue_sinthia	0	0	5	1
@@ -1754,7 +1821,7 @@
     0 == inactive
     1 == active
     2 == Gizmo's plan exposed / countermeasure available
-    3 == Gizmo's plan stopped
+    3 == Gizmo's plan stopped / raid available at Lars
     4 == all guards and gizmo killed
     5 == quest completed
     6 == quest failed
@@ -1869,6 +1936,17 @@ Shared Hub state:
 6 == failed
 **********
 
+   $	7230	1	q_jt_jail	0	0	1	0
+**********
+   0 == inactive
+   1 == done
+**********
+
+   $	7231	1	q_jt_jail_npcid	0	0	0	4
+**********
+   Killian npc id
+**********
+
    $	7327	1	quest_water_chip	0	0	4	1
 **********
    0 == inactive
@@ -1927,6 +2005,9 @@ Shared Hub state:
    1 == active
    2 == quest finished
    
+**********
+
+    $ 7334 1 q_jt_skulz_gang_vinnie_side	0	0	1	1
 **********
 
 
@@ -3303,7 +3384,10 @@ $	21016	1	LVAR_Book_Speaking          0	0	0	4
 **********
 
 **********
+	$	61016	1	q_jt_skulz_gang_raid_locid	0	0	1	0
+**********
 
+**********
    $	7154	1	qe_injbrahmin	0	0	10	4
 **********
    Mapka special enco qe_injbrahmin. Special Enco zadanie lokalne: Injured Brahmin

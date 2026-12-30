@@ -48,7 +48,7 @@ lang=engl
 10 13010 @
 20 14000 None 0 @
 22 15000 None 0 #
-12 15010 R _param p ST_EXPERIENCE + 250 R _script dialog@r_DialogMessage 2 4015 1 @
+12 15010 R _param p ST_EXPERIENCE + 250 R _script dialog@r_DialogMessage 2 4015 1 R _script dialog@r_ShowLocation 1 9 @
 23 16000 None 0 #
 0 16010 @
 17 17000 None 0 #

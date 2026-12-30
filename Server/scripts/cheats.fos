@@ -5883,7 +5883,7 @@ void ExecCriticalChance(array<string@>@ command, Critter@ player, Critter@ targe
     StrToInt(GetParameterString(command, "-l"), level);
     target.StatBase[ST_CRITICAL_CHANCE] = level;
 }
-
+//'setreputation <faction id> -i -v -d value
 void ExecSetReputationCommand(array<string@>@ command, Critter@ player, Critter@ target)
 {
     player.Say(SAY_NETMSG, "Adjusting reputation for " + target.Name);
@@ -11523,7 +11523,7 @@ void set_special(Critter& player, int p0, int p1, int p2)
 
     player.Say(SAY_NETMSG, "Stat " + statStr + " set to " + p1);
 }
-
+// use: ~runscript cheats set_skill <skill> <value> 0
 void set_skill(Critter& player, int p0, int p1, int p2)
 {
     // p0 = skill index (e.g. 200 for Small Guns), p1 = value (e.g. 300)
@@ -11536,6 +11536,18 @@ void set_stat_extended(Critter& player, int p0, int p1, int p2)
     // p0 = stat index, p1 = value
     player.StatBase[p0] = p1;
     player.Say(SAY_NETMSG, "Secondary Stat [" + p0 + "] set to " + p1);
+}
+// use: ~runscript cheats set_god <value 1, 0> 0 0
+void set_god(Critter& player, int p0, int p1, int p2)
+{
+    if(!valid(player))
+        return;
+
+    player.ModeBase[MODE_INVULNERABLE] = (p0 != 0 ? 1 : 0);
+    if(p0 != 0)
+        Heal(player);
+
+    player.Say(SAY_NETMSG, "MODE_INVULNERABLE = " + player.ModeBase[MODE_INVULNERABLE]);
 }
 
 void _DoNothing(Map& map)   // why am i needed, why?

@@ -1,0 +1,309 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+3 1010 D _param p REPUTATION_HUB < 1000 #
+6 1020 @
+2 2000 None 1 #
+7 2010 @
+7 3000 None 1 #
+0 3010 @
+3 4000 None 1 #
+0 4010 @
+4 5000 None 1 #
+8 5010 #
+9 5020 #
+9 5030 @
+8 6000 None 1 #
+7 6010 @
+9 7000 None 1 #
+17 7010 #
+18 7020 #
+19 7030 @
+17 8000 None 1 #
+0 8010 @
+18 9000 None 1 #
+0 9010 @
+19 10000 None 1 #
+7 10010 @
+5 11000 None 0 #
+10 11010 #
+11 11020 #
+12 11030 #
+13 11040 @
+10 12000 None 0 #
+20 12010 #
+21 12020 @
+20 13000 None 0 #
+23 13010 #
+24 13020 #
+25 13030 #
+26 13040 #
+27 13050 #
+28 13060 @
+23 14000 None 1 #
+24 14010 #
+25 14020 #
+26 14030 #
+27 14040 #
+28 14050 #
+29 14060 @
+24 15000 None 1 #
+23 15010 #
+25 15020 #
+26 15030 #
+27 15040 #
+28 15050 #
+30 15060 @
+25 16000 None 1 #
+23 16010 #
+24 16020 #
+26 16030 #
+27 16040 #
+28 16050 #
+31 16060 @
+26 17000 None 1 #
+23 17010 #
+24 17020 #
+25 17030 #
+27 17040 #
+28 17050 #
+32 17060 @
+27 18000 None 1 #
+23 18010 #
+24 18020 #
+25 18030 #
+26 18040 #
+28 18050 #
+33 18060 @
+28 19000 None 1 #
+23 19010 #
+24 19020 #
+25 19030 #
+26 19040 #
+27 19050 #
+34 19060 @
+34 20000 None 1 #
+23 20010 #
+24 20020 #
+25 20030 #
+26 20040 #
+27 20050 #
+35 20060 @
+35 21000 None 1 #
+0 21010 @
+33 22000 None 1 #
+23 22010 #
+24 22020 #
+25 22030 #
+26 22040 #
+28 22050 #
+35 22060 @
+32 23000 None 1 #
+23 23010 #
+24 23020 #
+25 23030 #
+27 23040 #
+28 23050 #
+35 23060 @
+31 24000 None 1 #
+23 24010 #
+24 24020 #
+26 24030 #
+27 24040 #
+28 24050 #
+35 24060 @
+30 25000 None 1 #
+23 25010 #
+25 25020 #
+26 25030 #
+27 25040 #
+28 25050 #
+35 25060 @
+29 26000 None 1 #
+24 26010 #
+25 26020 #
+26 26030 #
+27 26040 #
+28 26050 #
+35 26060 @
+21 27000 None 1 #
+0 27010 @
+11 28000 None 1 #
+0 28010 @
+12 29000 None 1 #
+0 29010 @
+13 30000 None 1 #
+0 30010 @
+6 31000 None 1 #
+20 31010 D _param p ST_INTELLECT } 3 #
+12 31020 D _param p ST_INTELLECT } 3 #
+14 31030 D _var p name_mem_npc_player = 1 D _param p ST_INTELLECT } 3 #
+15 31040 D _param p ST_INTELLECT } 3 #
+16 31050 D _param p ST_INTELLECT < 3 @
+14 32000 None 1 #
+22 32010 @
+22 33000 None 1 #
+0 33010 @
+15 34000 None 1 #
+0 34010 @
+16 35000 None 1 #
+0 35010 &
+
+[engl]
+{100}{}{Lorenzo}
+{200}{}{You see Lorenzo.}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
+{1010}{}{[MANUAL: initial branch condition/greeting -> Lorenzo00]}
+{1020}{}{[MANUAL: initial branch condition/greeting -> Lorenzo05]}
+{2000}{}{I warned you never to come back here. Okay boys, you know what to do!}
+{2010}{}{[Done.]}
+{3000}{}{[MANUAL: add NPC dialogue for diagram node 'combat']}
+{3010}{}{[Done.]}
+{4000}{}{@sex@|Mister, this is a respectable establishment. We don't do business with your kind. Go away.||Madame, this is a respectable establishment. We don't do business with your kind. Go away.|}
+{4010}{}{[Done.]}
+{5000}{}{You're overdue on your loan. Please pay it now or I will become very upset. I dislike being upset.}
+{5010}{}{Don't threaten me, pal. You're not the only one with friends.}
+{5020}{}{I need more time. Please!}
+{5030}{}{I don't have it with me.}
+{6000}{}{Hey, no threats! We're all civilized around here. Guido, Leone, why don't you show this gentleman how civilized we can be. --- Hey, no threats! We're all civilized around here. Guido, Leone, why don't you show this lady how civilized we can be.}
+{6010}{}{[MANUAL: add player response/transition -> combat]}
+{7000}{}{I'm sorry, but I don't have the time for this. If you can't pay the full amount, give me what money you do have and our business relationship will be terminated permanently.}
+{7010}{}{Well, OK. You can have all of my caps.}
+{7020}{}{Oh! I just remembered! I have just enough to cover the whole loan!}
+{7030}{}{Forget it! You're not getting one single cap out of me.}
+{8000}{}{[You give Lorenzo all of your caps] --- All right. I suppose this will have to do. You do realize I can never deal with you again? If I see you in here again I will be forced to exact a much more severe penalty upon you.}
+{8010}{}{[Done.]}
+{9000}{}{You make me sick. Give me the money and get out! Don't ever let me see you in here again!}
+{9010}{}{[Done.]}
+{10000}{}{What a pity. I guess we'll just have to put some caps into you instead. Guido! Leone!}
+{10010}{}{[MANUAL: add player response/transition -> combat]}
+{11000}{}{Hi. So you've come to pay off your loan? --- I want to pay off my loan of --- bucks.}
+{11010}{}{Actually I was hoping you could share some information…}
+{11020}{}{I came for another loan.}
+{11030}{}{Maybe later.}
+{11040}{}{Runk?}
+{12000}{}{[MANUAL: add NPC dialogue for diagram node 'Lorenzo02a']}
+{12010}{}{[MANUAL: add player response/transition -> Lorenzo06]}
+{12020}{}{[MANUAL: add player response/transition -> Lorenzo07]}
+{13000}{}{Well, I suppose. What do you need to know about?}
+{13010}{}{What about those missing caravans?}
+{13020}{}{Tell me about Decker.}
+{13030}{}{What about the local police?}
+{13040}{}{What about the Children of the Cathedral?}
+{13050}{}{Tell me about yourself.}
+{13060}{}{Where does a person find work around here?}
+{14000}{}{Deathclaw. It's got to be the Deathclaw. No one's safe anymore!}
+{14010}{}{Tell me about Decker.}
+{14020}{}{What about the local police?}
+{14030}{}{What about the Children of the Cathedral?}
+{14040}{}{Tell me about yourself.}
+{14050}{}{Where does a person find work around here?}
+{14060}{}{What about the Deathclaw?}
+{15000}{}{He's a great guy. A good source of jobs to pay off my loans. Tell him I sent you, you might get a bonus!}
+{15010}{}{What about those missing caravans?}
+{15020}{}{What about the local police?}
+{15030}{}{What about the Children of the Cathedral?}
+{15040}{}{Tell me about yourself.}
+{15050}{}{Where does a person find work around here?}
+{15060}{}{Bonus? What do you mean?}
+{16000}{}{They're great guys! It's true we have the occasional misunderstanding, but I think they're a credit to their species… [sotto voce] …whichever one that is…}
+{16010}{}{What about those missing caravans?}
+{16020}{}{Tell me about Decker.}
+{16030}{}{What about the Children of the Cathedral?}
+{16040}{}{Tell me about yourself.}
+{16050}{}{Where does a person find work around here?}
+{16060}{}{Misunderstandings? Like what?}
+{17000}{}{I can't say I'm too impressed. I run an honest, respectable business, and they accuse me of being a thief! The nerve of those people. They think a vow of poverty gives them the right to judge me!}
+{17010}{}{What about those missing caravans?}
+{17020}{}{Tell me about Decker.}
+{17030}{}{What about the local police?}
+{17040}{}{Tell me about yourself.}
+{17050}{}{Where does a person find work around here?}
+{17060}{}{Vow of poverty?}
+{18000}{}{I'm just a respectable businessman, that's all. We Giovannis have been respectable businessmen since the days before the holocaust – now that's tradition!}
+{18010}{}{What about those missing caravans?}
+{18020}{}{Tell me about Decker.}
+{18030}{}{What about the local police?}
+{18040}{}{What about the Children of the Cathedral?}
+{18050}{}{Where does a person find work around here?}
+{18060}{}{What's your idea of respectable?}
+{19000}{}{You should try Mr. Decker. Exciting work at great prices! The best in town! And he's just across the street! You can't get better convenience than that!}
+{19010}{}{What about those missing caravans?}
+{19020}{}{Tell me about Decker.}
+{19030}{}{What about the local police?}
+{19040}{}{What about the Children of the Cathedral?}
+{19050}{}{Tell me about yourself.}
+{19060}{}{What kind of excitement?}
+{20000}{}{Adventure, danger. You can really make a killing!}
+{20010}{}{What about those missing caravans?}
+{20020}{}{Tell me about Decker.}
+{20030}{}{What about the local police?}
+{20040}{}{What about the Children of the Cathedral?}
+{20050}{}{Tell me about yourself.}
+{20060}{}{Well, bye!}
+{21000}{}{See you around, pal!}
+{21010}{}{[Done.]}
+{22000}{}{You don't show us respect, you get hurt. How much more respectability can a man ask for?}
+{22010}{}{What about those missing caravans?}
+{22020}{}{Tell me about Decker.}
+{22030}{}{What about the local police?}
+{22040}{}{What about the Children of the Cathedral?}
+{22050}{}{Where does a person find work around here?}
+{22060}{}{Well, bye!}
+{23000}{}{I'll bet their leader, this Morpheus character, he's not broke! No sir! I'll bet that over in the Boneyard, he's just living it up!}
+{23010}{}{What about those missing caravans?}
+{23020}{}{Tell me about Decker.}
+{23030}{}{What about the local police?}
+{23040}{}{Tell me about yourself.}
+{23050}{}{Where does a person find work around here?}
+{23060}{}{Well, bye!}
+{24000}{}{Can you believe someone accused me of extortion? Fortunately, my good friend Decker set them straight!}
+{24010}{}{What about those missing caravans?}
+{24020}{}{Tell me about Decker.}
+{24030}{}{What about the Children of the Cathedral?}
+{24040}{}{Tell me about yourself.}
+{24050}{}{Where does a person find work around here?}
+{24060}{}{Well, bye!}
+{25000}{}{Well maybe not a bonus. But he's a great guy, trust me on that one!}
+{25010}{}{What about those missing caravans?}
+{25020}{}{What about the local police?}
+{25030}{}{What about the Children of the Cathedral?}
+{25040}{}{Tell me about yourself.}
+{25050}{}{Where does a person find work around here?}
+{25060}{}{Well, bye!}
+{26000}{}{Man, some of the stories they say about that thing are just… well, they're something!}
+{26010}{}{Tell me about Decker.}
+{26020}{}{What about the local police?}
+{26030}{}{What about the Children of the Cathedral?}
+{26040}{}{Tell me about yourself.}
+{26050}{}{Where does a person find work around here?}
+{26060}{}{Well, bye!}
+{27000}{}{Sorry. I don't do rumors. Don't ask me again. --- I warned you I don't do rumors. If you think I was just blowing smoke, you're wrong. Get out of here and don't come back, punk.}
+{27010}{}{[Done.]}
+{28000}{}{Sorry pal, but I don't do more than one loan at a time. You want more, you gotta start paying. This is a business, not a charity.}
+{28010}{}{[Done.]}
+{29000}{}{Sure! Feel free to drop on by. We're always willing to help.}
+{29010}{}{[Done.]}
+{30000}{}{Why don't you go run along and runk somewhere else. Get out of here! And don't come back.}
+{30010}{}{[Done.]}
+{31000}{}{Well, if it isn't a potential customer! I'm Lorenzo the Munificent, at your service. I give out loans. Only ten percent daily interest, a maximum of ten days to repay. You won't find a more generous lending institution anywhere in the Hub!}
+{31010}{}{Actually I was hoping you could share some information…}
+{31020}{}{Maybe later.}
+{31030}{}{I came for a loan.}
+{31040}{}{You sound like a rip-off artist to me!}
+{31050}{}{Runk?}
+{32000}{}{Fine. You have no loans outstanding with us. We lend in units of two hundred Hub Bucks, with a maximum of one thousand Hub Bucks. Remember, though, I'm not gonna lend you the big bucks until you've proven you can repay the smaller loans. --- I'd like --- 1000 --- Hub Bucks. --- I'd like --- 800 --- Hub Bucks. --- I'd like --- 600 --- Hub Bucks. --- I'd like --- 400 --- Hub Bucks. --- I'd like --- 200 --- Hub Bucks.}
+{32010}{}{I'd better pass on the loan.}
+{33000}{}{Too bad. Feel free to employ our services at a later time.}
+{33010}{}{[Done.]}
+{34000}{}{Guido, Leone, why don't you show him what ripping off really means. Start with his arms.}
+{34010}{}{[Done.]}
+{35000}{}{Sorry pal, but idiots are too big of a credit risk. Get out of here.}
+{35010}{}{[Done.]}
+
