@@ -235,6 +235,9 @@
 #define LVAR_q_hub_vance                        (6829)
 #define LVAR_q_hub_missbro                      (6830)
 #define LVAR_q_hub_missbro_loc_id               (6831)
+#define LVAR_q_hub_missing_caravans             (6832)
+#define LVAR_q_hub_missing_caravans_loc_id      (6833)
+#define LVAR_q_hub_missing_caravans_state       (6834)
 
 
 //	JUNKTOWN									#7200
@@ -1702,6 +1705,32 @@
    $	6831	1	q_hub_missbro_loc_id	0	0	0	5
 **********
    Id of the hub oldtown missbro quest
+**********
+
+$	6832	1	q_hub_missing_caravans	0	0	6	1
+**********
+   State of the Missing Caravans quest (Far Go Traders).
+   0 == Inactive / not started
+   1 == Active (asked by Butch Harris, told to check with Beth)
+   2 == Directed to Harold in Old Town (spoke with Beth)
+   3 == Directed to Slappy / lair unlocked (spoke with Harold)
+   4 == Holodisk obtained (mutant spoken to / lair bypassed)
+   5 == Quest completed (holodisk turned in to Rutger)
+   6 == Quest failed
+**********
+
+   $	6833	1	q_hub_missing_caravans_loc_id	0	0	0	4
+**********
+   Location ID of the deathclaw lair spawned for the Missing Caravans quest.
+**********
+
+   $	6834	1	q_hub_missing_caravans_state	0	0	3	0
+**********
+   Sub-state flags for lair resolution:
+   0 == Unresolved
+   1 == Deathclaw killed
+   2 == Lured/sneaked past deathclaw
+   3 == Dying mutant spoken to (holodisk received)
 **********
 
 //

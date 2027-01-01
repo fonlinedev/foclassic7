@@ -1,0 +1,40 @@
+[comment]
+
+
+[data]
+lang=engl
+
+[dialog]
+&
+1 1000 None 1 #
+2 1010 D _var p name_mem_npc_player = 0 R _var p name_mem_npc_player = 1 #
+6 1020 D _var p name_mem_npc_player = 1 @
+2 2000 None 0 #
+3 2010 @
+3 3000 None 0 #
+4 3010 @
+4 4000 None 0 #
+5 4010 @
+5 5000 None 0 #
+6 5010 R _var p q_hub_missing_caravans = 4 R _item p PID_DISK_MUTANT_TRANSMISSIONS + 1 @
+6 6000 None 0 &
+
+[engl]
+{100}{}{Mutant}
+{200}{}{You see a dying mutant.}
+{1000}{}{Predialogue installations}
+{1010}{}{begin}
+{1020}{}{Done}
+{2000}{}{It was so fast... My brothers were gone... Could not help...}
+{2010}{}{Who are you?}
+{3000}{}{I, I'm... I can't remember... Was the leader of... It... Maybe my holodisk... [The mutant weakly hands you a bloody Holodisk]}
+{3010}{}{Where did you come from?}
+{4000}{}{We... We were scouting for primes... Came from... From the northwest.}
+{4010}{}{Where did you come from?}
+{5000}{}{Father... Where are you father?... Yes Master... [The mutant breathes his last breath and collapses]}
+{5010}{}{[Next. . .]}
+{6000}{}{Uhhhh.... Arrgghh....}
+{100000001}{}{Master....}
+{100000002}{}{Uhhhh.... Arrgghh....}
+{100000003}{}{Brothers... Where...?}
+

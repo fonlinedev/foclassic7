@@ -239,7 +239,7 @@ Current progress:
 {6827102}{}{QUEST:Help Irwin}
 
 #=======================================
-# 6830 / LVAR_q_hub_missbro
+# 6830 / q_hub_missbro
 # Missing Initiate Quest
 #=======================================
 {6830001}{}{Talus at Lost Hills reports that a Brotherhood initiate named Jonathan has been captured by Decker in the Hub. He is being held in a guarded building in Old Town, directly to the right of the entry point.
@@ -254,6 +254,24 @@ Current progress:
 :: Quest Failed ::}
 {6830101}{}{Rescue Initiate from the Hub}
 {6830102}{}{QUEST:Rescue Initiate from the Hub}
+
+#=======================================
+# 6832 / q_hub_missing_caravans
+# The Hub, Find the Missing Caravans
+#=======================================
+{6832001}{}{Butch Harris at Far Go Traders asked me to investigate why caravans have been disappearing. He dismissed the deathclaw rumors and told me to talk to Beth for more information.}
+{6832002}{}{Beth didn't have all the answers about the missing caravans, so she pointed me toward Harold in Old Town.}
+{6832003}{}{Harold gave me a lead on the deathclaw and told me to speak with Slappy outside his house to be guided to the lair.}
+{6832004}{}{DONE:I recovered the mutant transmissions holodisk from the deathclaw's lair. I should bring it back to Rutger at Far Go Traders.}
+{6832005}{}{HARD_COMPLETED:I delivered the mutant transmissions holodisk to Rutger at Far Go Traders and resolved the missing caravans investigation.
+
+:: Quest Completed ::}
+{6832006}{}{HARD_FAILED:I can no longer complete the missing caravans investigation for Far Go Traders.
+
+:: Quest Failed ::}
+{6832101}{}{The Hub: Missing Caravans}
+{6832102}{}{QUEST:Find the Missing Caravans}
+
 
 #########################
 #		JUNKTOWN		#

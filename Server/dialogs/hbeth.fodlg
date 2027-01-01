@@ -35,14 +35,15 @@ lang=engl
 16 8010 @
 16 9000 None 0 #
 0 9010 #
-18 9020 #
-19 9030 #
+18 9020 D _var p q_hub_missing_caravans = 1 #
+33 9030 D _var p q_hub_missing_caravans = 1 #
 28 9040 #
 21 9050 #
 22 9060 #
 23 9070 @
 18 10000 None 0 #
-24 10010 @
+24 10010 #
+24 10020 @
 24 11000 None 0 #
 0 11010 #
 29 11020 #
@@ -130,7 +131,7 @@ lang=engl
 50 33030 #
 51 33040 @
 49 34000 None 0 #
-0 34010 #
+0 34010 R _var p q_hub_missing_caravans = 2 #
 22 34020 #
 24 34030 #
 50 34040 #
@@ -139,7 +140,7 @@ lang=engl
 50 35000 None 0 #
 0 35010 @
 64 36000 None 0 #
-0 36010 #
+0 36010 R _var p q_hub_missing_caravans = 2 #
 22 36020 #
 24 36030 @
 51 37000 None 0 #
@@ -267,8 +268,7 @@ lang=engl
 [engl]
 {100}{}{Beth}
 {200}{}{You see Beth, owner of the Weapon Shop.}
-{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and
-conditions.]}
+{1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
 {1010}{}{[MANUAL: initial branch condition/greeting -> Beth56]}
 {1020}{}{welcome back}
 {2000}{}{[MANUAL: add NPC dialogue for diagram node 'Get_Stuff']}
@@ -277,11 +277,9 @@ conditions.]}
 ---
 Excuse me, ma'am. Please put your weapon down.}
 {3010}{}{[Done.]}
-{4000}{}{I'm sorry but I won't help you unless you put your weapon away. This is a shop not an
-arena.}
+{4000}{}{I'm sorry but I won't help you unless you put your weapon away. This is a shop not an arena.}
 {4010}{}{[Done.]}
-{5000}{}{Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?@@
-Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?}
+{5000}{}{Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?@@Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?}
 {5010}{}{[MANUAL: add player response/transition -> Beth01]}
 {6000}{}{Hi there. How can I help you?}
 {6010}{}{Can I ask you some questions?}
@@ -289,8 +287,7 @@ Back so soon?@@You just left. Miss me already?@@Need something already.@@Long ti
 {6030}{}{Is there anyplace in town I should avoid?}
 {6040}{}{Nothing. Bye.}
 {6050}{}{Ruk?}
-{7000}{}{Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?@@
-Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?}
+{7000}{}{Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?@@Back so soon?@@You just left. Miss me already?@@Need something already.@@Long time no see, what can I get you today?@@It's been a while, I hope you've been well.@@Still alive I see. I was starting to worry. What can I get you today?}
 {7010}{}{Can I ask you some questions?}
 {7020}{}{I want to buy something.}
 {7030}{}{Is there anyplace in town I should avoid?}
@@ -310,6 +307,7 @@ Back so soon?@@You just left. Miss me already?@@Need something already.@@Long ti
 {9070}{}{Have you heard any good rumors?}
 {10000}{}{Some people think the Water Merchants are responsible, but I don't think so. I think it was that darn Deathclaw, or maybe the people over at the Brotherhood of Steel.}
 {10010}{}{Can I ask you some questions?}
+{10020}{}{Another question about the missing caravans . . .}
 {11000}{}{Of course you can, don't be silly.}
 {11010}{}{Okay, well I got to go.}
 {11020}{}{Thanks, let's get back to the merchants.}
@@ -322,25 +320,19 @@ Back so soon?@@You just left. Miss me already?@@Need something already.@@Long ti
 {12030}{}{The Crimson Caravan.}
 {12040}{}{The Far Go Traders.}
 {12050}{}{The City Council.}
-{13000}{}{They're in charge of all the water. Greedy people, I wouldn't want to work for them.
-Their pay is the worst and the jobs are just as bad.}
+{13000}{}{They're in charge of all the water. Greedy people, I wouldn't want to work for them. Their pay is the worst and the jobs are just as bad.}
 {13010}{}{Thanks, bye.}
 {13020}{}{Did they always control all the water?}
 {13030}{}{Are they the ones behind the missing caravans?}
 {13040}{}{Thanks, another question about the merchants . . .}
-{14000}{}{No. From what I've heard, a while back a group of merchants seized control of the water
-tower and proclaimed that they were the water merchants and people had to get water from
-them. The merchant war raged on for years until a man named Roy Greene - yeah, Justin's
-Grandfather, that's it - helped to negotiate an agreement that ended the war.}
+{14000}{}{No. From what I've heard, a while back a group of merchants seized control of the water tower and proclaimed that they were the water merchants and people had to get water from them. The merchant war raged on for years until a man named Roy Greene - yeah, Justin's Grandfather, that's it - helped to negotiate an agreement that ended the war.}
 {14010}{}{Thanks, bye.}
 {14020}{}{Thanks, another question about the merchants . . .}
 {14030}{}{What kind of agreement?}
 {14040}{}{Damn! Sorry I asked.}
 {15000}{}{What else would you like to know about?}
 {15010}{}{[MANUAL: add player response/transition -> Beth24]}
-{16000}{}{Well he set up the city council and set a limit on the price of water. Personally I
-think they should have beat the tar out of them - oh, sorry. I mean they should have
-showed them who's boss.}
+{16000}{}{Well he set up the city council and set a limit on the price of water. Personally I think they should have beat the tar out of them - oh, sorry. I mean they should have showed them who's boss.}
 {16010}{}{Thanks, bye.}
 {16020}{}{Thanks, another question about the merchants . . .}
 {16030}{}{Great. I didn't need quite that much information but thanks just the same.}
@@ -351,63 +343,44 @@ showed them who's boss.}
 {18020}{}{[MANUAL: add player response/transition -> BigDownReact]}
 {19000}{}{[MANUAL: add NPC dialogue for diagram node 'BigDownReact']}
 {19010}{}{[Done.]}
-{20000}{}{Personally I don't think so. I think it was the Deathclaw or maybe the Brotherhood of
-Steel.}
+{20000}{}{Personally I don't think so. I think it was the Deathclaw or maybe the Brotherhood of Steel.}
 {20010}{}{Thanks, bye.}
-{21000}{}{The Crimson Caravan are a bunch of crazy people. They will do any job, no matter what
-the risk. I'm surprised they aren't missing more caravans than they are.}
+{21000}{}{The Crimson Caravan are a bunch of crazy people. They will do any job, no matter what the risk. I'm surprised they aren't missing more caravans than they are.}
 {21010}{}{Thanks, bye.}
 {21020}{}{Thanks, another question about the merchants . . .}
 {21030}{}{They're missing caravans too?}
 {21040}{}{How risky?}
-{22000}{}{Actually all the merchants have had a few caravans disappear. The Far Go Traders are
-just unlucky, I suppose.}
+{22000}{}{Actually all the merchants have had a few caravans disappear. The Far Go Traders are just unlucky, I suppose.}
 {22010}{}{Thanks, bye.}
 {22020}{}{Thanks, another question about the merchants . . .}
 {22030}{}{How risky?}
-{23000}{}{They will pass right through an area known to be attacked by raiders. They charge a lot
-so they can hire extra hands. The pay's great but you have to be alive to spend it,
-right?}
+{23000}{}{They will pass right through an area known to be attacked by raiders. They charge a lot so they can hire extra hands. The pay's great but you have to be alive to spend it, right?}
 {23010}{}{Thanks, bye.}
 {23020}{}{Thanks, another question about the merchants.}
 {23030}{}{They're missing caravans too?}
-{24000}{}{The Far Go Traders pay well and their jobs aren't too deadly. Butch owns this shop, a
-good man. They're fair and let me do as I please with the place; I like working with
-them. Plus you get a discount on anything you buy here if you work for Butch.}
+{24000}{}{The Far Go Traders pay well and their jobs aren't too deadly. Butch owns this shop, a good man. They're fair and let me do as I please with the place; I like working with them. Plus you get a discount on anything you buy here if you work for Butch.}
 {24010}{}{Thanks, bye.}
-{25000}{}{There are six representatives two from each of the main merchant groups. Everything
-needs at least four votes to be passed. They can never agree on anything.}
+{25000}{}{There are six representatives two from each of the main merchant groups. Everything needs at least four votes to be passed. They can never agree on anything.}
 {25010}{}{Thanks, bye.}
-{26000}{}{Because, like I've been telling everyone, they've had a few caravans disappear too.
-Nothing like what's happening to the Far Go Traders, but they are being affected.}
+{26000}{}{Because, like I've been telling everyone, they've had a few caravans disappear too. Nothing like what's happening to the Far Go Traders, but they are being affected.}
 {26010}{}{Thanks, but I have to go.}
 {26020}{}{Thanks, let's get back to the merchants.}
 {26030}{}{Another question about the missing caravans . . .}
 {26040}{}{They could be lying or it could be part of their plan to make you believe them.}
 {26050}{}{Why would it happen to the Far Go Traders more than the others?}
 {26060}{}{You're full of crap!}
-{27000}{}{Well, there are three main merchant groups. There's the Water Merchants, the Crimson
-Caravan, and the Far Go Traders. They also run the city council. What do you want to
-know about?}
+{27000}{}{Well, there are three main merchant groups. There's the Water Merchants, the Crimson Caravan, and the Far Go Traders. They also run the city council. What do you want to know about?}
 {27010}{}{Thanks, bye.}
-{28000}{}{Good thought, but I highly doubt it. They've been sabotaging each other for years, but
-this is not their style. They wouldn't spend that much money to take out the caravans.
-Plus all the caravans are very heavily guarded. You would think someone would escape.
-They don't have the man power or the cash to pull that off. There would have been at
-least one survivor.}
+{28000}{}{Good thought, but I highly doubt it. They've been sabotaging each other for years, but this is not their style. They wouldn't spend that much money to take out the caravans. Plus all the caravans are very heavily guarded. You would think someone would escape. They don't have the man power or the cash to pull that off. There would have been at least one survivor.}
 {28010}{}{Thanks, but I have to go.}
 {28020}{}{Thanks, let's get back to the merchants.}
 {28030}{}{Another question about the missing caravans . . .}
 {28040}{}{Yeah, but why would it happen to the Far Go Traders more than the others?}
-{29000}{}{Bad luck? I don't know, maybe they're traveling along different routes than the others.
-Maybe because they aren't as heavily guarded as the Crimson Caravan but . . . they might
-have better cargo than the Water Merchants. Who knows. There doesn't seem to be any
-clear difference between the three.}
+{29000}{}{Bad luck? I don't know, maybe they're traveling along different routes than the others. Maybe because they aren't as heavily guarded as the Crimson Caravan but . . . they might have better cargo than the Water Merchants. Who knows. There doesn't seem to be any clear difference between the three.}
 {29010}{}{Thanks, but I have to go.}
 {29020}{}{Thanks, let's get back to the merchants.}
 {29030}{}{Another question about the missing caravans . . .}
-{29040}{}{The Water Merchants could be lying or it could be part of their plan, to make you
-believe them.}
+{29040}{}{The Water Merchants could be lying or it could be part of their plan, to make you believe them.}
 {29050}{}{You NEVER stop talking do you!}
 {30000}{}{Excuse me! You're free to leave at any time. If you didn't want the answer you shouldn't have asked.}
 {30010}{}{Thanks, bye.}
@@ -416,10 +389,7 @@ believe them.}
 {31020}{}{[MANUAL: add player response/transition -> Beth41]}
 {32000}{}{Excuse you! You're awfully quick to judge, are you afraid of the truth?}
 {32010}{}{[Done.]}
-{33000}{}{The Deathclaw is the most evil thing to rise out of the ashes after the War. Some say
-it's a powerful ghost from the war that haunts the land. It's no ghost, it's as real as
-you and me. It's 20 feet tall with teeth as big as your arm. It's some kind of demon
-that found it's way here when the world was engulfed in fire.}
+{33000}{}{The Deathclaw is the most evil thing to rise out of the ashes after the War. Some say it's a powerful ghost from the war that haunts the land. It's no ghost, it's as real as you and me. It's 20 feet tall with teeth as big as your arm. It's some kind of demon that found it's way here when the world was engulfed in fire.}
 {33010}{}{Uh, sorry I asked.}
 {33020}{}{Do you know anything else about the Deathclaw?}
 {33030}{}{You're crazy! I should just end your misery right here and now.}
@@ -437,9 +407,7 @@ that found it's way here when the world was engulfed in fire.}
 {36010}{}{Thanks. I'll check it out. Bye.}
 {36020}{}{Thanks, let's get back to the merchants.}
 {36030}{}{Another question about the missing caravans . . .}
-{37000}{}{Yeah, pretty amazing isn't it. It's down to the southwest somewhere. There's an old
-mutant in Old Town named Harold who actually saw this thing in its lair. Nicest Skag I
-know.}
+{37000}{}{Yeah, pretty amazing isn't it. It's down to the southwest somewhere. There's an old mutant in Old Town named Harold who actually saw this thing in its lair. Nicest Skag I know.}
 {37010}{}{Thanks. I'll check it out. Bye.}
 {37020}{}{Thanks, let's get back to the merchants.}
 {37030}{}{Another question about the missing caravans . . .}
@@ -447,20 +415,17 @@ know.}
 {38000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth35a']}
 {38010}{}{[MANUAL: add player response/transition -> Beth54]}
 {38020}{}{[MANUAL: add player response/transition -> Beth53]}
-{39000}{}{Like you don't know. You're obviously one of them, walking around in that metal suit.
-You're all a bunch of sick people.}
+{39000}{}{Like you don't know. You're obviously one of them, walking around in that metal suit. You're all a bunch of sick people.}
 {39010}{}{Yeah, so. Aren't we all?}
 {39020}{}{I had no idea.}
-{39030}{}{I don't know what you're getting at, but I can assure you nothing 'sick' is going on at
-the Brotherhood.}
+{39030}{}{I don't know what you're getting at, but I can assure you nothing 'sick' is going on at the Brotherhood.}
 {40000}{}{Uhh . . . well, yeah . . . umm You . . . I . . . Is there anything else you needed?}
 {40010}{}{[MANUAL: add player response/transition -> Beth60]}
 {41000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth60']}
 {41010}{}{No, that's it. Bye.}
 {41020}{}{Thanks, let's get back to the merchants.}
 {41030}{}{Another question about the missing caravans . . .}
-{42000}{}{You never know what a person's really like behind closed doors. You've got to be careful
-with who you associate yourself with. Was there anything else you needed?}
+{42000}{}{You never know what a person's really like behind closed doors. You've got to be careful with who you associate yourself with. Was there anything else you needed?}
 {42010}{}{[MANUAL: add player response/transition -> Beth60]}
 {43000}{}{Sure, whatever you say. Was there anything else that I can do for you?}
 {43010}{}{[MANUAL: add player response/transition -> Beth60]}
@@ -469,32 +434,24 @@ with who you associate yourself with. Was there anything else you needed?}
 {44020}{}{As a 'MEMBER' of the Brotherhood, I can ASSURE you that NOTHING like that is going on!}
 {44030}{}{Really? I've been there, they seemed strange but not that bad.}
 {44040}{}{Really? I had no idea.}
-{45000}{}{You're a . . . ? I mean. I didn't mean . . . Umm . . . Lovely day we're having. Don't
-you think so? So, was there anything else I can do for you?}
+{45000}{}{You're a . . . ? I mean. I didn't mean . . . Umm . . . Lovely day we're having. Don't you think so? So, was there anything else I can do for you?}
 {45010}{}{[MANUAL: add player response/transition -> Beth60]}
 {46000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth02a']}
 {46010}{}{[MANUAL: add player response/transition -> Beth37]}
 {46020}{}{[MANUAL: add player response/transition -> Beth38]}
-{47000}{}{Well, I thought that it was destroying the caravans, but I guess not. It's still out
-there though. There are too many rumors floating around for it not to exist.}
+{47000}{}{Well, I thought that it was destroying the caravans, but I guess not. It's still out there though. There are too many rumors floating around for it not to exist.}
 {47010}{}{Can I ask you some questions?}
 {48000}{}{I think that's what's taking the caravans. It could also be the Brotherhood of Steel; they're a strange bunch. Some people think it's the Water Merchants, but they're wrong.}
 {48010}{}{Can I ask you some questions?}
 {49000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth02b']}
 {49010}{}{[MANUAL: add player response/transition -> Beth66]}
 {49020}{}{[MANUAL: add player response/transition -> Beth14]}
-{50000}{}{Did you hear? He's dead! I'm overjoyed! That's the best thing that's ever happened to this city.
----
-I already told you. He's dead! Let's just forget about him, his name brings back bad memories.}
+{50000}{}{Did you hear? He's dead! I'm overjoyed! That's the best thing that's ever happened to this city.@@I already told you. He's dead! Let's just forget about him, his name brings back bad memories.}
 {50010}{}{Oh, yeah.}
 {50020}{}{Yeah, he deserved it and I don't feel bad about doing it.}
 {51000}{}{Is there anything else I can do for you?}
 {51010}{}{Can I ask you some questions?}
-{52000}{}{You did it? Really? I love you! [Beth looks over at Sid] Don't even think about it wise guy . . . Here, to show my gratitude . . . [Beth gives you six stimpaks.] It's not much,
-but I really appreciate it!
----
-You did it? Really? You're the best! You have no idea how happy I was to hear that he was dead. Here take these . . . [Beth gives you six stimpaks.] It's not much, but I
-really appreciate it!}
+{52000}{}{You did it? Really? I love you! [Beth looks over at Sid] Don't even think about it wise guy . . . Here, to show my gratitude . . . [Beth gives you six stimpaks.] It's not much, but I really appreciate it!---You did it? Really? You're the best! You have no idea how happy I was to hear that he was dead. Here take these . . . [Beth gives you six stimpaks.] It's not much, but Ireally appreciate it!}
 {52010}{}{[Done.]}
 {53000}{}{Now there's someone you don't ever want to mess with, he scares me. He 'owns' the Maltese Falcon.}
 {53010}{}{Why did you say it like that? He 'owns' the Maltese Falcon.}
@@ -504,8 +461,7 @@ really appreciate it!}
 {54020}{}{Why do you think Decker's responsible?}
 {54030}{}{Well he should have known better than to mess with Decker.}
 {55000}{}{My friend was a clean freak. He wouldn't come within a hundred yards of Old Town. He was shot with a Magnum; no one in Old Town could afford one of those. Plus, he was shot once in the head and twice in the back. Does that sound like a robbery? My friend was just trying to get his life back.}
-{55010}{}{Hey, I like his style. After you kill him, put his body in the place he despises the
-most.}
+{55010}{}{Hey, I like his style. After you kill him, put his body in the place he despises the most.}
 {55020}{}{Get his life back?}
 {55030}{}{I'm sorry to hear that.}
 {55040}{}{Oh, okay.}
@@ -538,8 +494,7 @@ careful. I'd also give Lorenzo at the Friendly Lending company a wide berth.}
 {66000}{}{[MANUAL: add NPC dialogue for diagram node 'Beth03a']}
 {66010}{}{[MANUAL: add player response/transition -> Beth03]}
 {66020}{}{[MANUAL: add player response/transition -> Beth12]}
-{67000}{}{Well, I'm not one to gossip, but I heard that Decker's death is somehow related to the
-assassination hit on Jain.
+{67000}{}{Well, I'm not one to gossip, but I heard that Decker's death is somehow related to the assassination hit on Jain.
 ---
 There is something else. I know someone who knows someone that says that they saw three extremely large robed figures go into the Maltese Falcon right before the murders.
 ---
@@ -591,8 +546,7 @@ Oh, that's right. You're working for Butch, you get the 15% discount.}
 {74020}{}{Ook.}
 {74030}{}{Thanks.}
 {74040}{}{Ook.}
-{75000}{}{Well I'm not hiring but there's a job post in the center of the Merchant Market, you
-might want to check there.}
+{75000}{}{Well I'm not hiring but there's a job post in the center of the Merchant Market, you might want to check there.}
 {75010}{}{Okay, thanks.}
 {76000}{}{I'm sorry, what was that?}
 {76010}{}{Klug?}

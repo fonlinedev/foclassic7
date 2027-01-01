@@ -7,12 +7,13 @@ lang=engl
 [dialog]
 &
 1 1000 None 1 #
-2 1010 R _script dialog@r_SkillRoll 2 214 3 @
+2 1010 D _var p q_hub_missing_caravans = 0 #
+3 1020 D _var p q_hub_missing_caravans = 2 D or D _var p q_hub_missing_caravans = 3 @
 2 2000 None 0 #
 0 2010 @
 3 3000 None 0 #
-4 3010 #
-5 3020 #
+4 3010 D _var p q_hub_missing_caravans = 3 #
+5 3020 D _var p q_hub_missing_caravans = 2 #
 6 3030 #
 7 3040 #
 8 3050 @
@@ -27,9 +28,10 @@ lang=engl
 12 6020 @
 12 7000 None 0 #
 0 7010 #
-13 7020 @
+13 7020 D _var p name_mem_npc_player = 0 R _script quest_missing_caravans@r_StartDeathClawQuest 0  R _var p name_mem_npc_player = 1 R _param p ST_EXPERIENCE + 800 #
+13 7030 D _var p name_mem_npc_player = 1 R _script quest_missing_caravans@r_StartDeathClawQuest 0  @
 13 8000 None 0 #
-0 8010 @
+0 8010 R _script quest_missing_caravans@r_TeleportToCave 0  @
 10 9000 None 0 #
 0 9010 @
 5 10000 None 0 #
@@ -47,6 +49,7 @@ lang=engl
 {200}{}{You see Slappy.}
 {1000}{}{[AUTO-GENERATED SKELETON: replace this entry with the NPC's initial greeting and conditions.]}
 {1010}{}{[MANUAL: initial branch condition/greeting -> Slappy10]}
+{1020}{}{Missing caravans}
 {2000}{}{Why is the wind? Why why why why why.}
 {2010}{}{[Done.]}
 {3000}{}{Oooh, pretty, pretty stuff. Why is the moon?}
@@ -67,6 +70,7 @@ lang=engl
 {7000}{}{Yeah, Deathclaw, Deathclaw, going to see the Deathclaw.}
 {7010}{}{Ah, nevermind. You take care, now.}
 {7020}{}{Just shut up and take me there.}
+{7030}{}{Just shut up and take me there.}
 {8000}{}{Let's play Global Thermo-Nuclear War. @@Where's my blankie!?!}
 {8010}{}{[Done.]}
 {9000}{}{Pound and Pound, and Pound and Pound.}

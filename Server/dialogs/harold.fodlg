@@ -35,7 +35,7 @@ lang=engl
 30 9000 None 0 #
 33 9010 @
 33 10000 None 0 #
-0 10010 @
+0 10010 R _var p q_hub_missing_caravans = 3 @
 24 11000 None 0 #
 0 11010 #
 28 11020 #
@@ -163,7 +163,7 @@ lang=engl
 11 58010 #
 15 58020 @
 15 59000 None 0 #
-9 59010 #
+9 59010 D _var p q_hub_missing_caravans = 2 #
 0 59020 #
 26 59030 R _script dialog@r_NodeChancePercent 3 30 26 27 #
 23 59040 @

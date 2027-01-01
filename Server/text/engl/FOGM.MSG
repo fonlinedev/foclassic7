@@ -223,6 +223,11 @@
 {425}{}{12junktn}
 {426}{}{gntlwin1:25, gntlwind:25, gustwind:10, rattle:15, rattle1:15, vulture:10}
 
+# Map 42, base 430
+{430}{}{Deatchclaw cave}
+{435}{}{08vats}
+{436}{}{}
+
 # Map 43, base 440
 {440}{}{Q Gun Runners Caravan 2}
 {445}{}{13carvrn}
@@ -1874,6 +1879,11 @@
 {129101}{}{Camp}
 {129102}{}{210}
 {129103}{}{300}
+
+# Death Claw Cave, pid 30, base 130000
+{130000}{}{Death Claw Cave}
+{130005}{}{}
+{130010}{}{24}
 
 # Mining Site, pid 34, base 134000
 {134000}{}{Mining Site}
