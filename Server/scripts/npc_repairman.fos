@@ -357,8 +357,7 @@ int GetRepairItemPrice(Item@ item, Critter& player)
     
     if(!IsRepairableItem(item))
         return 0;
-
-    // Free for players below level 10.
+    
     int levelPercent = GetRepairLevelPercent(player);
 
     if(levelPercent == 0)
@@ -441,11 +440,7 @@ void dlg_ShowRepairPrice(Critter& player, Critter@ npc, string@ text)
 
 int GetRepairLevelPercent(Critter& player)
 {
-    int level = player.Param[ST_LEVEL];
-    
-    if(level <= 10) {
-        return 0;
-    }        
+    int level = player.Param[ST_LEVEL];   
 
     return 100 + ((level - 10) * 10);
 }
